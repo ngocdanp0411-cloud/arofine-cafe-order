@@ -2,7 +2,7 @@
 
 Repository duy nhất: `ngocdanp0411-cloud/arofine-cafe-order`. Thay bản cũ bằng commit bình thường, giữ lịch sử khôi phục. Không xóa repository không thuộc AROFINE.
 
-Vercel project `arofine-cafe-order`, team `ngocdanp0411-clouds-projects`, Node.js 24, functions `sin1`. Giữ SSO cho preview và deployment URL; canonical production domain mở công khai. Admin của ứng dụng luôn yêu cầu mật khẩu riêng.
+Vercel production project `arofine-production`, team `ngocdanp0411-clouds-projects`, Node.js 24, functions `sin1`. Giữ SSO cho preview và deployment URL; canonical production domain mở công khai. Admin của ứng dụng luôn yêu cầu mật khẩu riêng.
 
 ## Database và dữ liệu
 
@@ -47,3 +47,14 @@ Project Supabase: `arofine-production`, ref `cuukdaaccbgddmsqgkdg`, tổ chức 
 - Gateway được gọi tại Singapore bằng `x-region`; khi region lỗi cần chủ hạ tầng chủ động đổi vùng hoặc dùng direct pooler. Mỗi instance tối đa 3 connection, statement timeout 15 giây; HTTP timeout 25 giây.
 - Seed qua transport: gọi `seedPostgres` trong `scripts/seed-postgres.mjs` với `createGatewayDatabase`, không cần xuất password của postgres. Script CLI hỗ trợ `DATABASE_URL` là lựa chọn khác.
 - Rotate key: thay hash trong cấu hình riêng, cập nhật secret Vercel, redeploy gateway để làm mới cache bootstrap và redeploy website. Rotate DB password đồng thời cập nhật Vault rồi redeploy gateway. Không cấp key này cho khách; nó có quyền đọc/ghi dữ liệu ứng dụng tương đương credential DB.
+
+
+## GitHub automation (10/12/2026)
+
+- Canonical repository: `ngocdanp0411-cloud/arofine-cafe-order`, branch `main`.
+- Approved migration merged through PR #1; legacy Next.js files are replaced at HEAD, while Git history remains recoverable.
+- Git-linked Vercel project: `arofine-production` (`prj_BeZQUsodSJT5QuDvN6PrUV0ey5Jq`), Node.js 24 / Singapore. Production: `https://arofine-production.vercel.app/`.
+- Pushes to `main` trigger Vercel production deployment; previews keep Vercel protection and application owner checks.
+- Previous manual project `arofine-cafe-order` (`prj_9h4il9rpK2tAkz4tyBvf8Ua1fjMF`) keeps the old customer URL through a permanent redirect, preserving paths. Its minimal source is `deploy/legacy-redirect/`; it does not deploy this repository automatically.
+- Production DB, media, CMS, owner account and session secrets are preserved across the hosting switch. No data seed runs in a deployment.
+- The separate private repository `arofine-cafe` was backed up before any cleanup. It contains older branches and Grab catalogue/brand notes. Do not permanently delete it without a concrete owner-approved target and retained backup.

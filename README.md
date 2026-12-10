@@ -1,5 +1,7 @@
 # AROFINE · ColdBrew Cà Phê và Trà Đặc sản
 
+Website: **https://arofine-production.vercel.app/**. Link `arofine-cafe-order.vercel.app` tiếp tục dùng qua chuyển hướng sang website chính.
+
 Website chính thức thay bản Next.js cũ trong cùng repository; giữ lịch sử Git. Giao diện A đã duyệt: xanh `#153B74`, kem `#F1F0EA`, logo/mascot và ưu tiên điện thoại.
 
 Khách xem menu, chọn món, giỏ và soạn đơn Messenger không cần ChatGPT. Server tính lại giá, phụ phí và phí giao. Mở Messenger chưa phải gửi hay xác nhận đơn; bản soạn được lưu dưới trạng thái draft. Chủ quán đăng nhập riêng tại `/admin` để quản lý món, giá, ảnh, nội dung nháp/xuất bản, thiết lập và đơn hàng.
@@ -41,3 +43,7 @@ Menu và 33 ảnh tham khảo THAIYEN theo yêu cầu chủ quán, chưa phải 
 Các audit cũ trong `docs/` ghi lịch sử ChatGPT Sites; hướng dẫn Vercel là chuẩn cho repository này. Raw source ClaudeKit có bản quyền không được đóng gói vào repository công khai.
 
 Database production đã được tạo riêng trong DAN ở Singapore. Vercel kết nối qua HTTPS server-to-server đến Edge Function `arofine-database`, xác thực bằng khóa riêng. Hàm khởi tạo đọc credential từ Vault rồi đóng kết nối bootstrap; mọi truy vấn ứng dụng dùng role hạn chế `arofine_runtime`. Khóa và Vault không nằm trong frontend/Git. Không có API SQL công khai cho trình duyệt.
+
+## GitHub và tự triển khai
+
+Nhánh `main` của repository này là nguồn production. Vercel project `arofine-production` đã liên kết chính thức với GitHub; push lên `main` sẽ tự build và triển khai. Nhánh/PR dùng preview có bảo vệ. Không seed lại database khi build/deploy. Project `arofine-cafe-order` cũ chỉ phục vụ chuyển hướng; cấu hình nằm trong `deploy/legacy-redirect/`.

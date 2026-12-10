@@ -3,8 +3,14 @@
   "type": "candidate-browser-layout-audit",
   "origin": "https://arofine-production.vercel.app/",
   "physicalDeviceVerified": false,
-  "keyboard": "visualViewport fixture only, not an OS keyboard",
+  "keyboard": "visualViewport fixture only, not an OS keyboard; keyboard assertions apply to touch contexts",
   "orderCreation": "intercepted 401 in isolated test contexts; real preview API only",
+  "sourceSha256": {
+    "src/index.html": "97c0219a0dc7798428e487a3b26468e668e12439914442d8065ab65430171953",
+    "src/mobile.css": "1e6cbab3da0cf1927ba5f337b90d8033bd6680ab5bf36b68d8ea4d1b7fba810c",
+    "src/refinements.css": "23143b0242c32122c77a952cf4ebb880b3ecbea48225455ca717fdd971635c62",
+    "src/app.js": "0acd8ce94b07a09c2cea84b3e1516b5071277054730c7f04f3bd42b5e442be4b"
+  },
   "matrix": [
     {
       "engine": "chromium",
@@ -17,6 +23,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -24,6 +31,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -33,6 +41,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -42,6 +51,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -51,6 +61,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -60,6 +71,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -69,6 +81,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -78,6 +91,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -87,6 +101,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -96,6 +111,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -112,6 +128,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -119,6 +136,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -128,6 +146,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -137,6 +156,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -146,6 +166,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -155,6 +176,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -164,6 +186,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -173,6 +196,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -182,6 +206,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -191,6 +216,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -207,6 +233,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -214,6 +241,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -223,6 +251,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -232,6 +261,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -241,6 +271,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -250,6 +281,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -259,6 +291,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -268,6 +301,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -277,6 +311,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -286,6 +321,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -302,6 +338,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -309,6 +346,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -318,6 +356,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -327,6 +366,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -336,6 +376,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -345,6 +386,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -354,6 +396,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -363,6 +406,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -372,6 +416,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -381,6 +426,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -397,6 +443,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -404,6 +451,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -413,6 +461,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -422,6 +471,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -431,6 +481,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -440,6 +491,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -449,6 +501,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -458,6 +511,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -467,6 +521,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -476,6 +531,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -492,6 +548,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -499,6 +556,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -508,6 +566,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -517,6 +576,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -526,6 +586,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -535,6 +596,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -544,6 +606,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -553,6 +616,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -562,6 +626,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -571,6 +636,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -587,6 +653,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": null,
       "checks": [
         {
           "stage": "home",
@@ -594,6 +661,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -603,6 +671,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -612,6 +681,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -621,6 +691,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": null
         },
@@ -630,6 +701,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -639,6 +711,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -648,6 +721,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -657,6 +731,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -666,6 +741,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         }
@@ -682,6 +758,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -689,6 +766,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -698,6 +776,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -707,6 +786,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -716,6 +796,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -725,6 +806,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -734,6 +816,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -743,6 +826,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -752,6 +836,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -761,6 +846,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -777,6 +863,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -784,6 +871,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -793,6 +881,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -802,6 +891,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -811,6 +901,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -820,6 +911,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -829,6 +921,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -838,6 +931,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -847,6 +941,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -856,6 +951,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -872,6 +968,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -879,6 +976,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -888,6 +986,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -897,6 +996,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -906,6 +1006,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -915,6 +1016,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -924,6 +1026,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -933,6 +1036,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -942,6 +1046,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -951,6 +1056,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -967,6 +1073,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -974,6 +1081,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -983,6 +1091,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -992,6 +1101,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1001,6 +1111,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -1010,6 +1121,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1019,6 +1131,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1028,6 +1141,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1037,6 +1151,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1046,6 +1161,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -1062,6 +1178,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -1069,6 +1186,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1078,6 +1196,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1087,6 +1206,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1096,6 +1216,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -1105,6 +1226,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1114,6 +1236,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1123,6 +1246,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1132,6 +1256,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1141,6 +1266,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -1157,6 +1283,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": true,
       "checks": [
         {
           "stage": "home",
@@ -1164,6 +1291,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1173,6 +1301,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1182,6 +1311,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1191,6 +1321,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": null
         },
@@ -1200,6 +1331,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1209,6 +1341,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1218,6 +1351,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1227,6 +1361,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         },
@@ -1236,6 +1371,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": [],
           "minimumInputFontPx": 16
         }
@@ -1252,6 +1388,7 @@
       "pageErrors": [],
       "searchCount": 1,
       "formDataRetained": true,
+      "keyboardSubmitReachable": null,
       "checks": [
         {
           "stage": "home",
@@ -1259,6 +1396,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": null,
           "closeHitTarget": null,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1268,6 +1406,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1277,6 +1416,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1286,6 +1426,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": null
         },
@@ -1295,6 +1436,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1304,6 +1446,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1313,6 +1456,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1322,6 +1466,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         },
@@ -1331,6 +1476,7 @@
           "dialogOverflowPx": 0,
           "closeVisible": true,
           "closeHitTarget": true,
+          "focusedInputCoveredByClose": false,
           "smallTouchTargets": null,
           "minimumInputFontPx": 16
         }

@@ -563,6 +563,7 @@ dialog::backdrop {
 }
 .modal {
   border-radius: 0;
+  scroll-padding-top: 96px;
 }
 .modal h2 {
   letter-spacing: -0.03em;
@@ -606,8 +607,10 @@ dialog::backdrop {
 /* Keep dismiss available while the sheet scrolls, including above a keyboard. */
 .dialog-toolbar {
   position: sticky;
-  top: 12px;
-  height: 0;
+  top: 0;
+  height: 44px;
+  margin-bottom: 12px;
+  background: var(--paper);
   z-index: 5;
 }
 .modal .dialog-toolbar .dialog-close {

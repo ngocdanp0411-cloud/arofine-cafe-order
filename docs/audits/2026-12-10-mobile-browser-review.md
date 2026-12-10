@@ -4,7 +4,7 @@ Trang khách: https://arofine-production.vercel.app/. Mobile là chuẩn duyệt
 
 ## Lỗi quan sát được và cách sửa
 
-- Khi cuộn popup chọn món hoặc checkout xuống dưới, nút đóng tuyệt đối cuộn khỏi vùng nhìn. Chuyển nút vào một thanh ghim trong chính dialog, giữ được cả thao tác chạm và focus hiện hành. Áp dụng cho chi tiết món, giỏ, checkout và lịch sử.
+- Khi cuộn popup chọn món hoặc checkout xuống dưới, nút đóng tuyệt đối cuộn khỏi vùng nhìn. Chuyển nút vào một thanh ghim có vùng nền riêng trong chính dialog, giữ được cả thao tác chạm và focus hiện hành. Chừa khoảng cuộn phía trên cho ô đang nhập và giảm khoảng cuộn dư ở vùng nhìn thấp; kiểm tra ô nhập không bị nút đóng đè và có thể cuộn tới nút xem lại khi fixture bàn phím còn mở. Áp dụng cho chi tiết món, giỏ, checkout và lịch sử.
 - Các nút chữ ngắn “Menu”, “V60”, “Xóa” có vùng chạm rộng khoảng 34–39px. Nâng tối thiểu lên 44px, giữ nhãn và hình ảnh.
 - Điện thoại xoay ngang vượt 760px rơi vào một số quy tắc desktop: “Quay lại giỏ hàng” cao 32px và sửa/xóa món cao 40px. Bổ sung kích thước chạm cho thiết bị con trỏ thô tới 1024px.
 - Chữ trong ô xem lại đơn còn 14px khi xoay ngang; thống nhất 16px để đọc nội dung đặt hàng dễ hơn.

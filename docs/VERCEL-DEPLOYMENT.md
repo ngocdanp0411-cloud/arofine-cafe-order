@@ -33,3 +33,17 @@ Vercel project `arofine-cafe-order`, team `ngocdanp0411-clouds-projects`, Node.j
 ## Vận hành
 
 Theo dõi quota/chi tiêu Vercel và database. Free tier có thể pause khi ít sử dụng; chọn gói phù hợp trước vận hành liên tục. Không log số điện thoại, địa chỉ, password hoặc connection URL. Sao lưu trước migration. Git redeploy giữ dữ liệu CMS, không tự seed trong build/mỗi request.
+
+
+## Kết nối đang dùng: HTTPS server-to-server
+
+Project Supabase: `arofine-production`, ref `cuukdaaccbgddmsqgkdg`, tổ chức DAN, Singapore. Schema và RLS đã áp dụng. Supabase không cấp thông tin transaction pooler qua kết nối công cụ hiện có, nên bản này dùng HTTPS transport thay cho việc đoán hostname.
+
+- Source: `supabase/functions/arofine-database/`, `server/database-gateway.mjs`, `server/gateway-client.mjs`, `server/database-wire.mjs`.
+- Function kiểm tra Bearer secret riêng (SHA-256 so sánh hằng thời gian), chỉ nhận POST JSON có giới hạn. Vì tự xác thực API key nên `verify_jwt=false`; không dựa vào anon/publishable key để cấp quyền database.
+- Bootstrap chỉ đọc đúng credential Vault `arofine_runtime_password` và hash trong `arofine.gateway_configuration`, rồi đóng kết nối. SQL của ứng dụng chạy bằng LOGIN role hạn chế. Role không đọc Vault, auth hoặc cấu hình gateway; không có DDL/CREATEROLE/BYPASSRLS.
+- `AROFINE_DB_GATEWAY_TOKEN` chỉ đặt trong Vercel environment; hash nằm trong bảng riêng có RLS và không cấp quyền cho client/runtime. Không commit khóa, không đưa vào browser, không CORS cho browser và không log SQL/parameters.
+- Mỗi D1-compatible batch được gửi một lần và chạy trong transaction PostgreSQL thật. Binary dùng wire format riêng; gateway body tối đa 12 MB để seed 34 ảnh trong một transaction. Upload của chủ quán qua Vercel vẫn tối đa 4 MB.
+- Gateway được gọi tại Singapore bằng `x-region`; khi region lỗi cần chủ hạ tầng chủ động đổi vùng hoặc dùng direct pooler. Mỗi instance tối đa 3 connection, statement timeout 15 giây; HTTP timeout 25 giây.
+- Seed qua transport: gọi `seedPostgres` trong `scripts/seed-postgres.mjs` với `createGatewayDatabase`, không cần xuất password của postgres. Script CLI hỗ trợ `DATABASE_URL` là lựa chọn khác.
+- Rotate key: thay hash trong cấu hình riêng, cập nhật secret Vercel, redeploy gateway để làm mới cache bootstrap và redeploy website. Rotate DB password đồng thời cập nhật Vault rồi redeploy gateway. Không cấp key này cho khách; nó có quyền đọc/ghi dữ liệu ứng dụng tương đương credential DB.

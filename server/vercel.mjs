@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { handleRequest, secure } from "./index.mjs";
 import { createPostgresDatabase } from "./postgres.mjs";
 import { createPostgresMedia } from "./postgres-media.mjs";
+import { createGatewayDatabase } from "./gateway-client.mjs";
 import { createAuth } from "./auth.mjs";
 
 let database, assetPromise;
@@ -21,7 +22,9 @@ export function createVercelHandler({ db, env, media, getAssets = assets } = {})
       const runtime = env ?? process.env;
       if (!runtime.AROFINE_SESSION_SECRET || !runtime.AROFINE_SETUP_TOKEN_SHA256)
         return secure(Response.json({ error: "Website đang được cấu hình. Vui lòng quay lại sau." }, { status: 503, headers: { "retry-after": "300" } }), true);
-      const DB = db ?? (database ??= createPostgresDatabase(runtime.DATABASE_URL));
+      const DB = db ?? (database ??= runtime.AROFINE_DB_GATEWAY_URL
+        ? createGatewayDatabase(runtime.AROFINE_DB_GATEWAY_URL, runtime.AROFINE_DB_GATEWAY_TOKEN)
+        : createPostgresDatabase(runtime.DATABASE_URL));
       // Headers from browsers/proxies cannot assert an owner or use a maintenance key.
       const headers = new Headers(incoming.headers);
       for (const key of [...headers.keys()]) if (key.startsWith("oai-authenticated-") || key === "x-arofine-service-key") headers.delete(key);

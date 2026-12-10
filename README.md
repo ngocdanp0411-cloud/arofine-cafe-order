@@ -28,7 +28,7 @@ Test gồm giá, idempotency, trạng thái đơn, quyền quản trị, CMS, up
 
 ## Triển khai
 
-Xem [hướng dẫn Vercel](docs/VERCEL-DEPLOYMENT.md). Biến server-only: `DATABASE_URL`, `AROFINE_SESSION_SECRET`, `AROFINE_SETUP_TOKEN_SHA256`. Không đưa credential vào Git, frontend, log hay biến `NEXT_PUBLIC_*`.
+Xem [hướng dẫn Vercel](docs/VERCEL-DEPLOYMENT.md). Biến server-only: `AROFINE_SESSION_SECRET`, `AROFINE_SETUP_TOKEN_SHA256` và kết nối DB. Bản triển khai hiện tại dùng `AROFINE_DB_GATEWAY_URL` + `AROFINE_DB_GATEWAY_TOKEN`; cũng hỗ trợ `DATABASE_URL` trực tiếp khi có transaction pooler phù hợp. Không đưa credential vào Git, frontend, log hay biến `NEXT_PUBLIC_*`.
 
 Build chỉ đưa font/ảnh runtime và robots vào `public/`. Preview/deployment URL giữ bảo vệ Vercel; canonical production domain dành cho khách công khai. Admin luôn yêu cầu mật khẩu riêng.
 
@@ -39,3 +39,5 @@ Menu và 33 ảnh tham khảo THAIYEN theo yêu cầu chủ quán, chưa phải 
 `data/deployment-catalog.json` chỉ chứa catalog, nội dung đã xuất bản và thông tin ảnh công khai. Đơn cũ, bản nháp chưa xuất bản, password, session và credential không commit. Seed chỉ chạy với database mới hoàn toàn trống và từ chối ghi đè dữ liệu chủ quán.
 
 Các audit cũ trong `docs/` ghi lịch sử ChatGPT Sites; hướng dẫn Vercel là chuẩn cho repository này. Raw source ClaudeKit có bản quyền không được đóng gói vào repository công khai.
+
+Database production đã được tạo riêng trong DAN ở Singapore. Vercel kết nối qua HTTPS server-to-server đến Edge Function `arofine-database`, xác thực bằng khóa riêng. Hàm khởi tạo đọc credential từ Vault rồi đóng kết nối bootstrap; mọi truy vấn ứng dụng dùng role hạn chế `arofine_runtime`. Khóa và Vault không nằm trong frontend/Git. Không có API SQL công khai cho trình duyệt.

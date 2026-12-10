@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { createPostgresDatabase } from "../server/postgres.mjs";
+import { createGatewayDatabase } from "../server/gateway-client.mjs";
 export async function seedPostgres(db, catalog, mediaLoader) {
   for (const table of ["products", "settings", "site_content", "media", "media_objects", "orders", "admin_accounts"])
     if (Number((await db.prepare(`SELECT COUNT(*) AS count FROM ${table}`).first()).count) !== 0)
@@ -25,7 +26,9 @@ export async function seedPostgres(db, catalog, mediaLoader) {
   return { products: catalog.products.length, media: catalog.media.length, publishedVersion: catalog.published.version };
 }
 if (process.argv[1]?.endsWith("seed-postgres.mjs")) {
-  const db = createPostgresDatabase(process.env.DATABASE_URL);
+  const db = process.env.AROFINE_DB_GATEWAY_URL
+    ? createGatewayDatabase(process.env.AROFINE_DB_GATEWAY_URL, process.env.AROFINE_DB_GATEWAY_TOKEN)
+    : createPostgresDatabase(process.env.DATABASE_URL);
   try {
     const catalog = JSON.parse(await readFile("data/deployment-catalog.json", "utf8"));
     console.log(await seedPostgres(db, catalog, (id) => readFile("data/deployment-media/" + id)));

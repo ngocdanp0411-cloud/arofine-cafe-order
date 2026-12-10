@@ -5,6 +5,8 @@ import { PGlite } from "@electric-sql/pglite";
 import { postgresAdapter, postgresParameters } from "../server/postgres.mjs";
 import { createVercelHandler } from "../server/vercel.mjs";
 import { digest } from "../server/auth.mjs";
+import { createDatabaseGateway } from "../server/database-gateway.mjs";
+import { createGatewayDatabase } from "../server/gateway-client.mjs";
 import { seedPostgres } from "../scripts/seed-postgres.mjs";
 
 function client(pg) {
@@ -18,14 +20,19 @@ test("Postgres translation preserves literals and comments", () => {
   assert.equal(postgresParameters("SELECT '?' AS s, ? AS a, 'it''s?' AS b -- ?\n, ? /* ? */"), "SELECT '?' AS s, $1 AS a, 'it''s?' AS b -- ?\n, $2 /* ? */");
 });
 
-test("Vercel on Postgres: private owner auth, public ordering, durable media, isolation and revocation", async (t) => {
+test("Vercel through authenticated Postgres HTTPS transport: owner auth, ordering, bytea, isolation and revocation", async (t) => {
   const pg = new PGlite(); t.after(() => pg.close());
   await pg.exec("CREATE ROLE anon; CREATE ROLE authenticated; CREATE ROLE arofine_runtime;");
   await pg.exec(await readFile("db/postgres-schema.sql", "utf8"));
   await pg.exec("SET ROLE anon");
   await assert.rejects(pg.query("SELECT * FROM arofine.admin_accounts"), /permission denied/);
   await pg.exec("RESET ROLE; SET ROLE arofine_runtime; SET search_path TO arofine;");
-  const db = postgresAdapter(client(pg));
+  const token = "7".repeat(64);
+  const gateway = createDatabaseGateway({ client: client(pg), expectedHash: digest(token) });
+  const db = createGatewayDatabase("https://database.test/transport", token, (url, options) => gateway(new Request(url, options)));
+  assert.equal((await gateway(new Request("https://database.test/transport", { method: "POST" }))).status, 401);
+  const denied = await gateway(new Request("https://database.test/transport", { method: "POST", headers: { authorization: "Bearer " + token, "content-type": "application/json" }, body: JSON.stringify({ transaction: false, statements: [{ sql: "DROP TABLE products", args: [] }] }) }));
+  assert.equal(denied.status, 400);
   const catalog = JSON.parse(await readFile("data/deployment-catalog.json", "utf8"));
   await seedPostgres(db, catalog, (id) => readFile("data/deployment-media/" + id));
   await assert.rejects(seedPostgres(db, catalog, () => null), /nonempty/);

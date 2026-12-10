@@ -80,3 +80,9 @@ Sheet chọn món/giỏ/checkout dùng visualViewport khi có để co chiều c
 ## Ảnh món không có nút đè — 09/12/2026
 
 Bỏ dấu cộng nổi trên ảnh món ở mọi kích thước, kể cả placeholder. Ảnh vẫn bấm được để mở lựa chọn; thao tác có nhãn “Tùy chọn” nằm trong phần tên/giá, tách khỏi ảnh. Giữ nguyên dấu cộng số lượng trong dialog và giỏ. Không thay pixel, crop hoặc bóng ảnh nguồn.
+
+## Rà điện thoại và popup — 10/12/2026
+
+Mobile tiếp tục là chuẩn duyệt mặc định cho mọi thay đổi. Rà cả màn hình dọc 320/360/390/430px và điện thoại xoay ngang rộng hơn breakpoint 760px; vùng chạm không được thu nhỏ khi xoay. Các nút chữ ngắn vẫn có vùng chạm tối thiểu 44×44px. Thanh đóng của từng dialog ghim trong vùng cuộn để khách luôn thoát được khi đọc nội dung dài hoặc bàn phím làm giảm vùng nhìn. Giữ input ít nhất 16px và khả năng zoom của trình duyệt.
+
+Bằng chứng lần rà này phân biệt viewport Chromium/WebKit, mô phỏng vùng bàn phím và smartphone vật lý; không gọi kiểm tra giả lập là nghiệm thu iPhone/Android thật. Xem docs/audits/2026-12-10-mobile-browser-review.md.

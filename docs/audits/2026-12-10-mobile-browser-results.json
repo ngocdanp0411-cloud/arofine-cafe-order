@@ -1,0 +1,1345 @@
+{
+  "date": "2026-12-10",
+  "type": "candidate-browser-layout-audit",
+  "origin": "https://arofine-production.vercel.app/",
+  "physicalDeviceVerified": false,
+  "keyboard": "visualViewport fixture only, not an OS keyboard",
+  "orderCreation": "intercepted 401 in isolated test contexts; real preview API only",
+  "matrix": [
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 320,
+        "height": 640
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 360,
+        "height": 740
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 1024,
+        "height": 600
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "touchContext": false,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 320,
+        "height": 640
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 360,
+        "height": 740
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 1024,
+        "height": 600
+      },
+      "touchContext": true,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": [],
+          "minimumInputFontPx": 16
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "touchContext": false,
+      "candidateSource": true,
+      "pageErrors": [],
+      "searchCount": 1,
+      "formDataRetained": true,
+      "checks": [
+        {
+          "stage": "home",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": null,
+          "closeHitTarget": null,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "product-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "cart",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": null
+        },
+        {
+          "stage": "checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "checkout-scrolled",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "keyboard-overlay-fixture",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "review",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        },
+        {
+          "stage": "rotated-checkout",
+          "pageOverflowPx": 0,
+          "dialogOverflowPx": 0,
+          "closeVisible": true,
+          "closeHitTarget": true,
+          "smallTouchTargets": null,
+          "minimumInputFontPx": 16
+        }
+      ]
+    }
+  ],
+  "requiredChecks": {
+    "syntax": "passed",
+    "unitAndIntegrationTests": 47,
+    "build": "passed"
+  }
+}

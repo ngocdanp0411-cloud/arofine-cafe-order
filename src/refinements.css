@@ -603,6 +603,27 @@ dialog::backdrop {
   top: 12px;
   right: 12px;
 }
+/* Keep dismiss available while the sheet scrolls, including above a keyboard. */
+.dialog-toolbar {
+  position: sticky;
+  top: 12px;
+  height: 0;
+  z-index: 5;
+}
+.modal .dialog-toolbar .dialog-close {
+  top: 0;
+  right: 0;
+}
+.product-modal .dialog-toolbar .dialog-close {
+  right: 12px;
+}
+.checkout-modal > .eyebrow {
+  padding-right: 52px;
+}
+.product-detail-copy > p:not(.eyebrow),
+.modal #order-message {
+  font-size: 16px;
+}
 .choice-group legend,
 .checkout-payment legend {
   font-size: 16px;

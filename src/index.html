@@ -168,19 +168,23 @@
           <path d="M12 5v14M5 12h14"></path></svg></span>
     </button>
     <dialog id="product-dialog" class="modal product-modal" aria-labelledby="product-title">
-      <button class="dialog-close" aria-label="Đóng chi tiết món">
-        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
-          <path d="m6 6 12 12M18 6 6 18"></path>
-        </svg>
-      </button>
+      <div class="dialog-toolbar">
+        <button class="dialog-close" aria-label="Đóng chi tiết món">
+          <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
       <div id="product-detail"></div>
     </dialog>
     <dialog id="bag-dialog" class="modal bag-modal cart-drawer" aria-labelledby="bag-title">
-      <button class="dialog-close" aria-label="Đóng giỏ hàng">
-        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
-          <path d="m6 6 12 12M18 6 6 18"></path>
-        </svg>
-      </button>
+      <div class="dialog-toolbar">
+        <button class="dialog-close" aria-label="Đóng giỏ hàng">
+          <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
       <header class="drawer-heading">
         <p class="eyebrow">YOUR FINE PICKS.</p>
         <h2 id="bag-title">Giỏ hàng của bạn</h2>
@@ -206,11 +210,13 @@
       </div>
     </dialog>
     <dialog id="checkout-dialog" class="modal checkout-modal" aria-labelledby="checkout-title">
-      <button class="dialog-close" aria-label="Đóng thông tin đặt hàng">
-        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
-          <path d="m6 6 12 12M18 6 6 18"></path>
-        </svg>
-      </button>
+      <div class="dialog-toolbar">
+        <button class="dialog-close" aria-label="Đóng thông tin đặt hàng">
+          <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
       <p class="eyebrow" id="checkout-step">THÔNG TIN NHẬN HÀNG</p>
       <h2 id="checkout-title" tabindex="-1">Một chút nữa là xong.</h2>
       <form id="checkout-form">
@@ -267,11 +273,13 @@
       </section>
     </dialog>
     <dialog id="orders-dialog" class="modal orders-modal" aria-label="Đơn của tôi">
-      <button class="dialog-close" aria-label="Đóng đơn hàng">
-        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
-          <path d="m6 6 12 12M18 6 6 18"></path>
-        </svg>
-      </button>
+      <div class="dialog-toolbar">
+        <button class="dialog-close" aria-label="Đóng đơn hàng">
+          <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+      </div>
       <div id="orders-content"></div>
     </dialog>
     <div id="notification" role="status" aria-live="polite"></div>

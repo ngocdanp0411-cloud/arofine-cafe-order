@@ -1,0 +1,23 @@
+{
+  "url": "https://arofine-cafe-order.vercel.app",
+  "anonymousAccess": true,
+  "activeProducts": 34,
+  "guestDraftCreated": true,
+  "idempotencyPassed": true,
+  "guestIsolationPassed": true,
+  "forgedAdminRejected": true,
+  "previewPrivate": true,
+  "productImageLoads": true,
+  "ownerActivated": false,
+  "sentMessages": 0,
+  "sourceCommit": "875389a0bcecfc834cd490a022784e83e6d12b1f",
+  "deployment": "dpl_9McSu9Hn9FkdNpnnLXSbwTbsHsFL",
+  "automatedTestsPassed": 47,
+  "runtimeDependencyVulnerabilities": 0,
+  "mediaHashesVerified": 34,
+  "temporaryQADraftRemoved": true,
+  "supabaseIssues": 0,
+  "githubPushed": false,
+  "githubBlocker": "Write operations return 403 Resource not accessible by integration",
+  "ownerActivationPending": true
+}

@@ -1,30 +1,17 @@
-# Dependencies
+dist/
 node_modules/
+*.tgz
+.env*
+.local/
+.agents/skills/ck-engineer-*/
+.agents/skills/ck-marketing-*/
+.build/
+node_modules/
+.wrangler/
 
-# Next.js
-.next/
-out/
-*.tsbuildinfo
-next-env.d.ts
+!.env.example
 
-# Env & secrets
-.env
-.env*.local
-*.pem
-*.key
+.vercel/
+.local/
 
-# Logs
-*.log
-npm-debug.log*
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editor
-.vscode/
-.idea/
-*.swp
-
-# Screenshots & tmp
-/tmp/
+public/

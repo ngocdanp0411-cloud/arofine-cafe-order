@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796353105292,
+      "tag": "0000_store_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796380985307,
+      "tag": "0001_messenger_checkout",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796385193357,
+      "tag": "0002_content_and_media",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796615414903,
+      "tag": "0003_product_available_sizes",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,3535 @@
+{
+  "summary": {
+    "fails": 70,
+    "reflex": 309,
+    "warns": 12,
+    "waived": 0,
+    "rejected": 0,
+    "answered": 0,
+    "dismissed": 0,
+    "notes": 0,
+    "files": 3,
+    "render": "off"
+  },
+  "findings": [
+    {
+      "gate": "7a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 481,
+      "evidence": "pure #fff: color: #fff (.product-mini-label)",
+      "fix": "Tint the base toward the anchor hue"
+    },
+    {
+      "gate": "7a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 512,
+      "evidence": "pure #fff: color: white (.product-hover-label)",
+      "fix": "Tint the base toward the anchor hue"
+    },
+    {
+      "gate": "7a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 591,
+      "evidence": "pure #fff: color: white (.image-credit)",
+      "fix": "Tint the base toward the anchor hue"
+    },
+    {
+      "gate": "10a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 133,
+      "evidence": "transitioning right on .nav-row nav a:after",
+      "fix": "Animate transform or opacity instead"
+    },
+    {
+      "gate": "19",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 6,
+      "evidence": "dash \"—\" in copy",
+      "fix": "A comma, a colon, a full stop or parentheses; never a dash"
+    },
+    {
+      "gate": "20",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1,
+      "evidence": "no Hallmark stamp on the first non-empty line of any CSS",
+      "fix": "The stamp comment is line 1 of the CSS; only @charset may precede it"
+    },
+    {
+      "gate": "39a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1632,
+      "evidence": "disabled via opacity alone on .button:disabled",
+      "fix": "Three disabled channels: fill, ink and cursor, plus the disabled attribute"
+    },
+    {
+      "gate": "39a",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2008,
+      "evidence": "disabled via opacity alone on .stepper button:disabled",
+      "fix": "Three disabled channels: fill, ink and cursor, plus the disabled attribute"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 77,
+      "evidence": "font-family literal \"AroDisplay, AroSans, sans-serif\" on h1, h2, h3",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 272,
+      "evidence": "colour literal #e8d9c4 outside tokens (background on .photo-mat)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 302,
+      "evidence": "font-family literal \"AroDisplay, sans-serif\" on .hero-sticker",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 445,
+      "evidence": "colour literal #ddd3bc outside tokens (background on .product-image)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 481,
+      "evidence": "colour literal #fff outside tokens (color on .product-mini-label)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 482,
+      "evidence": "colour literal #0009 outside tokens (text-shadow on .product-mini-label)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 488,
+      "evidence": "colour literal #0003 outside tokens (background on .product-image:after)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 488,
+      "evidence": "colour literal #0004 outside tokens (background on .product-image:after)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 594,
+      "evidence": "colour literal #0008 outside tokens (text-shadow on .image-credit)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 747,
+      "evidence": "colour literal #666 outside tokens (color on .review-notes)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 782,
+      "evidence": "colour literal #111a30a6 outside tokens (background on dialog::backdrop)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 842,
+      "evidence": "colour literal #666 outside tokens (color on .dialog-note)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 886,
+      "evidence": "colour literal #666 outside tokens (color on .empty-note)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1627,
+      "evidence": "colour literal #9b221d outside tokens (color on .form-error)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1863,
+      "evidence": "colour literal #153b7433 outside tokens (box-shadow on .sticky-bag)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1864,
+      "evidence": "colour literal #ffffff26 outside tokens (border on .sticky-bag)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1883,
+      "evidence": "colour literal #ffffff60 outside tokens (border on .sticky-bag-count)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1899,
+      "evidence": "colour literal #e5e5dc outside tokens (background on .product-modal .detail-image)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1909,
+      "evidence": "colour literal #0001 outside tokens (box-shadow on .product-modal .dialog-close)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1957,
+      "evidence": "colour literal #153b7409 outside tokens (background on .choice-chip:has(input:checke…)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2061,
+      "evidence": "colour literal #e4e6dd outside tokens (background on .bag-thumb)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2190,
+      "evidence": "colour literal #153b7409 outside tokens (background on .bank-info, .handoff-note)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2423,
+      "evidence": "colour literal #ffffff25 outside tokens (background on .cms-group)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2480,
+      "evidence": "colour literal #ffffff60 outside tokens (background on .editor-image-preview)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "48",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2521,
+      "evidence": "colour literal #e8e9e1 outside tokens (background on .media-card > img)",
+      "fix": "Lift the value into the token block"
+    },
+    {
+      "gate": "50",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 571,
+      "evidence": "bare 1.05fr track holds images (.moments-section)",
+      "fix": "Use minmax(0, 1fr) for image tracks"
+    },
+    {
+      "gate": "50",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 636,
+      "evidence": "bare 1.5fr track holds images (.story-section)",
+      "fix": "Use minmax(0, 1fr) for image tracks"
+    },
+    {
+      "gate": "50",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1208,
+      "evidence": "bare 1fr track holds images (.moments-section)",
+      "fix": "Use minmax(0, 1fr) for image tracks"
+    },
+    {
+      "gate": "50",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1250,
+      "evidence": "bare 1fr track holds images (.story-section)",
+      "fix": "Use minmax(0, 1fr) for image tracks"
+    },
+    {
+      "gate": "50",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1460,
+      "evidence": "bare 1.15fr track holds images (.story-section)",
+      "fix": "Use minmax(0, 1fr) for image tracks"
+    },
+    {
+      "gate": "50",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1520,
+      "evidence": "bare 1fr track holds images (.story-section)",
+      "fix": "Use minmax(0, 1fr) for image tracks"
+    },
+    {
+      "gate": "54",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 130,
+      "evidence": "eyebrow \"THE DAY IS YOURS.\" before <h2>",
+      "fix": "Cut it; the heading already says this (craft.md § 7 has twelve other openings)"
+    },
+    {
+      "gate": "54",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 177,
+      "evidence": "eyebrow \"YOUR FINE PICKS.\" before <h2>",
+      "fix": "Cut it; the heading already says this (craft.md § 7 has twelve other openings)"
+    },
+    {
+      "gate": "56",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 2394,
+      "evidence": "two sticky top:0 elements: .site-header + .cms-toolbar",
+      "fix": "Offset the second sticky by banner height"
+    },
+    {
+      "gate": "62",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 514,
+      "evidence": ".product-hover-label is hidden at rest (opacity: 0) and depends on a script to appear",
+      "fix": "Visible by default: scope the hidden state under a .js class the script adds, or animate from visible with @starting-style"
+    },
+    {
+      "gate": "62",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 897,
+      "evidence": "#notification is hidden at rest (opacity: 0) and depends on a script to appear",
+      "fix": "Visible by default: scope the hidden state under a .js class the script adds, or animate from visible with @starting-style"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 37,
+      "evidence": "\"TÌM LY CỦA BẠN\" typed in capitals at 14px (<span>)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 40,
+      "evidence": "\"YOUR DAILY DOSE OF GOOD.\" typed in capitals at 12px (<p class=\"eyebrow\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 46,
+      "evidence": "\"TAKE A BREAK. MAKE IT AROFINE.\" typed in capitals at 15px (<div class=\"campaign-statement\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 46,
+      "evidence": "\"A BREAK.\" typed in capitals at 14px (<b>)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 46,
+      "evidence": "\"MAKE IT AROFINE.\" typed in capitals at 14px (<small>)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 46,
+      "evidence": "\"THREE MOODS. ONE FINE DAY.\" typed in capitals at 15px (<div class=\"campaign-photo-note\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 46,
+      "evidence": "\"THREE MOODS. ONE FINE DAY.\" typed in capitals at 14px (<span class=\"photo-caption\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 48,
+      "evidence": "\"COFFEE / MATCHA / FRUIT TEA\" typed in capitals at 14px (<span class=\"hero-edition\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 48,
+      "evidence": "\"GOOD SIPS. FINE MOMENTS.\" typed in capitals at 15px (<div>)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 85,
+      "evidence": "\"A LITTLE TIME FOR YOURSELF.\" typed in capitals at 14px (<span class=\"image-credit\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 122,
+      "evidence": "\"TÌM GU CỦA BẠN\" typed in capitals at 14px (<a class=\"text-link\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 124,
+      "evidence": "\"COFFEE WITH CHARACTER. MATCHA W…\" typed in capitals at 12px (<div class=\"story-bottom\">)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 130,
+      "evidence": "\"THE DAY IS YOURS.\" typed in capitals at 12px (<p>)",
+      "fix": "Sentence case in the body face; capitals survive only as a wordmark or as the display voice"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 165,
+      "evidence": ".eyebrow: letter-spaced tracked 0.13em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 171,
+      "evidence": ".hero-edition: letter-spaced tracked 0.1em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 244,
+      "evidence": ".hero-side-note: letter-spaced tracked 0.11em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 315,
+      "evidence": ".hero-sticker small: letter-spaced tracked 0.04em at 9px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 321,
+      "evidence": ".photo-caption: letter-spaced tracked 0.12em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 328,
+      "evidence": ".hero-footer: letter-spaced tracked 0.08em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 472,
+      "evidence": ".product-mini-label: letter-spaced tracked 0.09em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 506,
+      "evidence": ".product-hover-label: letter-spaced tracked 0.06em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 537,
+      "evidence": ".product-category: letter-spaced tracked 0.09em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 587,
+      "evidence": ".image-credit: letter-spaced tracked 0.1em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 664,
+      "evidence": ".story-bottom: letter-spaced tracked 0.07em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 685,
+      "evidence": ".closing-inner > p: letter-spaced tracked 0.13em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "67",
+      "grade": "FAIL",
+      "tier": "floor",
+      "file": "src/styles.css",
+      "line": 1027,
+      "evidence": ".hero-head .eyebrow: letter-spaced tracked 0.06em at 12px in a label role",
+      "fix": "Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 69,
+      "evidence": "padding: 15px 22px (off the 4px scale) on .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 122,
+      "evidence": "padding-block: 15px (off the 4px scale) on .nav-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 123,
+      "evidence": "gap: 30px (off the 4px scale) on .nav-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 132,
+      "evidence": "gap: 30px (off the 4px scale) on .nav-row nav",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 153,
+      "evidence": "padding: 10px 0 10px 12px (off the 4px scale) on .bag-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 176,
+      "evidence": "margin-bottom: 26px (off the 4px scale) on .hero-head",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 246,
+      "evidence": "padding: 16px 18px (off the 4px scale) on .hero-sticker",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 260,
+      "evidence": "margin: 3px 0 5px (off the 4px scale) on .hero-sticker > b",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 273,
+      "evidence": "margin-top: 30px (off the 4px scale) on .hero-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 274,
+      "evidence": "padding: 21px 0 24px (off the 4px scale) on .hero-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 283,
+      "evidence": "padding: 18px 0 (off the 4px scale) on .brand-ribbon",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 310,
+      "evidence": "margin-bottom: 14px (off the 4px scale) on .section-heading .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 325,
+      "evidence": "margin-top: 30px (off the 4px scale) on .menu-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 326,
+      "evidence": "margin-bottom: 30px (off the 4px scale) on .menu-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 327,
+      "evidence": "gap: 30px (off the 4px scale) on .menu-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 331,
+      "evidence": "padding-block: 13px (off the 4px scale) on .menu-tabs button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 368,
+      "evidence": "gap: 18px (off the 4px scale) on .product-info",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 385,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on .product-info h3",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 406,
+      "evidence": "padding-top: 27px (off the 4px scale) on .price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 426,
+      "evidence": "margin-bottom: 22px (off the 4px scale) on .moments-copy .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 433,
+      "evidence": "margin-bottom: 26px (off the 4px scale) on .moments-copy h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 458,
+      "evidence": "padding: 8px 10px (off the 4px scale) on .image-credit",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 469,
+      "evidence": "gap: 26px 72px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 477,
+      "evidence": "margin-bottom: 18px (off the 4px scale) on .story-intro .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 495,
+      "evidence": "margin-top: 25px (off the 4px scale) on .story-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 503,
+      "evidence": "padding-block: 60px 42px (off the 4px scale) on .closing-inner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 516,
+      "evidence": "margin-top: 6px (off the 4px scale) on .closing-logo-image",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 520,
+      "evidence": "padding-top: 26px (off the 4px scale) on .closing-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 527,
+      "evidence": "padding-top: 38px (off the 4px scale) on .footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 553,
+      "evidence": "padding-block: 13px (off the 4px scale) on .store-notice",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 561,
+      "evidence": "padding: 13px 18px (off the 4px scale) on .sticky-bag",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 594,
+      "evidence": "margin-bottom: 9px (off the 4px scale) on .modal .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 631,
+      "evidence": "padding: 13px 14px (off the 4px scale) on .modal .choice-chip",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 663,
+      "evidence": "padding: 14px 16px (off the 4px scale) on .modal .product-submit-row > .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 666,
+      "evidence": "padding-top: 18px (off the 4px scale) on .product-submit-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 667,
+      "evidence": "gap: 14px (off the 4px scale) on .product-submit-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 673,
+      "evidence": "gap: 18px (off the 4px scale) on .cart-drawer .bag-item",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 727,
+      "evidence": "padding: 14px 20px (off the 4px scale) on #notification",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 744,
+      "evidence": "padding-left: 22px (off the 4px scale) on .admin-page .nav-row > strong",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 756,
+      "evidence": "padding-top: 35px (off the 4px scale) on .admin-main",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 764,
+      "evidence": "margin-bottom: 26px (off the 4px scale) on .admin-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 768,
+      "evidence": "padding: 14px 0 (off the 4px scale) on .admin-page .admin-tabs button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 774,
+      "evidence": "padding-block: 7px (off the 4px scale) on .admin-status",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 780,
+      "evidence": "gap: 18px (off the 4px scale) on .admin-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 809,
+      "evidence": "padding: 12px 14px (off the 4px scale) on .admin-card input:not([type=\"checkbox\"]), .admin-card textarea, .admin-card s…",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 870,
+      "evidence": "padding: 22px 26px (off the 4px scale) on .cms-group summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 877,
+      "evidence": "padding: 16px 26px 26px (off the 4px scale) on .cms-group-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 878,
+      "evidence": "gap: 8px 26px (off the 4px scale) on .cms-group-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 885,
+      "evidence": "padding-block: 14px 20px (off the 4px scale) on .cms-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 923,
+      "evidence": "padding: 11px (off the 4px scale) on .upload-label input[type=\"file\"]",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 933,
+      "evidence": "padding: 9px 12px (off the 4px scale) on input[type=\"file\"]::file-selector-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 971,
+      "evidence": "gap: 26px (off the 4px scale) on .hero-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 974,
+      "evidence": "padding-block: 10px (off the 4px scale) on .hero-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 993,
+      "evidence": "padding: 42px 30px (off the 4px scale) on .moments-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1020,
+      "evidence": "gap: 22px (off the 4px scale) on .nav-row nav",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1055,
+      "evidence": "margin-top: 26px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1065,
+      "evidence": "margin-top: 26px (off the 4px scale) on .hero-side-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1067,
+      "evidence": "gap: 14px (off the 4px scale) on .hero-side-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1076,
+      "evidence": "padding: 13px 15px (off the 4px scale) on .hero-sticker",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1095,
+      "evidence": "gap: 10px (off the 4px scale) on .explore-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1111,
+      "evidence": "gap: 22px (off the 4px scale) on .section-heading",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1120,
+      "evidence": "gap: 22px (off the 4px scale) on .menu-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1121,
+      "evidence": "margin-top: 26px (off the 4px scale) on .menu-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1137,
+      "evidence": "padding-top: 19px (off the 4px scale) on .product-info",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1144,
+      "evidence": "padding-top: 27px (off the 4px scale) on .product-info .price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1151,
+      "evidence": "margin-top: 30px (off the 4px scale) on .menu-caption",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1162,
+      "evidence": "padding: 45px var(--gutter) 48px (off the 4px scale) on .moments-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1171,
+      "evidence": "margin-top: 26px (off the 4px scale) on .moments-signature",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1187,
+      "evidence": "gap: 9px (off the 4px scale) on .story-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1188,
+      "evidence": "margin-top: 14px (off the 4px scale) on .story-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1191,
+      "evidence": "padding-block: 44px 30px (off the 4px scale) on .closing-inner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1199,
+      "evidence": "gap: 22px (off the 4px scale) on .closing-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1208,
+      "evidence": "gap: 22px (off the 4px scale) on .footer-top",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1222,
+      "evidence": "padding: 12px 15px (off the 4px scale) on .sticky-bag",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1237,
+      "evidence": "padding: 13px (off the 4px scale) on .modal .product-submit-row > .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1255,
+      "evidence": "gap: 10px (off the 4px scale) on .bag-item-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1275,
+      "evidence": "padding-block: 14px (off the 4px scale) on .admin-page .nav-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1302,
+      "evidence": "gap: 22px (off the 4px scale) on .admin-page .admin-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1303,
+      "evidence": "margin-bottom: 18px (off the 4px scale) on .admin-page .admin-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1310,
+      "evidence": "gap: 22px (off the 4px scale) on .admin-columns",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1313,
+      "evidence": "padding: 22px 20px (off the 4px scale) on .admin-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1325,
+      "evidence": "padding: 8px 20px 22px (off the 4px scale) on .cms-group-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1330,
+      "evidence": "gap: 10px (off the 4px scale) on .cms-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1350,
+      "evidence": "margin-top: 15px (off the 4px scale) on #restore-published",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1368,
+      "evidence": "padding-top: 10px (off the 4px scale) on .product-info .price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1533,
+      "evidence": "margin-top: 6px (off the 4px scale) on .campaign-statement > span:last-child",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1627,
+      "evidence": "padding: 11px 20px (off the 4px scale) on [data-surface=\"storefront\"] .menu-tabs button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1658,
+      "evidence": "gap: 14px 16px (off the 4px scale) on [data-surface=\"storefront\"] .product-info",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1664,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on [data-surface=\"storefront\"] .product-info h3",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1678,
+      "evidence": "padding-top: 26px (off the 4px scale) on [data-surface=\"storefront\"] .product-info .price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1713,
+      "evidence": "margin-bottom: 22px (off the 4px scale) on [data-surface=\"storefront\"] .moments-copy h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1720,
+      "evidence": "margin-bottom: 30px (off the 4px scale) on [data-surface=\"storefront\"] .moments-copy > p:not(.eyebrow)",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1763,
+      "evidence": "margin: 22px 0 0 (off the 4px scale) on [data-surface=\"storefront\"] .story-intro .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1774,
+      "evidence": "margin-bottom: 18px (off the 4px scale) on [data-surface=\"storefront\"] .story-copy > p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1868,
+      "evidence": "margin-top: 26px (off the 4px scale) on .campaign-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1874,
+      "evidence": "padding-block: 22px (off the 4px scale) on [data-surface=\"storefront\"] .brand-ribbon",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1882,
+      "evidence": "padding: 10px 13px (off the 4px scale) on [data-surface=\"storefront\"] .menu-tabs button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1891,
+      "evidence": "gap: 10px (off the 4px scale) on [data-surface=\"storefront\"] .product-customize",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 114,
+      "evidence": "gap: 25px (off the 4px scale) on .nav-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 118,
+      "evidence": "gap: 35px (off the 4px scale) on .nav-row nav",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 143,
+      "evidence": "padding: 10px (off the 4px scale) on .bag-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 156,
+      "evidence": "padding-top: 34px (off the 4px scale) on .hero",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 163,
+      "evidence": "margin-bottom: 25px (off the 4px scale) on .hero-head",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 184,
+      "evidence": "padding: 5px 0 20px (off the 4px scale) on .hero-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 203,
+      "evidence": "gap: 25px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 204,
+      "evidence": "margin-top: 42px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 215,
+      "evidence": "gap: 26px (off the 4px scale) on .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 216,
+      "evidence": "padding: 17px 22px (off the 4px scale) on .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 246,
+      "evidence": "gap: 21px (off the 4px scale) on .hero-side-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 260,
+      "evidence": "padding: 18px 0 26px (off the 4px scale) on .hero-art",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 332,
+      "evidence": "margin-top: 35px (off the 4px scale) on .hero-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 334,
+      "evidence": "padding: 22px 0 25px (off the 4px scale) on .hero-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 350,
+      "evidence": "padding: 21px 0 (off the 4px scale) on .brand-ribbon",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 368,
+      "evidence": "padding-top: 106px (off the 4px scale) on .menu-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 369,
+      "evidence": "padding-bottom: 110px (off the 4px scale) on .menu-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 375,
+      "evidence": "gap: 35px (off the 4px scale) on .section-heading",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 399,
+      "evidence": "gap: 26px (off the 4px scale) on .menu-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 433,
+      "evidence": "gap: 25px (off the 4px scale) on .product-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 533,
+      "evidence": "gap: 14px (off the 4px scale) on .product-info",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 534,
+      "evidence": "padding-top: 21px (off the 4px scale) on .product-info",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 541,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on .product-category",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 546,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on .product-info h3",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 561,
+      "evidence": "padding-top: 26px (off the 4px scale) on .price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 597,
+      "evidence": "padding: 70px clamp(35px, 5vw, 90px) (off the 4px scale) on .moments-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 604,
+      "evidence": "margin-bottom: 29px (off the 4px scale) on .moments-copy .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 610,
+      "evidence": "margin-bottom: 27px (off the 4px scale) on .moments-copy h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 620,
+      "evidence": "margin-bottom: 29px (off the 4px scale) on .moments-copy > p:not(.eyebrow)",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 633,
+      "evidence": "padding-top: 115px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 637,
+      "evidence": "gap: 35px 90px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 662,
+      "evidence": "margin-top: 5px (off the 4px scale) on .text-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 671,
+      "evidence": "padding-top: 27px (off the 4px scale) on .story-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 676,
+      "evidence": "margin-top: 65px (off the 4px scale) on .closing",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 682,
+      "evidence": "padding-top: 62px (off the 4px scale) on .closing-inner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 683,
+      "evidence": "padding-bottom: 42px (off the 4px scale) on .closing-inner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 706,
+      "evidence": "margin-top: 43px (off the 4px scale) on .closing-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 708,
+      "evidence": "padding-top: 30px (off the 4px scale) on .closing-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 715,
+      "evidence": "padding-top: 46px (off the 4px scale) on .footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 716,
+      "evidence": "padding-bottom: 30px (off the 4px scale) on .footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 722,
+      "evidence": "gap: 30px (off the 4px scale) on .footer-top",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 723,
+      "evidence": "padding-bottom: 38px (off the 4px scale) on .footer-top",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 744,
+      "evidence": "padding: 24px 0 35px (off the 4px scale) on .review-notes",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 771,
+      "evidence": "padding: 30px (off the 4px scale) on .modal",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 807,
+      "evidence": "margin-bottom: 25px (off the 4px scale) on .detail-image",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 817,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on .modal .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 832,
+      "evidence": "margin-left: 10px (off the 4px scale) on .detail-price span",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 840,
+      "evidence": "margin-top: 14px (off the 4px scale) on .dialog-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 850,
+      "evidence": "gap: 15px (off the 4px scale) on .bag-item",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 862,
+      "evidence": "margin-top: 7px (off the 4px scale) on .bag-item p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 867,
+      "evidence": "gap: 14px (off the 4px scale) on .stepper",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 882,
+      "evidence": "padding: 25px 0 (off the 4px scale) on .bag-total",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 885,
+      "evidence": "padding: 30px 0 (off the 4px scale) on .empty-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 895,
+      "evidence": "padding: 12px 22px (off the 4px scale) on #notification",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 910,
+      "evidence": "gap: 65px (off the 4px scale) on .hero-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 924,
+      "evidence": "gap: 26px (off the 4px scale) on .hero-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 945,
+      "evidence": "margin-top: 30px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 946,
+      "evidence": "gap: 18px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 972,
+      "evidence": "padding: 45px 35px (off the 4px scale) on .moments-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1010,
+      "evidence": "padding: 5px (off the 4px scale) on .bag-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1011,
+      "evidence": "gap: 7px (off the 4px scale) on .bag-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1022,
+      "evidence": "padding-top: 23px (off the 4px scale) on .hero",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1025,
+      "evidence": "margin-bottom: 23px (off the 4px scale) on .hero-head",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1039,
+      "evidence": "gap: 14px (off the 4px scale) on .hero-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1053,
+      "evidence": "margin-top: 27px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1054,
+      "evidence": "gap: 15px (off the 4px scale) on .hero-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1065,
+      "evidence": "padding: 14px 16px (off the 4px scale) on .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1066,
+      "evidence": "gap: 17px (off the 4px scale) on .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1078,
+      "evidence": "margin-top: 17px (off the 4px scale) on .hero-art",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1080,
+      "evidence": "padding: 0 0 19px (off the 4px scale) on .hero-art",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1099,
+      "evidence": "margin: 3px 0 (off the 4px scale) on .hero-sticker > b",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1109,
+      "evidence": "margin-top: 27px (off the 4px scale) on .hero-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1110,
+      "evidence": "padding: 17px 0 19px (off the 4px scale) on .hero-footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1115,
+      "evidence": "gap: 9px (off the 4px scale) on .explore-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1121,
+      "evidence": "padding: 17px 0 (off the 4px scale) on .brand-ribbon",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1125,
+      "evidence": "gap: 25px (off the 4px scale) on .brand-ribbon > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1131,
+      "evidence": "padding-top: 65px (off the 4px scale) on .menu-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1132,
+      "evidence": "padding-bottom: 65px (off the 4px scale) on .menu-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1139,
+      "evidence": "margin-bottom: 17px (off the 4px scale) on .section-heading .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1158,
+      "evidence": "padding: 10px 0 (off the 4px scale) on .menu-tabs button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1162,
+      "evidence": "gap: 30px 13px (off the 4px scale) on .product-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1182,
+      "evidence": "padding-top: 15px (off the 4px scale) on .product-info",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1201,
+      "evidence": "margin-top: 10px (off the 4px scale) on .price",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1225,
+      "evidence": "padding: 48px 25px 45px (off the 4px scale) on .moments-copy",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1229,
+      "evidence": "margin-bottom: 22px (off the 4px scale) on .moments-copy .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1235,
+      "evidence": "margin-bottom: 23px (off the 4px scale) on .moments-copy h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1245,
+      "evidence": "margin-top: 35px (off the 4px scale) on .moments-signature",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1248,
+      "evidence": "padding-top: 66px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1251,
+      "evidence": "gap: 30px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1255,
+      "evidence": "margin-bottom: 23px (off the 4px scale) on .story-intro .eyebrow",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1264,
+      "evidence": "margin-bottom: 17px (off the 4px scale) on .story-copy > p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1273,
+      "evidence": "margin-top: 15px (off the 4px scale) on .story-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1280,
+      "evidence": "margin-top: 35px (off the 4px scale) on .closing",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1283,
+      "evidence": "padding-top: 39px (off the 4px scale) on .closing-inner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1284,
+      "evidence": "padding-bottom: 30px (off the 4px scale) on .closing-inner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1288,
+      "evidence": "margin-bottom: 25px (off the 4px scale) on .closing-inner > p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1299,
+      "evidence": "margin-top: 30px (off the 4px scale) on .closing-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1300,
+      "evidence": "padding-top: 22px (off the 4px scale) on .closing-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1311,
+      "evidence": "padding-top: 35px (off the 4px scale) on .footer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1318,
+      "evidence": "padding-bottom: 27px (off the 4px scale) on .footer-top",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1329,
+      "evidence": "gap: 6px (off the 4px scale) on .footer-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1330,
+      "evidence": "padding-top: 17px (off the 4px scale) on .footer-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1340,
+      "evidence": "padding: 23px (off the 4px scale) on .modal",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1455,
+      "evidence": "margin-top: -7px (off the 4px scale) on .brand-tagline",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1456,
+      "evidence": "margin-left: 7px (off the 4px scale) on .brand-tagline",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1501,
+      "evidence": "gap: 24px 35px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1513,
+      "evidence": "margin-top: -5px (off the 4px scale) on .brand-tagline",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1514,
+      "evidence": "margin-left: 5px (off the 4px scale) on .brand-tagline",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1517,
+      "evidence": "gap: 9px (off the 4px scale) on .nav-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1521,
+      "evidence": "gap: 26px (off the 4px scale) on .story-section",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1555,
+      "evidence": "padding: 14px 0 (off the 4px scale) on .store-notice",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1562,
+      "evidence": "padding: 45px 0 (off the 4px scale) on .menu-empty",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1573,
+      "evidence": "margin: 15px 0 (off the 4px scale) on .modal label, .admin-card label",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1592,
+      "evidence": "padding: 11px (off the 4px scale) on .modal input:not([type=\"radio\"]), .modal textarea, .modal select, .admin-card inpu…",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1593,
+      "evidence": "margin-top: 7px (off the 4px scale) on .modal input:not([type=\"radio\"]), .modal textarea, .modal select, .admin-card in…",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1607,
+      "evidence": "padding-right: 35px (off the 4px scale) on .modal select, .admin-card select, .admin-toolbar select",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1611,
+      "evidence": "padding: 10px 15px (off the 4px scale) on .product-choices",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1624,
+      "evidence": "margin: 25px 0 (off the 4px scale) on #checkout-form h3",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1630,
+      "evidence": "margin-top: 15px (off the 4px scale) on .form-error",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1640,
+      "evidence": "margin: 25px 0 (off the 4px scale) on .order-lines",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1669,
+      "evidence": "padding: 18px 0 (off the 4px scale) on .order-list-button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1674,
+      "evidence": "gap: 25px (off the 4px scale) on .footer-actions",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1682,
+      "evidence": "padding-top: 45px (off the 4px scale) on .admin-main",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1683,
+      "evidence": "padding-bottom: 90px (off the 4px scale) on .admin-main",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1692,
+      "evidence": "gap: 30px (off the 4px scale) on .admin-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1694,
+      "evidence": "margin-bottom: 30px (off the 4px scale) on .admin-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1697,
+      "evidence": "padding: 15px 0 (off the 4px scale) on .admin-tabs button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1709,
+      "evidence": "margin-bottom: 10px (off the 4px scale) on .admin-status",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1713,
+      "evidence": "gap: 25px (off the 4px scale) on .admin-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1716,
+      "evidence": "margin-bottom: 30px (off the 4px scale) on .admin-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1727,
+      "evidence": "padding: 25px (off the 4px scale) on .admin-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1728,
+      "evidence": "margin-bottom: 22px (off the 4px scale) on .admin-card",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1746,
+      "evidence": "gap: 30px (off the 4px scale) on .admin-columns",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1774,
+      "evidence": "margin-right: 9px (off the 4px scale) on .checkbox-label input",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1779,
+      "evidence": "gap: 25px (off the 4px scale) on .admin-order-heading",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1794,
+      "evidence": "margin-bottom: 15px (off the 4px scale) on .admin-order-actions .text-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1797,
+      "evidence": "margin-bottom: 15px (off the 4px scale) on .admin-order-actions .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1808,
+      "evidence": "gap: 15px (off the 4px scale) on .footer-actions",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1812,
+      "evidence": "padding-top: 30px (off the 4px scale) on .admin-main",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1858,
+      "evidence": "gap: 18px (off the 4px scale) on .sticky-bag",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1862,
+      "evidence": "padding: 15px 20px (off the 4px scale) on .sticky-bag",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1890,
+      "evidence": "padding-bottom: 105px (off the 4px scale) on .has-cart",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1912,
+      "evidence": "margin: 10px 0 25px (off the 4px scale) on .product-detail-copy > p:not(.eyebrow)",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1931,
+      "evidence": "padding-right: 15px (off the 4px scale) on .choice-group legend, .checkout-payment legend",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1942,
+      "evidence": "gap: 10px (off the 4px scale) on .choice-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1947,
+      "evidence": "gap: 9px (off the 4px scale) on .modal .choice-chip",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1949,
+      "evidence": "padding: 13px (off the 4px scale) on .modal .choice-chip",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1974,
+      "evidence": "margin-top: 9px (off the 4px scale) on .extra-choice + .extra-choice",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1983,
+      "evidence": "padding: 18px 0 12px (off the 4px scale) on .product-submit-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 1984,
+      "evidence": "margin-top: 25px (off the 4px scale) on .product-submit-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2045,
+      "evidence": "padding: 15px 35px 24px 0 (off the 4px scale) on .cart-drawer .drawer-heading",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2054,
+      "evidence": "gap: 17px (off the 4px scale) on .cart-drawer .bag-item",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2056,
+      "evidence": "padding: 22px 0 (off the 4px scale) on .cart-drawer .bag-item",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2081,
+      "evidence": "margin-top: 5px (off the 4px scale) on .bag-item-copy > p",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2100,
+      "evidence": "margin-top: 14px (off the 4px scale) on .bag-item-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2126,
+      "evidence": "margin: 12px 0 18px (off the 4px scale) on .cart-footer .dialog-note",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2137,
+      "evidence": "margin-top: 15px (off the 4px scale) on .cart-links",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2146,
+      "evidence": "padding: 34px (off the 4px scale) on .modal.checkout-modal",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2151,
+      "evidence": "padding-right: 25px (off the 4px scale) on .checkout-modal > h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2152,
+      "evidence": "margin-bottom: 25px (off the 4px scale) on .checkout-modal > h2",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2157,
+      "evidence": "gap: 10px (off the 4px scale) on .checkout-modal .checkout-payment",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2170,
+      "evidence": "gap: 15px (off the 4px scale) on .checkout-estimate",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2181,
+      "evidence": "margin-top: 10px (off the 4px scale) on #submit-order, #copy-and-chat",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2200,
+      "evidence": "margin-top: 23px (off the 4px scale) on #handoff-panel > label",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2215,
+      "evidence": "gap: 18px (off the 4px scale) on .handoff-actions",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2229,
+      "evidence": "padding: 18px (off the 4px scale) on .extras-editor",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2230,
+      "evidence": "margin: 22px 0 (off the 4px scale) on .extras-editor",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2238,
+      "evidence": "padding-bottom: 18px (off the 4px scale) on .extra-editor-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2243,
+      "evidence": "margin-top: 5px (off the 4px scale) on .extra-editor-row .text-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2248,
+      "evidence": "margin-top: 6px (off the 4px scale) on .order-lines small",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2272,
+      "evidence": "padding: 12px 15px (off the 4px scale) on .sticky-bag",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2288,
+      "evidence": "padding: 11px (off the 4px scale) on .choice-chip",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2297,
+      "evidence": "gap: 10px (off the 4px scale) on .product-submit-row",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2300,
+      "evidence": "padding: 13px (off the 4px scale) on .modal .product-submit-row > .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2306,
+      "evidence": "padding: 25px 20px 0 (off the 4px scale) on .modal.cart-drawer",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2317,
+      "evidence": "gap: 6px (off the 4px scale) on .bag-item-bottom",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2349,
+      "evidence": "gap: 15px (off the 4px scale) on .handoff-actions",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2373,
+      "evidence": "padding: 14px 24px (off the 4px scale) on .cms-preview-banner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2379,
+      "evidence": "margin-left: 18px (off the 4px scale) on .cms-preview-banner a",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2383,
+      "evidence": "margin-right: 15px (off the 4px scale) on .cms-preview-banner b",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2403,
+      "evidence": "padding: 15px 0 22px (off the 4px scale) on .cms-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2405,
+      "evidence": "margin-bottom: 22px (off the 4px scale) on .cms-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2422,
+      "evidence": "margin-bottom: 18px (off the 4px scale) on .cms-group",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2426,
+      "evidence": "padding: 22px 25px (off the 4px scale) on .cms-group summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2433,
+      "evidence": "padding: 0 25px 25px (off the 4px scale) on .cms-group-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2436,
+      "evidence": "gap: 6px 25px (off the 4px scale) on .cms-group-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2481,
+      "evidence": "margin-top: 15px (off the 4px scale) on .editor-image-preview",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2482,
+      "evidence": "padding: 10px (off the 4px scale) on .editor-image-preview",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2511,
+      "evidence": "gap: 22px (off the 4px scale) on .media-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2525,
+      "evidence": "padding: 18px (off the 4px scale) on .media-card > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2536,
+      "evidence": "margin: 6px 0 15px (off the 4px scale) on .media-card small",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2544,
+      "evidence": "padding: 9px (off the 4px scale) on .media-card input",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2547,
+      "evidence": "margin-top: 7px (off the 4px scale) on .media-card input",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2551,
+      "evidence": "margin-top: 15px (off the 4px scale) on .media-card .text-link",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2579,
+      "evidence": "padding: 0 18px 18px (off the 4px scale) on .cms-group-body",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2583,
+      "evidence": "padding: 20px 18px (off the 4px scale) on .cms-group summary",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2588,
+      "evidence": "gap: 9px (off the 4px scale) on .cms-toolbar",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2599,
+      "evidence": "padding: 11px (off the 4px scale) on .cms-toolbar .button",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2603,
+      "evidence": "gap: 13px (off the 4px scale) on .media-grid",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2609,
+      "evidence": "padding: 13px (off the 4px scale) on .media-card > div",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2616,
+      "evidence": "padding: 12px 15px (off the 4px scale) on .cms-preview-banner",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2626,
+      "evidence": "gap: 22px (off the 4px scale) on .admin-page .admin-tabs",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2647,
+      "evidence": "gap: 10px (off the 4px scale) on .cms-group-body label:has(input[type=\"checkbox\"])",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2657,
+      "evidence": "gap: 22px (off the 4px scale) on .access-gate",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2658,
+      "evidence": "padding-top: 50px (off the 4px scale) on .access-gate",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "24b",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2659,
+      "evidence": "padding-bottom: 50px (off the 4px scale) on .access-gate",
+      "fix": "Use the 4px spacing scale"
+    },
+    {
+      "gate": "38iii",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 1796,
+      "evidence": "accented word inside a heading ([data-surface=\"storefront\"] .closing h2 > span)",
+      "fix": "Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero"
+    },
+    {
+      "gate": "38iii",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 195,
+      "evidence": "accented word inside a heading (.outline-type)",
+      "fix": "Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero"
+    },
+    {
+      "gate": "38iii",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 387,
+      "evidence": "accented word inside a heading (.section-heading h2 em, .story-intro h2 em)",
+      "fix": "Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero"
+    },
+    {
+      "gate": "38iii",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 612,
+      "evidence": "accented word inside a heading (.moments-copy h2 em)",
+      "fix": "Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero"
+    },
+    {
+      "gate": "38iii",
+      "grade": "REFLEX",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 697,
+      "evidence": "accented word inside a heading (.closing h2 span)",
+      "fix": "Set the whole head one way: a line break, a second line at a second size, or the whole head in the accent. Guard: the theme names the coloured word as its signature and it appears once on the page, in the hero"
+    },
+    {
+      "gate": "3",
+      "grade": "WARN",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 2191,
+      "evidence": "side stripe border-left: 3px solid var(--blue) on .bank-info, .handoff-note",
+      "fix": "Hairline all round, none, or an accent square"
+    },
+    {
+      "gate": "11",
+      "grade": "WARN",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 237,
+      "evidence": "hover scale(1.025) on 2 selectors",
+      "fix": "One hover signal per element"
+    },
+    {
+      "gate": "11",
+      "grade": "WARN",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 237,
+      "evidence": "image transforms on hover (.photo-mat:hover .campaign-photo)",
+      "fix": "Imagery sits still; give the container the feedback"
+    },
+    {
+      "gate": "11",
+      "grade": "WARN",
+      "tier": "reflex",
+      "file": "src/refinements.css",
+      "line": 349,
+      "evidence": "image transforms on hover (.product-image:hover .product-photo img)",
+      "fix": "Imagery sits still; give the container the feedback"
+    },
+    {
+      "gate": "11",
+      "grade": "WARN",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 283,
+      "evidence": "image transforms on hover (.photo-mat:hover .campaign-photo)",
+      "fix": "Imagery sits still; give the container the feedback"
+    },
+    {
+      "gate": "11",
+      "grade": "WARN",
+      "tier": "reflex",
+      "file": "src/styles.css",
+      "line": 521,
+      "evidence": "image transforms on hover (.product-image:hover .product-photo img)",
+      "fix": "Imagery sits still; give the container the feedback"
+    },
+    {
+      "gate": "49",
+      "grade": "WARN",
+      "tier": "floor",
+      "file": "src/index.html",
+      "line": 246,
+      "evidence": "long clickable label \"Sao chép đơn &amp; mở Messenger\" without nowrap",
+      "fix": "Shorten the label or set nowrap"
+    },
+    {
+      "gate": "F7",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "src/refinements.css",
+      "line": 806,
+      "evidence": "same container recipe on 8 selectors (.admin-card input, .admin-card textarea, .admin…...)",
+      "fix": "Vary weight, radius, or fill by role; not every box is the same box"
+    },
+    {
+      "gate": "F7",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "src/styles.css",
+      "line": 1583,
+      "evidence": "same container recipe on 7 selectors (.modal input, .modal textarea, .modal select, .…...)",
+      "fix": "Vary weight, radius, or fill by role; not every box is the same box"
+    },
+    {
+      "gate": "F15",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "src/styles.css",
+      "line": 1,
+      "evidence": "4 container widths on one page (1440, 1250, 1360, 1280px)",
+      "fix": "One container width, applied by the same two-element pattern in every section"
+    },
+    {
+      "gate": "F15",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "src/styles.css",
+      "line": 1,
+      "evidence": "9 different column gaps across multi-column sections (90px, 80px, 30px, 25px, 72px, 28px, 56px), 112px), 80px))",
+      "fix": "One column gap for every multi-column section"
+    },
+    {
+      "gate": "F24",
+      "grade": "WARN",
+      "tier": "finish",
+      "file": "src/styles.css",
+      "line": 1863,
+      "evidence": "a hairline border under a wide soft shadow on .sticky-bag",
+      "fix": "Commit to one: a defined edge, or elevation by shadow"
+    }
+  ]
+}

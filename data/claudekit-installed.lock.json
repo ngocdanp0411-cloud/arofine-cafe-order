@@ -1,0 +1,1369 @@
+{
+  "schemaVersion": 1,
+  "installedAt": "2026-12-08T12:13:30.014Z",
+  "mode": "project-local-original-skills",
+  "licenseConfirmedByOwner": "2026-12-08",
+  "upstreamHooksEnabled": false,
+  "upstreamDependenciesAutoInstalled": false,
+  "sources": [
+    {
+      "kind": "engineer",
+      "repository": "claudekit/claudekit-engineer",
+      "ref": "ed8a1fa7a9dbc7135311fdd334c762dbe63e2c91",
+      "directory": ".local/claudekit/engineer",
+      "verifiedSourceFiles": 1562,
+      "sourceBytes": 19607811,
+      "skillCount": 88,
+      "skills": [
+        {
+          "name": "ck-engineer-agent-browser",
+          "path": ".agents/skills/ck-engineer-agent-browser/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/agent-browser/SKILL.md",
+          "blobSha": "e2149351297e31874834ccddb0bf1603f20588dc",
+          "installedSha256": "748fd9e6605807702723c4e274787a23fe97ddc7f0287983134ea0c3432bd5aa"
+        },
+        {
+          "name": "ck-engineer-agentize",
+          "path": ".agents/skills/ck-engineer-agentize/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/agentize/SKILL.md",
+          "blobSha": "36c6677d46556a30128a8dd61ef0b0e468409739",
+          "installedSha256": "551bcd8a05ff4d9a15786e4e598b8b7551c5f2f34bcebdd352214a58b85e47ff"
+        },
+        {
+          "name": "ck-engineer-ai-artist",
+          "path": ".agents/skills/ck-engineer-ai-artist/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ai-artist/SKILL.md",
+          "blobSha": "c9a23b8572a495d6eb2369bfdf491ec5863498d3",
+          "installedSha256": "fe439328b7774bb6ab5eb86d643b16ca74caff106c9fce2cac32d377520d8e7b"
+        },
+        {
+          "name": "ck-engineer-ai-multimodal",
+          "path": ".agents/skills/ck-engineer-ai-multimodal/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ai-multimodal/SKILL.md",
+          "blobSha": "e6c9f57b813997bb565f9f05349454d3336348aa",
+          "installedSha256": "432ea20da1a72dc745754eacd1d4a8b3732cc392402ebcbded9aa741e08a6951"
+        },
+        {
+          "name": "ck-engineer-ask",
+          "path": ".agents/skills/ck-engineer-ask/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ask/SKILL.md",
+          "blobSha": "333327de42cbff89d72ae8f41842b938349cf7b6",
+          "installedSha256": "28000a30139493ee6c6115dcd6c870d4379f4e0f476dba476a5e46845810d2e1"
+        },
+        {
+          "name": "ck-engineer-backend-development",
+          "path": ".agents/skills/ck-engineer-backend-development/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/backend-development/SKILL.md",
+          "blobSha": "0ebf2f938075c440d6e0d49b3da3554752b802a3",
+          "installedSha256": "ae8adde92d471c663baf7122a7030b7055c03328a48fc15cb0f2f36208efe58d"
+        },
+        {
+          "name": "ck-engineer-better-auth",
+          "path": ".agents/skills/ck-engineer-better-auth/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/better-auth/SKILL.md",
+          "blobSha": "f57440b30f959bf7dcf0b99f40c40c6360485fa5",
+          "installedSha256": "a5509fc4f3a91e8d4ea9f3c8525984ef3d4493061187339b2212dd3446411dff"
+        },
+        {
+          "name": "ck-engineer-bootstrap",
+          "path": ".agents/skills/ck-engineer-bootstrap/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/bootstrap/SKILL.md",
+          "blobSha": "af77ba24453592ef6c88f91ba811a1e18e760e94",
+          "installedSha256": "cc9fb12e97819a153d0e350bf6efab34c6444adbe23925db8d78b51372cb61b6"
+        },
+        {
+          "name": "ck-engineer-brainstorm",
+          "path": ".agents/skills/ck-engineer-brainstorm/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/brainstorm/SKILL.md",
+          "blobSha": "934e5c15baa4888219789041adbe11d26130804d",
+          "installedSha256": "58bc0533b86de3c9ab985db54b99c52a38a302e901d79ddc5f822df017e1acb7"
+        },
+        {
+          "name": "ck-engineer-chrome-profile",
+          "path": ".agents/skills/ck-engineer-chrome-profile/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/chrome-profile/SKILL.md",
+          "blobSha": "1ce60f842e3aba7e00e5b68470ee15bd7ee3164a",
+          "installedSha256": "f3700a9f6c7334d0f4a72108c89d5a24c99ac69d52c3a39d83b7dcbe29a6b0d4"
+        },
+        {
+          "name": "ck-engineer-ck-autoresearch",
+          "path": ".agents/skills/ck-engineer-ck-autoresearch/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-autoresearch/SKILL.md",
+          "blobSha": "335b0ef0432e96c3c3d5697347051c0ef6df5c89",
+          "installedSha256": "776fa086ac8f6f1434e366c9c4b7718cb9a492a0dfb58dacee72cad96d2c1977"
+        },
+        {
+          "name": "ck-engineer-ck-code-review",
+          "path": ".agents/skills/ck-engineer-ck-code-review/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-code-review/SKILL.md",
+          "blobSha": "0cf52691b6845e852f3dfdb5bb085872896b33d4",
+          "installedSha256": "8d82522f8fcf702a130ed04692acac217d2cacaee4fca88978680f8eb5510e8c"
+        },
+        {
+          "name": "ck-engineer-ck-debug",
+          "path": ".agents/skills/ck-engineer-ck-debug/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-debug/SKILL.md",
+          "blobSha": "40e1ada6a13ced635214751f5e27776eb911c30e",
+          "installedSha256": "a454d37d0a5eb2e95b406fef284914fa2f83c159fc866fdb549ddbb26b857f4a"
+        },
+        {
+          "name": "ck-engineer-ck-graphify",
+          "path": ".agents/skills/ck-engineer-ck-graphify/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-graphify/SKILL.md",
+          "blobSha": "60e4df37be3f1f72972336dea9c89344524c83ec",
+          "installedSha256": "f03e7b8a5bd29bf3304f03449494ddf410663aa45f8d194d85eed3b3a1b3018f"
+        },
+        {
+          "name": "ck-engineer-ck-loop",
+          "path": ".agents/skills/ck-engineer-ck-loop/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-loop/SKILL.md",
+          "blobSha": "0988ea18d01b3d41b4fc63755ef069a7f7ec4e33",
+          "installedSha256": "137b96031cfcd9f139881dc9f9bf3ad549a6d77c2460f253914051de85349cb8"
+        },
+        {
+          "name": "ck-engineer-ck-plan",
+          "path": ".agents/skills/ck-engineer-ck-plan/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-plan/SKILL.md",
+          "blobSha": "c08f96cbce16d1b4f97004e56fcd1e766ce48370",
+          "installedSha256": "ace45f43ebcc8f4266e2aeb8e8232f477db260b793ccfea0f83e7c9a6d341899"
+        },
+        {
+          "name": "ck-engineer-ck-predict",
+          "path": ".agents/skills/ck-engineer-ck-predict/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-predict/SKILL.md",
+          "blobSha": "29e1ba7674d402bdde5a8e3eb296c7619e1892a0",
+          "installedSha256": "05edab9e5fbb8e56484ad427c790cca51821ae883dc9400eea562744753e869e"
+        },
+        {
+          "name": "ck-engineer-ck-scenario",
+          "path": ".agents/skills/ck-engineer-ck-scenario/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-scenario/SKILL.md",
+          "blobSha": "667af4006fe5ad67ce429b48c2929815963d8479",
+          "installedSha256": "5b0b1dc629793479843ee91f8da506f9ecd2f95e50d8448d080e6a8071923a03"
+        },
+        {
+          "name": "ck-engineer-ck-security",
+          "path": ".agents/skills/ck-engineer-ck-security/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ck-security/SKILL.md",
+          "blobSha": "ba211d9945ecb82113ad9b27494a4c40db6be4ca",
+          "installedSha256": "643d62ede13269b5a5ed8fdfe4872c1dd9b0506cb2a8e9ba97fb66e09ad5ef63"
+        },
+        {
+          "name": "ck-engineer-coding-level",
+          "path": ".agents/skills/ck-engineer-coding-level/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/coding-level/SKILL.md",
+          "blobSha": "45cb42ec8869d7c6d8238d79abacf287b441a8db",
+          "installedSha256": "33a90cbb2d14b3fa54cedf2aa95cd551147b588f89c971cbc09717cbdea9b7c8"
+        },
+        {
+          "name": "ck-engineer-context-engineering",
+          "path": ".agents/skills/ck-engineer-context-engineering/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/context-engineering/SKILL.md",
+          "blobSha": "7ccf09d27df32e60c985bb946c0a29180c49b146",
+          "installedSha256": "007e1649e3d270c9cb187a8065ca2553f3ceb4e7ddffae578f79ac2792dc9039"
+        },
+        {
+          "name": "ck-engineer-cook",
+          "path": ".agents/skills/ck-engineer-cook/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/cook/SKILL.md",
+          "blobSha": "d40119c1f52a8966b1cd33c0836b57a0b25f1548",
+          "installedSha256": "ec8f620286ee84dac9a96dd0babc59639224062684be40eee2fb19e32880baf0"
+        },
+        {
+          "name": "ck-engineer-copywriting",
+          "path": ".agents/skills/ck-engineer-copywriting/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/copywriting/SKILL.md",
+          "blobSha": "f8fab9eeec9e56944c5dd4cd4be30f2019d7edfa",
+          "installedSha256": "c44c8dfd8676540717be180620f51cb177a4d31085c9c72dc173c4efce8d409a"
+        },
+        {
+          "name": "ck-engineer-cti-expert",
+          "path": ".agents/skills/ck-engineer-cti-expert/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/cti-expert/SKILL.md",
+          "blobSha": "653ad26aa75dbc7f5692b4e89dac054f9aed3856",
+          "installedSha256": "ce43298c06d89824de38c68964e1b054c685533645b3a4a16e48eff78d966fd5"
+        },
+        {
+          "name": "ck-engineer-databases",
+          "path": ".agents/skills/ck-engineer-databases/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/databases/SKILL.md",
+          "blobSha": "d10b948868262e524f4dceafce945f2a2f9551be",
+          "installedSha256": "771d89f6ded787b023854ac43ab8ec8c1b587e949339ca9a99f9cbac74d8e4f6"
+        },
+        {
+          "name": "ck-engineer-deploy",
+          "path": ".agents/skills/ck-engineer-deploy/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/deploy/SKILL.md",
+          "blobSha": "489b5890e1fecc717242555173c563b118e3011c",
+          "installedSha256": "ea363ccfecbae6c6f7c77a8b4c59a03cf9912084307be75043a3471a761ef037"
+        },
+        {
+          "name": "ck-engineer-design",
+          "path": ".agents/skills/ck-engineer-design/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/design/SKILL.md",
+          "blobSha": "0db0a0caeadeda3387d4584cf3de442e523de9bf",
+          "installedSha256": "03fcea740b961f9144a435a74ba93c0266854bf5554281a17cae61375febbbe7"
+        },
+        {
+          "name": "ck-engineer-devops",
+          "path": ".agents/skills/ck-engineer-devops/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/devops/SKILL.md",
+          "blobSha": "a77b26655ec3a619db903a3b54c33d9098d80413",
+          "installedSha256": "422b109fa1e4b1b538569f76aeea38699e1875842e5477a022a88d8aa513bc43"
+        },
+        {
+          "name": "ck-engineer-docs-seeker",
+          "path": ".agents/skills/ck-engineer-docs-seeker/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/docs-seeker/SKILL.md",
+          "blobSha": "2904ad45a8fd84fe7445d50909d0eb9ac9a843e7",
+          "installedSha256": "bdd857b75341100d630740e85c7b6c2cf4bf0d8e00c36d34a68048a001dcbfc8"
+        },
+        {
+          "name": "ck-engineer-docs",
+          "path": ".agents/skills/ck-engineer-docs/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/docs/SKILL.md",
+          "blobSha": "1ec60a8777503825cf511aa6a000d363d667f665",
+          "installedSha256": "64643be09f6530950cc2ce8a3e94a887726626796c73224599f168fba1621c62"
+        },
+        {
+          "name": "ck-engineer-document-skills-docx",
+          "path": ".agents/skills/ck-engineer-document-skills-docx/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/document-skills/docx/SKILL.md",
+          "blobSha": "7ad5ffeaf6c82fb073d8075d2d12d95a64be03d3",
+          "installedSha256": "e8529a0e12b248ac3ff14a9fc318048ab72fa06e679585872b03b876ac678df0"
+        },
+        {
+          "name": "ck-engineer-document-skills-pdf",
+          "path": ".agents/skills/ck-engineer-document-skills-pdf/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/document-skills/pdf/SKILL.md",
+          "blobSha": "159a53f9f0184f3ecc03033112ee145d1158a11a",
+          "installedSha256": "49e3d31ee73c23bb673bdf3fdbea24906883a0b649659b4649360bd16080188d"
+        },
+        {
+          "name": "ck-engineer-document-skills-pptx",
+          "path": ".agents/skills/ck-engineer-document-skills-pptx/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/document-skills/pptx/SKILL.md",
+          "blobSha": "e18642a2a0af4c606d15027015ce0ad3e8f1c024",
+          "installedSha256": "563688bf82c187d247f53c3716309e3d6b3f6ee50261e3fd184d5adc475a7e7c"
+        },
+        {
+          "name": "ck-engineer-document-skills-xlsx",
+          "path": ".agents/skills/ck-engineer-document-skills-xlsx/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/document-skills/xlsx/SKILL.md",
+          "blobSha": "e2a4efcbf106f43edb361d4d8663dc3958fc90d1",
+          "installedSha256": "6de731a0ac11ecca0cb03082bc0676aa030e25d0e3f7e8c04ab33fe16d59d45c"
+        },
+        {
+          "name": "ck-engineer-excalidraw",
+          "path": ".agents/skills/ck-engineer-excalidraw/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/excalidraw/SKILL.md",
+          "blobSha": "45b53936407b8557a89d4bb636c99722629b1b08",
+          "installedSha256": "717d8bc9729a611fbe036c643438617af2d08842fb9c5fccfcc8ec4a353b5266"
+        },
+        {
+          "name": "ck-engineer-find-skills",
+          "path": ".agents/skills/ck-engineer-find-skills/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/find-skills/SKILL.md",
+          "blobSha": "964c6cc31130c118f68b9048cf4ef1802acdb389",
+          "installedSha256": "b5cd13f521168f9b3fcdd002798e9b33dd67965f39b5631609495a8098d361bd"
+        },
+        {
+          "name": "ck-engineer-fix",
+          "path": ".agents/skills/ck-engineer-fix/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/fix/SKILL.md",
+          "blobSha": "a15fab9b5f3ef7fadfc4fc24d8743c840de379a0",
+          "installedSha256": "d6ac7f15e45736c79bf2c92030e911ff46b6671dbf00fe329d8dcfa993df92ac"
+        },
+        {
+          "name": "ck-engineer-frontend-design",
+          "path": ".agents/skills/ck-engineer-frontend-design/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/frontend-design/SKILL.md",
+          "blobSha": "8a102b2f4910c46b693d7098ded8dc6feba03cb4",
+          "installedSha256": "caec3cc85aca3759a12d1bf86ca36baecbc2df5fb821f7274390f9656d89ba80"
+        },
+        {
+          "name": "ck-engineer-frontend-development",
+          "path": ".agents/skills/ck-engineer-frontend-development/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/frontend-development/SKILL.md",
+          "blobSha": "99f75a28c7c10da2654f10416e9d2103fa927f6a",
+          "installedSha256": "bb47c7c630e3a1f80b4ab3a2cfc05af2bb99586e219e66966577a12df8aaac7b"
+        },
+        {
+          "name": "ck-engineer-ghpm",
+          "path": ".agents/skills/ck-engineer-ghpm/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ghpm/SKILL.md",
+          "blobSha": "171448bea2ece39231cd430eade51977efb99d03",
+          "installedSha256": "fb9366babb4da76e584ce7bdf8d0d87653ffd33061a496115e6ba562cf1570b3"
+        },
+        {
+          "name": "ck-engineer-git",
+          "path": ".agents/skills/ck-engineer-git/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/git/SKILL.md",
+          "blobSha": "7d6def5b2ae9baad3513216b8623a5183df51b51",
+          "installedSha256": "56705c578be585ac187e8e36553fc4110c6260808e8b23f789f786ed979904f8"
+        },
+        {
+          "name": "ck-engineer-gkg",
+          "path": ".agents/skills/ck-engineer-gkg/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/gkg/SKILL.md",
+          "blobSha": "d2fe829dc4874430915bf14b652f2ccffe30a452",
+          "installedSha256": "9b734ae84dbee2e14109cf451cb9dbea18fc5f0d400ad22402fc982d96b2835b"
+        },
+        {
+          "name": "ck-engineer-google-adk-python",
+          "path": ".agents/skills/ck-engineer-google-adk-python/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/google-adk-python/SKILL.md",
+          "blobSha": "651da5d6b21ed4fec3a1cd3494c02c88c964362b",
+          "installedSha256": "903b2af33d04bb2a5107fd5a5df37656173d0aea621e838d95febe77e3d57ff0"
+        },
+        {
+          "name": "ck-engineer-html-video",
+          "path": ".agents/skills/ck-engineer-html-video/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/html-video/SKILL.md",
+          "blobSha": "d6f02bb1ae2a0ff7d8c3cf2c59ea082f8de7e711",
+          "installedSha256": "acbf254b4b09b025b01f26a01a909f3763ff05e59aed169e870295fda09bf92e"
+        },
+        {
+          "name": "ck-engineer-journal",
+          "path": ".agents/skills/ck-engineer-journal/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/journal/SKILL.md",
+          "blobSha": "2233cb55be8c6be6c4a020de5834f743df849c44",
+          "installedSha256": "3e3878d6b5e5d1fcdacaeb35cf7bc845c6980f3cac88946add36e15ae9dc3592"
+        },
+        {
+          "name": "ck-engineer-llms",
+          "path": ".agents/skills/ck-engineer-llms/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/llms/SKILL.md",
+          "blobSha": "497b3e0a91bd35b2add2dac23b5ba433d513a948",
+          "installedSha256": "755f2c80ab8f3a1380eccf67d73a23f777c0cbcdcebb92ae8df2fd2d54bdbc24"
+        },
+        {
+          "name": "ck-engineer-markdown-novel-viewer",
+          "path": ".agents/skills/ck-engineer-markdown-novel-viewer/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/markdown-novel-viewer/SKILL.md",
+          "blobSha": "4eab8f508b43cec6a1828425d164f204c60af506",
+          "installedSha256": "315ee247f1ee3973e5018b066463d0021d2884a57b08e59ec783b0dc3b0ac719"
+        },
+        {
+          "name": "ck-engineer-mcp-builder",
+          "path": ".agents/skills/ck-engineer-mcp-builder/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/mcp-builder/SKILL.md",
+          "blobSha": "615610e562b4db188df2ecc1c7a9de464a409927",
+          "installedSha256": "04af531625259420f7c4e4c547d1b26af3b0cdab18662a91342c814483ec09ef"
+        },
+        {
+          "name": "ck-engineer-media-processing",
+          "path": ".agents/skills/ck-engineer-media-processing/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/media-processing/SKILL.md",
+          "blobSha": "458425071a7b54c104391bfaba72d90bb01f352d",
+          "installedSha256": "9aee5253fc1aafd68924e04107413e5140467279526288e0d031557098935ed5"
+        },
+        {
+          "name": "ck-engineer-mermaidjs-v11",
+          "path": ".agents/skills/ck-engineer-mermaidjs-v11/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/mermaidjs-v11/SKILL.md",
+          "blobSha": "0be4ec60ce7f06e331d93b003f098e400d9e5027",
+          "installedSha256": "de8bff75c88a101bf62332ff7060aa7751ff262dd820e773961ed0427023cdb1"
+        },
+        {
+          "name": "ck-engineer-mintlify",
+          "path": ".agents/skills/ck-engineer-mintlify/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/mintlify/SKILL.md",
+          "blobSha": "ede8bd002d4efabe1f85286006b72284437e55f0",
+          "installedSha256": "bf546853b2a01912bc61137717e9d9c54d99d41bca014351aa75a24cbcb6aa8f"
+        },
+        {
+          "name": "ck-engineer-mobile-development",
+          "path": ".agents/skills/ck-engineer-mobile-development/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/mobile-development/SKILL.md",
+          "blobSha": "909e01fb51b0af4cd659a4683d02dba7db157608",
+          "installedSha256": "62cb05eed16bee6d6d6e95ced77bb3062780ed93a9d594c1895fed378ab3ebe0"
+        },
+        {
+          "name": "ck-engineer-payment-integration",
+          "path": ".agents/skills/ck-engineer-payment-integration/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/payment-integration/SKILL.md",
+          "blobSha": "58ddef7104d663238cfedb6bfa82d3b85076e292",
+          "installedSha256": "0179ccfd11108b0f95de33a6172715ef7f9c164838928e58d5bc3f06774ed6fb"
+        },
+        {
+          "name": "ck-engineer-plans-kanban",
+          "path": ".agents/skills/ck-engineer-plans-kanban/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/plans-kanban/SKILL.md",
+          "blobSha": "4d0690edc8ace926e5e2c6d6e4fd16730fd1ef75",
+          "installedSha256": "3d3d0e872b4c3d88265c15bcff6d5b3f375596128533fce22da1ce1c17e8e73f"
+        },
+        {
+          "name": "ck-engineer-preview",
+          "path": ".agents/skills/ck-engineer-preview/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/preview/SKILL.md",
+          "blobSha": "26aee0361c1effed3e96dd59fe6951fc64033483",
+          "installedSha256": "abd11ebf19f9464f9369bd86bf2ca5b5ee76e2daa7037a6cc6861eed8937249c"
+        },
+        {
+          "name": "ck-engineer-problem-solving",
+          "path": ".agents/skills/ck-engineer-problem-solving/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/problem-solving/SKILL.md",
+          "blobSha": "5c114ef02e46e1adec56b579d31807e849984a9d",
+          "installedSha256": "f56e7b1969184936b39acc75afc323d6563bedbb4ea7de20bb5fbde31fe27896"
+        },
+        {
+          "name": "ck-engineer-project-management",
+          "path": ".agents/skills/ck-engineer-project-management/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/project-management/SKILL.md",
+          "blobSha": "b6ac6c9196c84a991a95ad574015db2aa68c2b1b",
+          "installedSha256": "30936fe23e2f47a2e11368914e5f62cea63cb90255d47f200ca013ebca51b2c4"
+        },
+        {
+          "name": "ck-engineer-project-organization",
+          "path": ".agents/skills/ck-engineer-project-organization/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/project-organization/SKILL.md",
+          "blobSha": "cab7e8973540a09187def1e4181ebe4e4ce20f49",
+          "installedSha256": "56a6f57ee407ea8a48c6d8b40c1710b4061a14b50953d9cf0fd7bdb34972c43b"
+        },
+        {
+          "name": "ck-engineer-react-best-practices",
+          "path": ".agents/skills/ck-engineer-react-best-practices/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/react-best-practices/SKILL.md",
+          "blobSha": "9682a7e6b0b1b52972d0d7db85c6d8daa235696b",
+          "installedSha256": "15ad86088909d0ad7629a539e21f3cc945ffee576898b3490919ef22ba41606d"
+        },
+        {
+          "name": "ck-engineer-remotion",
+          "path": ".agents/skills/ck-engineer-remotion/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/remotion/SKILL.md",
+          "blobSha": "950ca3dcd28e4d49cf4a0416857c7cb6d382b57e",
+          "installedSha256": "319369f082ae14a7107a77da5c6bfe8a24c7db3657d52b0075735aa4d85b7922"
+        },
+        {
+          "name": "ck-engineer-repomix",
+          "path": ".agents/skills/ck-engineer-repomix/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/repomix/SKILL.md",
+          "blobSha": "6872baf5637436b153787b08c05e62b1d62bbde8",
+          "installedSha256": "e0ea7dbdbdf6dfd51907c4132c27a11186cccc86509808db0b3dac2ae39c3670"
+        },
+        {
+          "name": "ck-engineer-research",
+          "path": ".agents/skills/ck-engineer-research/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/research/SKILL.md",
+          "blobSha": "7f7844c302ed470e5c9d04265d24265f7015b30b",
+          "installedSha256": "a1f4e7fe04ef53c3e6e1290327c6fc9fec33b3894507b9c081024ef9519bcaca"
+        },
+        {
+          "name": "ck-engineer-retro",
+          "path": ".agents/skills/ck-engineer-retro/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/retro/SKILL.md",
+          "blobSha": "59ba8ea5622268d19c2076ceda0a7e9340e146a6",
+          "installedSha256": "3c33c30c9b1e8b57260da6bcfd16b561f2f881e7a99d42f18c5ea75140404ebf"
+        },
+        {
+          "name": "ck-engineer-review-pr",
+          "path": ".agents/skills/ck-engineer-review-pr/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/review-pr/SKILL.md",
+          "blobSha": "87a5d0e85bd80b585aafd959ddac584e064eea3a",
+          "installedSha256": "98dd82102bda4f7cc5ebfadc582e0bd2708e6903cf00258dcd66fee788e62dd5"
+        },
+        {
+          "name": "ck-engineer-scout",
+          "path": ".agents/skills/ck-engineer-scout/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/scout/SKILL.md",
+          "blobSha": "8be74231891ef1d6f723c1f982ffe6f53fdaa866",
+          "installedSha256": "926daa3af929682841c83fe8e38467133a572d8dc2590c2a6b7889b375f473c7"
+        },
+        {
+          "name": "ck-engineer-security-scan",
+          "path": ".agents/skills/ck-engineer-security-scan/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/security-scan/SKILL.md",
+          "blobSha": "712df6a9e8d0e58d2aa9882270bfc8e978ab4e28",
+          "installedSha256": "c2315a08cdc1247811e0e00534091c206e6727ad8dcecb27456b3b201a39baf8"
+        },
+        {
+          "name": "ck-engineer-sequential-thinking",
+          "path": ".agents/skills/ck-engineer-sequential-thinking/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/sequential-thinking/SKILL.md",
+          "blobSha": "28ae636700691d996668dbfca08dc0254296bf3d",
+          "installedSha256": "1087ffb0ea2b1671319c25efc3f69ca5d6af223e0245dc8413ac413415153e4c"
+        },
+        {
+          "name": "ck-engineer-shader",
+          "path": ".agents/skills/ck-engineer-shader/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/shader/SKILL.md",
+          "blobSha": "47888f776a7c0616fe4b6dcd85d72b219a037320",
+          "installedSha256": "ceda5b2babd6fc428937491bab94d3902661f8ca86c16c9eb4f174f11f755375"
+        },
+        {
+          "name": "ck-engineer-ship",
+          "path": ".agents/skills/ck-engineer-ship/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ship/SKILL.md",
+          "blobSha": "4a66ea75c16e6f699e2f551cf466d2387761742b",
+          "installedSha256": "29f19405cf741ab5f5dd0845d97d387f6d8908bc53c31b53f09f3bffbfce8442"
+        },
+        {
+          "name": "ck-engineer-shopify",
+          "path": ".agents/skills/ck-engineer-shopify/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/shopify/SKILL.md",
+          "blobSha": "a3b26b336c5df46595e3ec817bca4ff76351ab1a",
+          "installedSha256": "5a16035eadad2c610668a983671ca6541cbec9cfdf5c8454338110dc9f5e5384"
+        },
+        {
+          "name": "ck-engineer-show-off",
+          "path": ".agents/skills/ck-engineer-show-off/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/show-off/SKILL.md",
+          "blobSha": "6ec94dc3671b587fb140562227d0ef9dbb7e184c",
+          "installedSha256": "9596f0666cac2b68494668642f5940eeef9126edc85fd866892ec829cababc13"
+        },
+        {
+          "name": "ck-engineer-skill-creator",
+          "path": ".agents/skills/ck-engineer-skill-creator/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/skill-creator/SKILL.md",
+          "blobSha": "222696cbb7a61171af8b41bdb61a9ead817559bb",
+          "installedSha256": "d91af79fce522df3b5c23549a212636f8769345dad4525cc5661480c1b1a70a2"
+        },
+        {
+          "name": "ck-engineer-stitch",
+          "path": ".agents/skills/ck-engineer-stitch/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/stitch/SKILL.md",
+          "blobSha": "85d28084d8ff5c7d0a489eb49a446f96f4179ee7",
+          "installedSha256": "2d59f2e12ca2030e1f1c382ed6d5b3b34b651d7c51eaf8e86a806c28e1f1ccfd"
+        },
+        {
+          "name": "ck-engineer-tanstack",
+          "path": ".agents/skills/ck-engineer-tanstack/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/tanstack/SKILL.md",
+          "blobSha": "09d1b4557fda4d7730a45b99437dd131234b4c8e",
+          "installedSha256": "6d9c27d9a61b3a29c581296b9768330529503936ff4cf8e6236305fbdfd6f87b"
+        },
+        {
+          "name": "ck-engineer-team",
+          "path": ".agents/skills/ck-engineer-team/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/team/SKILL.md",
+          "blobSha": "aec5e317dfb724da955793d3a7b1a966316f8611",
+          "installedSha256": "7e30daa3f4e037ee1b652afe632e758ebda8c3afb723a9d162c78616bb4e4385"
+        },
+        {
+          "name": "ck-engineer-tech-graph",
+          "path": ".agents/skills/ck-engineer-tech-graph/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/tech-graph/SKILL.md",
+          "blobSha": "f955366d521c509b15f35884567ac2bdb688e967",
+          "installedSha256": "5bbf446747510e485b9eae85fa24d2a5b46f29eec7ff4f3c9a8470b05913282e"
+        },
+        {
+          "name": "ck-engineer-test",
+          "path": ".agents/skills/ck-engineer-test/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/test/SKILL.md",
+          "blobSha": "96a9c215cd85a82f1a8cef223be2c4d8b3cdf977",
+          "installedSha256": "52d6b5ae57df1364c638a65fa2479af402bf083ebab520b573796ba99b58e62c"
+        },
+        {
+          "name": "ck-engineer-threejs",
+          "path": ".agents/skills/ck-engineer-threejs/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/threejs/SKILL.md",
+          "blobSha": "e76be7b885ba4047876cfcfb57df8344a834b9e4",
+          "installedSha256": "b25b2e39055b6afec0db714005a888ebee334bf2e041c4959f97a8e35e9e6e2a"
+        },
+        {
+          "name": "ck-engineer-ui-styling",
+          "path": ".agents/skills/ck-engineer-ui-styling/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ui-styling/SKILL.md",
+          "blobSha": "9883a8e00f19e692f7943fba53be13b9b7104453",
+          "installedSha256": "d09bfb47c3487b6ef42833113d3c7a6d2cabfe8106fc05e32d183121c09f2fb8"
+        },
+        {
+          "name": "ck-engineer-ui-ux-pro-max",
+          "path": ".agents/skills/ck-engineer-ui-ux-pro-max/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/ui-ux-pro-max/SKILL.md",
+          "blobSha": "1cf3f8f6b85e441cfcc374fb5371e51f7221b101",
+          "installedSha256": "eed1279794e3082e8cedb8c272ff31f46cb56b2c97a2b14e5fa4fc0add68b150"
+        },
+        {
+          "name": "ck-engineer-use-mcp",
+          "path": ".agents/skills/ck-engineer-use-mcp/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/use-mcp/SKILL.md",
+          "blobSha": "dbd4770f306b1deb5b951e8ca27ddf0fbe668649",
+          "installedSha256": "1e97f88160efdb0ca1cf5e122ad378d2e43326e907c853806bbffeaabad5bdd0"
+        },
+        {
+          "name": "ck-engineer-vibe",
+          "path": ".agents/skills/ck-engineer-vibe/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/vibe/SKILL.md",
+          "blobSha": "25d5e707dffb94d14f9ce00890bef2ab46e8264b",
+          "installedSha256": "e557183994caeba5ed1e24332251af3cdf47eaa0966b8d7147b6c699a0fe9e09"
+        },
+        {
+          "name": "ck-engineer-watzup",
+          "path": ".agents/skills/ck-engineer-watzup/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/watzup/SKILL.md",
+          "blobSha": "55a4de808db8a6b8acfe44f86c2720f3a744dfd0",
+          "installedSha256": "125f6b3fcf316f38a3f7be79c06599ad00b56fb58c882e5ebc35f06deb89302a"
+        },
+        {
+          "name": "ck-engineer-web-design-guidelines",
+          "path": ".agents/skills/ck-engineer-web-design-guidelines/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/web-design-guidelines/SKILL.md",
+          "blobSha": "4d9ad2861632200ecd8c35d27fb8587902f44df7",
+          "installedSha256": "f6edb60ed6400439d8dddcc66eb80a620fe5e9613833fb3850919302ba73bb89"
+        },
+        {
+          "name": "ck-engineer-web-frameworks",
+          "path": ".agents/skills/ck-engineer-web-frameworks/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/web-frameworks/SKILL.md",
+          "blobSha": "5617c336bab4b5fb39f05851255a437939e67d54",
+          "installedSha256": "cb58ea4d63ec5f5e7d08b8189abc85dd7e730d29f384a4442a2d576930b17c06"
+        },
+        {
+          "name": "ck-engineer-web-testing",
+          "path": ".agents/skills/ck-engineer-web-testing/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/web-testing/SKILL.md",
+          "blobSha": "204427073aa2a83f0260195455a9d02b89a89afc",
+          "installedSha256": "c47c7b38392153fe1f36051af073b06b8eb17f6f58d79eb5101bd61caa78de86"
+        },
+        {
+          "name": "ck-engineer-worktree",
+          "path": ".agents/skills/ck-engineer-worktree/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/worktree/SKILL.md",
+          "blobSha": "cf3bab40e836ae10f4ee4f5733c77713205729e4",
+          "installedSha256": "1e2a7fe6b0057aa9555058943f7cb288ad7599aa058e88f0ea9c5337124259e6"
+        },
+        {
+          "name": "ck-engineer-xia",
+          "path": ".agents/skills/ck-engineer-xia/SKILL.md",
+          "original": ".local/claudekit/engineer/claude/skills/xia/SKILL.md",
+          "blobSha": "b770b6c095e4e05cbd9498e781ee33808b54858a",
+          "installedSha256": "45ba9f189e218ac4fec63ebaef1197ff97090b06c0eedb2aa2f3c025b02911bb"
+        }
+      ]
+    },
+    {
+      "kind": "marketing",
+      "repository": "claudekit/claudekit-marketing",
+      "ref": "11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c",
+      "directory": ".local/claudekit/marketing",
+      "verifiedSourceFiles": 1672,
+      "sourceBytes": 35152222,
+      "skillCount": 103,
+      "skills": [
+        {
+          "name": "ck-marketing-ab-test-setup",
+          "path": ".agents/skills/ck-marketing-ab-test-setup/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ab-test-setup/SKILL.md",
+          "blobSha": "18b0317f11293b64ed822d983f18f67231274456",
+          "installedSha256": "2b21e0bff06e909c6452ccc938878ee59ac60baecb16e2d79d05eceb84b31bb9"
+        },
+        {
+          "name": "ck-marketing-ads-management",
+          "path": ".agents/skills/ck-marketing-ads-management/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ads-management/SKILL.md",
+          "blobSha": "bd5ba4b851018205b18910846d6400f31b086de5",
+          "installedSha256": "53d3d08b12985ff867ef1108fd3887af392b1ea903c964d850f8ddc03cf3c174"
+        },
+        {
+          "name": "ck-marketing-affiliate-marketing",
+          "path": ".agents/skills/ck-marketing-affiliate-marketing/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/affiliate-marketing/SKILL.md",
+          "blobSha": "cddea3eee807f0123c6d359ae5432e9b526ec191",
+          "installedSha256": "1ac70bd034b614b1e6034938b371033ca51bfe92e63ff68d8d2acbe03a830919"
+        },
+        {
+          "name": "ck-marketing-ai-artist",
+          "path": ".agents/skills/ck-marketing-ai-artist/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ai-artist/SKILL.md",
+          "blobSha": "affa42bd5db0bcdc365511a553d7efe0e848b7b6",
+          "installedSha256": "16d9b7b32ea0da6be5ebf4cc813ae66edbc9240e6190bea3dfdf3e805b6b19dc"
+        },
+        {
+          "name": "ck-marketing-ai-multimodal",
+          "path": ".agents/skills/ck-marketing-ai-multimodal/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ai-multimodal/SKILL.md",
+          "blobSha": "3d65bd121c392b50f90b7b8f64ee4ed9ce9b0b55",
+          "installedSha256": "91ffc5eeda516cae89ebc4fa9a45eec03871c4d3e66aa46b299b19c674152a17"
+        },
+        {
+          "name": "ck-marketing-analytics",
+          "path": ".agents/skills/ck-marketing-analytics/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/analytics/SKILL.md",
+          "blobSha": "3f0b36c2fcb91a17338991795763c264b18d472e",
+          "installedSha256": "21f73661463ab7b5decf542eba5fac3bc1854d8afc323a9839af24fa58ee9041"
+        },
+        {
+          "name": "ck-marketing-analyze",
+          "path": ".agents/skills/ck-marketing-analyze/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/analyze/SKILL.md",
+          "blobSha": "c0db2482559bf395b9f63333b00d598124fa5eb1",
+          "installedSha256": "c932594fc4c7aff46ffc5e3978dba03607238ca496df140bcd735eaae44e1172"
+        },
+        {
+          "name": "ck-marketing-ask",
+          "path": ".agents/skills/ck-marketing-ask/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ask/SKILL.md",
+          "blobSha": "5834171e08e072cf1f8757f7003974eff4c4dd1f",
+          "installedSha256": "51fa8411ccb767ebc0de85d9dcec43815d66b3d172e0f23f24a608db7aa80fcb"
+        },
+        {
+          "name": "ck-marketing-assets-organizing",
+          "path": ".agents/skills/ck-marketing-assets-organizing/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/assets-organizing/SKILL.md",
+          "blobSha": "ac153ab152edb2ec732668286c306fe5f64ff381",
+          "installedSha256": "cea82e2790286839635773cb3e201e2ace7ce832849e2dfd693a5a07c8618c00"
+        },
+        {
+          "name": "ck-marketing-backend-development",
+          "path": ".agents/skills/ck-marketing-backend-development/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/backend-development/SKILL.md",
+          "blobSha": "6cb57ee8abdc71f098db24d43a594e2666050677",
+          "installedSha256": "4ac4b2f7b080e379f2d54037dc1e94b3c38231a85843042c853d384871b94eb3"
+        },
+        {
+          "name": "ck-marketing-banner-design",
+          "path": ".agents/skills/ck-marketing-banner-design/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/banner-design/SKILL.md",
+          "blobSha": "18fdac634970c086eee9c9eb1dc933402b39d963",
+          "installedSha256": "d85254b76310a756afbda2bc8476c02c04dfb7385442f289744745f5c5ebf5d3"
+        },
+        {
+          "name": "ck-marketing-better-auth",
+          "path": ".agents/skills/ck-marketing-better-auth/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/better-auth/SKILL.md",
+          "blobSha": "eb08e96617915c8d337555a977473f00873406cf",
+          "installedSha256": "4aefb2481d4d8dd909666fba2a439c5ab37b8a17a979a1156e3388ee10ab8f88"
+        },
+        {
+          "name": "ck-marketing-brainstorm",
+          "path": ".agents/skills/ck-marketing-brainstorm/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/brainstorm/SKILL.md",
+          "blobSha": "a7beff3b12b0f5e6d91a7c4fa2ddb51047b56635",
+          "installedSha256": "4063c726426df627257f9233b7ea5d3d5667e10bcd5edf8dfca9f01610a0a57e"
+        },
+        {
+          "name": "ck-marketing-brand",
+          "path": ".agents/skills/ck-marketing-brand/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/brand/SKILL.md",
+          "blobSha": "035a1960a4e8a87d1cdc10fd1d1d63d4855e5409",
+          "installedSha256": "26349b5d4e39a1192cccb8103b8d9ffdaf665a0553ff374f82b8570d1502a78b"
+        },
+        {
+          "name": "ck-marketing-campaign",
+          "path": ".agents/skills/ck-marketing-campaign/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/campaign/SKILL.md",
+          "blobSha": "887689beedf17c0637dbe92a8ec63e645eab162e",
+          "installedSha256": "cbe58e8cb099bbb174209fbfb2d3ac26498163f76c2f732988f27471d6a43c83"
+        },
+        {
+          "name": "ck-marketing-chrome-devtools",
+          "path": ".agents/skills/ck-marketing-chrome-devtools/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/chrome-devtools/SKILL.md",
+          "blobSha": "177f745044a3885e3f8ba6a79daadf5d0b9565e9",
+          "installedSha256": "3bc2b2ad5a8a19dcea757aff512e8681601c587e5c1ce11debd9ff6739f9d4e8"
+        },
+        {
+          "name": "ck-marketing-cip-design",
+          "path": ".agents/skills/ck-marketing-cip-design/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/cip-design/SKILL.md",
+          "blobSha": "8144519fc3fcfa934d556d48ddc0746fc91fed35",
+          "installedSha256": "b0fbdd83e761703c6fdd3269d5811615404de80ee44aacfc5d727a3af34e57c9"
+        },
+        {
+          "name": "ck-marketing-ckm-storage",
+          "path": ".agents/skills/ck-marketing-ckm-storage/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ckm-storage/SKILL.md",
+          "blobSha": "254bb0ff45a57090c9caefa77ba7301e45eea7cc",
+          "installedSha256": "0956388cefd2f3fbf72818e3813daed2b724eb01515299013cb58961f7a389c3"
+        },
+        {
+          "name": "ck-marketing-claude-code",
+          "path": ".agents/skills/ck-marketing-claude-code/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/claude-code/SKILL.md",
+          "blobSha": "9ea7aba26b9654f673cedc778078c8bec92926fa",
+          "installedSha256": "a9b622f70e3d582e69b5fd9673d278ef6eba4d982664a03fefa746ceba5f6985"
+        },
+        {
+          "name": "ck-marketing-code-review",
+          "path": ".agents/skills/ck-marketing-code-review/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/code-review/SKILL.md",
+          "blobSha": "2e33e3bb1e26e9e0c7039c4f42d092ac8a7c53d6",
+          "installedSha256": "9c4f1240ec7e43be0b3f5bb7efec4e3f33f4cfe034480d281cc578acee7ff4df"
+        },
+        {
+          "name": "ck-marketing-competitor",
+          "path": ".agents/skills/ck-marketing-competitor/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/competitor/SKILL.md",
+          "blobSha": "018909a75d8b4f8d959a481d96d6077e66cd998d",
+          "installedSha256": "8770a6ea43a9864b8895808ccaf34da17e457f23c4db334ae4ba30eca2c638de"
+        },
+        {
+          "name": "ck-marketing-content-hub",
+          "path": ".agents/skills/ck-marketing-content-hub/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/content-hub/SKILL.md",
+          "blobSha": "ad1901195a0759a045b357759cc9936b72824ebe",
+          "installedSha256": "afa55fdc8e7b9f9b5926a1278d513140e80b14f1cb05326037edc2d669650ff2"
+        },
+        {
+          "name": "ck-marketing-content-marketing",
+          "path": ".agents/skills/ck-marketing-content-marketing/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/content-marketing/SKILL.md",
+          "blobSha": "70b1eced50f0b9f550a52b3694b96d0e071715a2",
+          "installedSha256": "16664121deaa644412b3f03514b71505cbfdebca6bfd9d9296439f0b3678249b"
+        },
+        {
+          "name": "ck-marketing-context-engineering",
+          "path": ".agents/skills/ck-marketing-context-engineering/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/context-engineering/SKILL.md",
+          "blobSha": "9384e986de3657d465d51261a586ce527d91867d",
+          "installedSha256": "48bf531ec0600dad569114314cebbfec83198ece84bb91bd9b44d6383daec665"
+        },
+        {
+          "name": "ck-marketing-cook",
+          "path": ".agents/skills/ck-marketing-cook/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/cook/SKILL.md",
+          "blobSha": "f78eb151f992cc3a7e1e1a1be9c03786ff17c39c",
+          "installedSha256": "fb7e823ed5387567547ddcd68ed680f1fae5c3369e60a57488cfdc9f56e3b5d8"
+        },
+        {
+          "name": "ck-marketing-copywriting",
+          "path": ".agents/skills/ck-marketing-copywriting/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/copywriting/SKILL.md",
+          "blobSha": "d57376d0d7a8f742024f38226c5a281e0187dc0b",
+          "installedSha256": "49fb7c23bc6d590cf6d37f9625c35badd3e72b29e84088fc708e19631282126e"
+        },
+        {
+          "name": "ck-marketing-creativity",
+          "path": ".agents/skills/ck-marketing-creativity/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/creativity/SKILL.md",
+          "blobSha": "d0e2330514270c36d9a2edf86c87d0b2d22f3b8a",
+          "installedSha256": "029f28d793904da1beb86a64c9dba5207a6152f24e6c2a27075d21f5c0bc96db"
+        },
+        {
+          "name": "ck-marketing-dashboard",
+          "path": ".agents/skills/ck-marketing-dashboard/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/dashboard/SKILL.md",
+          "blobSha": "ed962e2bee706e589f6660088936b6bdc920a828",
+          "installedSha256": "1b2993ba8f95dea8b0d3b466c191b6fc9992727e45c32621339041bb405f57c1"
+        },
+        {
+          "name": "ck-marketing-databases",
+          "path": ".agents/skills/ck-marketing-databases/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/databases/SKILL.md",
+          "blobSha": "96873731a852dfc08116821a139825f98ce0ff12",
+          "installedSha256": "c3e75f43db3ee915a778236f6d7eb6b34d4dee7fb6df67a9ed00862bb78f2469"
+        },
+        {
+          "name": "ck-marketing-debugging",
+          "path": ".agents/skills/ck-marketing-debugging/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/debugging/SKILL.md",
+          "blobSha": "98973973af5447e242ffe1fb3d22430a0d90ee3e",
+          "installedSha256": "bdf4b3a55a7ba3803766e93060f79554e9e34c929f52568b90ca807f948e696b"
+        },
+        {
+          "name": "ck-marketing-design-system",
+          "path": ".agents/skills/ck-marketing-design-system/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/design-system/SKILL.md",
+          "blobSha": "cfbcba0c8d36e5dd8a20ad00c6e9df53ec4a1341",
+          "installedSha256": "e67e0fe7a5d94fed9432985931c18f5cb97d1f72cc8144d2ed0dddfbf0c6304b"
+        },
+        {
+          "name": "ck-marketing-design",
+          "path": ".agents/skills/ck-marketing-design/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/design/SKILL.md",
+          "blobSha": "f51363ff5cac3b97443ffa36003cd44e60ef3502",
+          "installedSha256": "90cc66d7fd71fab6705eecb57038340cc09ea10fd4cbc346d5f2ce1b99a2ca42"
+        },
+        {
+          "name": "ck-marketing-devops",
+          "path": ".agents/skills/ck-marketing-devops/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/devops/SKILL.md",
+          "blobSha": "953bce97000a4d558d1f1f1b1c2453ea97e85d2a",
+          "installedSha256": "8e151d5e95e54a2edb9d69023d7d8fe2372ded877e4ccbc148bc01da7642d78c"
+        },
+        {
+          "name": "ck-marketing-docs-seeker",
+          "path": ".agents/skills/ck-marketing-docs-seeker/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/docs-seeker/SKILL.md",
+          "blobSha": "a124a618d787c80944bc95b20336391c3d836c64",
+          "installedSha256": "ca5d96fd6fd53d613ca4157b4cc473d86d2e885a1a47eb17da3dd4717da13675"
+        },
+        {
+          "name": "ck-marketing-docs",
+          "path": ".agents/skills/ck-marketing-docs/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/docs/SKILL.md",
+          "blobSha": "b260ebb00848c6748dd70af35b7def36ba3e3f02",
+          "installedSha256": "6d7be7edb910f2f9a90dab98d3c0b66911b7ceef2dfe650e92794ffd3fbec82d"
+        },
+        {
+          "name": "ck-marketing-document-skills-docx",
+          "path": ".agents/skills/ck-marketing-document-skills-docx/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/document-skills/docx/SKILL.md",
+          "blobSha": "a9b22cc4910e219dc1d687b75380572359149673",
+          "installedSha256": "e4b815e9dcd8bdfb9b1944ea1154bea6473bf4af86432614325b4b4118dd8881"
+        },
+        {
+          "name": "ck-marketing-document-skills-pdf",
+          "path": ".agents/skills/ck-marketing-document-skills-pdf/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/document-skills/pdf/SKILL.md",
+          "blobSha": "935f5039942f54e511b3c921309cf4bd7fc6c89c",
+          "installedSha256": "0e42c28527664debe029ea58cfde52475d8ad466d88e5bcbd8be91b81b158f98"
+        },
+        {
+          "name": "ck-marketing-document-skills-pptx",
+          "path": ".agents/skills/ck-marketing-document-skills-pptx/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/document-skills/pptx/SKILL.md",
+          "blobSha": "324c95f9747e97289459f73681967fc7edd3ea97",
+          "installedSha256": "a9b74e70548d4e9e583d197dd1f25e4d2fa8401e2660a5571d8f37e16a152410"
+        },
+        {
+          "name": "ck-marketing-document-skills-xlsx",
+          "path": ".agents/skills/ck-marketing-document-skills-xlsx/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/document-skills/xlsx/SKILL.md",
+          "blobSha": "52cce32da2e230576fe6214997678c32d97daa2c",
+          "installedSha256": "e0a186a1e8a3ac475ab4f0a828c82932ebce3c1eeeb0cf5e0b05f53e39190b70"
+        },
+        {
+          "name": "ck-marketing-elevenlabs",
+          "path": ".agents/skills/ck-marketing-elevenlabs/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/elevenlabs/SKILL.md",
+          "blobSha": "fa1ffb8f8ef29aa57e1774c32af7e36b8b3cf571",
+          "installedSha256": "47b841281f99af1298d1720cfa3a9f0215ca2525dc755baa2cc38a0fdf47a3b5"
+        },
+        {
+          "name": "ck-marketing-email",
+          "path": ".agents/skills/ck-marketing-email/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/email/SKILL.md",
+          "blobSha": "1ec936dad083bde11a6b6cf85f7ad13c93e26937",
+          "installedSha256": "6c036b88aa9c5c6d71acc386a84917da716f1215dee756d7683e6f6c57790412"
+        },
+        {
+          "name": "ck-marketing-fix",
+          "path": ".agents/skills/ck-marketing-fix/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/fix/SKILL.md",
+          "blobSha": "f506dac2c86a0a323e073e63ccd1f142d07fead8",
+          "installedSha256": "1aa573033d73246ed16195fd19c531c2a88d2bba2902bf994ad80de30a743dff"
+        },
+        {
+          "name": "ck-marketing-form-cro",
+          "path": ".agents/skills/ck-marketing-form-cro/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/form-cro/SKILL.md",
+          "blobSha": "4e39c230e76e2cb1268476ece70a091daf05d057",
+          "installedSha256": "80c8871c9a55e682e6374c94416d04f989c981a096bf917a9fd33e579d588adc"
+        },
+        {
+          "name": "ck-marketing-free-tool-strategy",
+          "path": ".agents/skills/ck-marketing-free-tool-strategy/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/free-tool-strategy/SKILL.md",
+          "blobSha": "c629ae737586b37055d3b70b5f2006c7e4bf513c",
+          "installedSha256": "78c80689d1a68d070c95605d7926e255401c70bc66c35e2fe4ec2512896a81b7"
+        },
+        {
+          "name": "ck-marketing-frontend-design",
+          "path": ".agents/skills/ck-marketing-frontend-design/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/frontend-design/SKILL.md",
+          "blobSha": "1a895a1422aa010598fa3637cc7f2f2311342c0d",
+          "installedSha256": "1ecf2981ab80d6acb0423ab1b8b4b6630fbe55840cd32de78eaae595eee28ca3"
+        },
+        {
+          "name": "ck-marketing-frontend-development",
+          "path": ".agents/skills/ck-marketing-frontend-development/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/frontend-development/SKILL.md",
+          "blobSha": "a799ddc3751c2b3b449e69e3ba5ede9c97069b89",
+          "installedSha256": "fc07e66d76c8de795ce12beda25d83202002870a4b5a0a8de9d219cadcf24cff"
+        },
+        {
+          "name": "ck-marketing-funnel",
+          "path": ".agents/skills/ck-marketing-funnel/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/funnel/SKILL.md",
+          "blobSha": "62f14855aa41702f143c3513e5f13991f4a3ea70",
+          "installedSha256": "8cb731454adac5cee7b2f95bef6abc1d032e9ca04dadb9cf553a0141454327ee"
+        },
+        {
+          "name": "ck-marketing-gamification-marketing",
+          "path": ".agents/skills/ck-marketing-gamification-marketing/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/gamification-marketing/SKILL.md",
+          "blobSha": "8787c6961931de2fe83d341e3c2dec3a2a52341d",
+          "installedSha256": "7564483d87bbd4ae5e8d5279c5fb8b47d16bc454bd24ef98cd56f798b527ce3c"
+        },
+        {
+          "name": "ck-marketing-git",
+          "path": ".agents/skills/ck-marketing-git/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/git/SKILL.md",
+          "blobSha": "49c073b7aba43ecc5f20c730ee678317eedfd8a1",
+          "installedSha256": "2ecd223b1353044530b7459a56928d1527e4a4278f0404e15644e339124d9471"
+        },
+        {
+          "name": "ck-marketing-google-adk-python",
+          "path": ".agents/skills/ck-marketing-google-adk-python/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/google-adk-python/SKILL.md",
+          "blobSha": "15b10f3d52800cce6d689573b9022d99857bf403",
+          "installedSha256": "24a9ad444e72607c6811c407ff3cf1ab3264e3168cc1d42d80571152d0f0e7e9"
+        },
+        {
+          "name": "ck-marketing-hub",
+          "path": ".agents/skills/ck-marketing-hub/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/hub/SKILL.md",
+          "blobSha": "f15353ade0d037ea1538ed5f3aa7dd1c982768e1",
+          "installedSha256": "d2ff487e6496cab3696a5ead3107830f0d59510b57d63b46cf169a519e97c617"
+        },
+        {
+          "name": "ck-marketing-init",
+          "path": ".agents/skills/ck-marketing-init/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/init/SKILL.md",
+          "blobSha": "035ed87ed584b828a6110c6b446d05e67b010587",
+          "installedSha256": "54f9058efc2205cc641ca24dffd6e68b6f1def658bae691941944da517725a4a"
+        },
+        {
+          "name": "ck-marketing-journal",
+          "path": ".agents/skills/ck-marketing-journal/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/journal/SKILL.md",
+          "blobSha": "c424f9eab93612fc427c2ac738c194789ecf523d",
+          "installedSha256": "50e8e895a7a096824ebc458534b11d036f9b82dfbd8e058f472ed54f03f70ef4"
+        },
+        {
+          "name": "ck-marketing-kanban",
+          "path": ".agents/skills/ck-marketing-kanban/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/kanban/SKILL.md",
+          "blobSha": "8d6be18dbb850a09edc6308dd0714ce5cfe0f53b",
+          "installedSha256": "5ec48b8eea727ccc82dfa00f95005675024f87a73469d76289b0ac5dc3ecf162"
+        },
+        {
+          "name": "ck-marketing-kit-builder",
+          "path": ".agents/skills/ck-marketing-kit-builder/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/kit-builder/SKILL.md",
+          "blobSha": "8a6fa49521e5bda1e80b6ed6337dd9b0dc821eb6",
+          "installedSha256": "9acb8da2656b81778e15a1f329eb5fb7331070eaa6d8423034b8f6c0b4f18e42"
+        },
+        {
+          "name": "ck-marketing-launch-strategy",
+          "path": ".agents/skills/ck-marketing-launch-strategy/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/launch-strategy/SKILL.md",
+          "blobSha": "0f489abd6cee51c32bda2d4cd0f489f52ebf47e8",
+          "installedSha256": "3a9f57f08965435c69aa5e293b83724eef9a4ff35121db36754a8ab395cc1d46"
+        },
+        {
+          "name": "ck-marketing-logo-design",
+          "path": ".agents/skills/ck-marketing-logo-design/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/logo-design/SKILL.md",
+          "blobSha": "2a3f04ead2df87566e111b4fe77fd8df139b14b2",
+          "installedSha256": "9810a9e8612375d478fc6fddfad7af1580c52f3bb2c900e990a183655e97fb1f"
+        },
+        {
+          "name": "ck-marketing-markdown-novel-viewer",
+          "path": ".agents/skills/ck-marketing-markdown-novel-viewer/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/markdown-novel-viewer/SKILL.md",
+          "blobSha": "a536c0d564cd885cca055e69cf360c604197d349",
+          "installedSha256": "c6757ca69417576f3af53496ffcad1794a3436246acc72983148e11d21c208ce"
+        },
+        {
+          "name": "ck-marketing-marketing-dashboard",
+          "path": ".agents/skills/ck-marketing-marketing-dashboard/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/marketing-dashboard/SKILL.md",
+          "blobSha": "26f3809f3ef343a8e4ef64c446f1e0cce6203f9f",
+          "installedSha256": "886b0bc2bf02885881dd9e9a9a2f8677349c99d6205fd11874859ce38c559999"
+        },
+        {
+          "name": "ck-marketing-marketing-ideas",
+          "path": ".agents/skills/ck-marketing-marketing-ideas/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/marketing-ideas/SKILL.md",
+          "blobSha": "c07bd28bd624cc6f270a9d511ecee4eb177b0a6a",
+          "installedSha256": "157dac53caf2a95bee60809b334b1ecf8269566a52624224c383f6c4c632eda0"
+        },
+        {
+          "name": "ck-marketing-marketing-planning",
+          "path": ".agents/skills/ck-marketing-marketing-planning/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/marketing-planning/SKILL.md",
+          "blobSha": "c1b7d641e37526db978ce6d5dc573180f89cf60d",
+          "installedSha256": "a694ee4e611e7cbcfb776929b3763321236d807b1949ff92268fea92501efaab"
+        },
+        {
+          "name": "ck-marketing-marketing-psychology",
+          "path": ".agents/skills/ck-marketing-marketing-psychology/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/marketing-psychology/SKILL.md",
+          "blobSha": "a14dce591a9f37a3a3e099cfac93bfb10b774c44",
+          "installedSha256": "72bb7d7c5fe327ce4ade7386963cc3f47bc0221e04cdc9f96dcb3465ae061dd8"
+        },
+        {
+          "name": "ck-marketing-marketing-research",
+          "path": ".agents/skills/ck-marketing-marketing-research/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/marketing-research/SKILL.md",
+          "blobSha": "c511c4d96f7ab927d9b37d4db4dc65c4db836211",
+          "installedSha256": "5a078d65f4c9aae273e9e35974c90b63f17c13a2382a185c180ab6f5ee79b314"
+        },
+        {
+          "name": "ck-marketing-mcp-builder",
+          "path": ".agents/skills/ck-marketing-mcp-builder/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/mcp-builder/SKILL.md",
+          "blobSha": "a7cc70e23e77c942fb13171d05fa32886ae2adb7",
+          "installedSha256": "5a2cae979f400c32cbcb8a2669970e28bafb02931f8e099c28a281c64e8c5e7f"
+        },
+        {
+          "name": "ck-marketing-mcp-management",
+          "path": ".agents/skills/ck-marketing-mcp-management/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/mcp-management/SKILL.md",
+          "blobSha": "49d05d5eb98d4fc34bec5c465ad006be0818eb86",
+          "installedSha256": "57e66a958966e2e4cece0172c38aba7b61816c9cf70439e1019d8210855cd2d7"
+        },
+        {
+          "name": "ck-marketing-media-processing",
+          "path": ".agents/skills/ck-marketing-media-processing/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/media-processing/SKILL.md",
+          "blobSha": "8bbdee61ad2456c10809401cacbc477ff618c5a9",
+          "installedSha256": "0c80243972255749ed861cf87d6c885240874d389afab681863f2cd10ba0f415"
+        },
+        {
+          "name": "ck-marketing-mermaidjs-v11",
+          "path": ".agents/skills/ck-marketing-mermaidjs-v11/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/mermaidjs-v11/SKILL.md",
+          "blobSha": "68f64abc8a32346352c71f7aa705fd9adc374f33",
+          "installedSha256": "bf34343f71fc8aee37bba610bc0cf7c77c6912f5e7d378a647dadddd7de6ded7"
+        },
+        {
+          "name": "ck-marketing-onboarding-cro",
+          "path": ".agents/skills/ck-marketing-onboarding-cro/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/onboarding-cro/SKILL.md",
+          "blobSha": "b51df1730681fd0aa53ca9fc975e3a8e4d454cfe",
+          "installedSha256": "156c93e0247330e3b453cd687ec951a390315a134baa50573987f93a717e7d0a"
+        },
+        {
+          "name": "ck-marketing-paid-ads",
+          "path": ".agents/skills/ck-marketing-paid-ads/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/paid-ads/SKILL.md",
+          "blobSha": "7c0740596e65a4be38a35d8404a892033e3a8ded",
+          "installedSha256": "cb9359d2d5e395cb5dda5eb71828ecb0adb777a3a6b6d78367b6aa9be102d09b"
+        },
+        {
+          "name": "ck-marketing-payment-integration",
+          "path": ".agents/skills/ck-marketing-payment-integration/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/payment-integration/SKILL.md",
+          "blobSha": "b2e02e19541b16eafe9e620650fe5f8c4c5d7a19",
+          "installedSha256": "919d41f42f78c57515c3c38c428fcbdf4172ee2ccdf5f480fd6bc105715eea91"
+        },
+        {
+          "name": "ck-marketing-persona",
+          "path": ".agents/skills/ck-marketing-persona/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/persona/SKILL.md",
+          "blobSha": "8f6176a9b8f7e29901b817e40096f211280d6d20",
+          "installedSha256": "7ffe10229a469d28b2aa8e12a62d9590d2049d03867001a2a1cffc9642a039ed"
+        },
+        {
+          "name": "ck-marketing-plan",
+          "path": ".agents/skills/ck-marketing-plan/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/plan/SKILL.md",
+          "blobSha": "6cb68d96d4ec6460363817f15b25094c49215da5",
+          "installedSha256": "d2d3c0cedd13f22e38d9fea5e4c732f1aa48aee2cd5ca538974d22080113d4df"
+        },
+        {
+          "name": "ck-marketing-plans-kanban",
+          "path": ".agents/skills/ck-marketing-plans-kanban/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/plans-kanban/SKILL.md",
+          "blobSha": "2d1dbfb659933ca9d59b496e1d34a2f4b2772043",
+          "installedSha256": "208110b6b1dc07cd889140ef1f50aded89ef3eb1946e81a139b867b1fc71791b"
+        },
+        {
+          "name": "ck-marketing-play",
+          "path": ".agents/skills/ck-marketing-play/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/play/SKILL.md",
+          "blobSha": "ee74014f35e39a782f91acc1b697882706934de4",
+          "installedSha256": "8953087f491aa8787443516a0c78026d375034862e951a1666b56b6fbf3dcde8"
+        },
+        {
+          "name": "ck-marketing-preview",
+          "path": ".agents/skills/ck-marketing-preview/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/preview/SKILL.md",
+          "blobSha": "f66082b4e6343f4d9fc8a0046208222593027dc8",
+          "installedSha256": "2636b8cbc1f1d05dbf5c19e5ef03495dd4a30be94f24c12e68a783c18eaa50af"
+        },
+        {
+          "name": "ck-marketing-pricing-strategy",
+          "path": ".agents/skills/ck-marketing-pricing-strategy/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/pricing-strategy/SKILL.md",
+          "blobSha": "e324abd92c68b1d830a1dc16c4823a7234e58452",
+          "installedSha256": "4542c838f24200e813ac1971aba02b6505c2cc46d91a4824e0cc0e2c23a15e2b"
+        },
+        {
+          "name": "ck-marketing-problem-solving",
+          "path": ".agents/skills/ck-marketing-problem-solving/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/problem-solving/SKILL.md",
+          "blobSha": "0e7f6f49c4fa849a0b41ea5ae5bd985a5b04ee07",
+          "installedSha256": "138f12e7a858ee99bb3d6f6f632e65822c053ffeb7793a92af70393bfaab7873"
+        },
+        {
+          "name": "ck-marketing-referral-program-building",
+          "path": ".agents/skills/ck-marketing-referral-program-building/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/referral-program-building/SKILL.md",
+          "blobSha": "f46651fbe599f3e34ba6346c59274e94f3163636",
+          "installedSha256": "2bc3463ad6a68284bf50d9dab342264ffc7f7ae8e3b62263f47006fe608ccc98"
+        },
+        {
+          "name": "ck-marketing-remotion",
+          "path": ".agents/skills/ck-marketing-remotion/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/remotion/SKILL.md",
+          "blobSha": "e514185ca129e3bba0f632306999409d59e73987",
+          "installedSha256": "e02126e4d7d8f13e0ad5d83fee610049f1bc816a90276df44eb3fb87d5f2fc67"
+        },
+        {
+          "name": "ck-marketing-repomix",
+          "path": ".agents/skills/ck-marketing-repomix/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/repomix/SKILL.md",
+          "blobSha": "0dc8789a137a789c520df790f72aa75dd71dc297",
+          "installedSha256": "cb9a8dac71e03e7cd34d22f640c5094accd8465fbc768de1a286373d6d11fc16"
+        },
+        {
+          "name": "ck-marketing-scout",
+          "path": ".agents/skills/ck-marketing-scout/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/scout/SKILL.md",
+          "blobSha": "c15b4aa46b301613fd8d5c0f7be2567dd9b76e77",
+          "installedSha256": "1524e0df98f243e46e25aa9bd83a8ecf35a20c45eb0a586c54f85f3d1fe7aff9"
+        },
+        {
+          "name": "ck-marketing-seo",
+          "path": ".agents/skills/ck-marketing-seo/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/seo/SKILL.md",
+          "blobSha": "aa70219be7aeb4782f08a42c87296794e54b0f14",
+          "installedSha256": "d53c7ddba09c7848287c101f1173b63e78fb0c6c22ad74bdfc8c90dbfd12e194"
+        },
+        {
+          "name": "ck-marketing-sequential-thinking",
+          "path": ".agents/skills/ck-marketing-sequential-thinking/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/sequential-thinking/SKILL.md",
+          "blobSha": "0fc105c556ff4a3dc1de46051727881f0e2d5eaa",
+          "installedSha256": "050a49b38c9fbb09351fd354fc653099498ef970785db4d5a359dfef4af15154"
+        },
+        {
+          "name": "ck-marketing-shader",
+          "path": ".agents/skills/ck-marketing-shader/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/shader/SKILL.md",
+          "blobSha": "b59f97feb0e1fc2ffdeacc05211a08a43107bdc8",
+          "installedSha256": "6ef8a9bd5fb4476fee20458481de3fbf2c34e6cfc06922e6bfecb8b2fb821503"
+        },
+        {
+          "name": "ck-marketing-shopify",
+          "path": ".agents/skills/ck-marketing-shopify/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/shopify/SKILL.md",
+          "blobSha": "36940f91ef0ea918e0ca9eb15e3bf23c70cb4181",
+          "installedSha256": "d64a9b5994181f84385f471f948e5064e5dd5355ff345784983c30e5b2253118"
+        },
+        {
+          "name": "ck-marketing-skill-creator",
+          "path": ".agents/skills/ck-marketing-skill-creator/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/skill-creator/SKILL.md",
+          "blobSha": "59a557695f48c395c8217ce1393decdaaae2125a",
+          "installedSha256": "49ed33d8339e2418c83ec1d87825d9777b800f1116982d3621df1cb6a9f36de4"
+        },
+        {
+          "name": "ck-marketing-slides",
+          "path": ".agents/skills/ck-marketing-slides/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/slides/SKILL.md",
+          "blobSha": "ef4500a086836a4bbaac01781a5989c5af532b05",
+          "installedSha256": "7e6d2e89528801099ae853c16101abbcea1805af239d7193503a5315b89f6051"
+        },
+        {
+          "name": "ck-marketing-social",
+          "path": ".agents/skills/ck-marketing-social/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/social/SKILL.md",
+          "blobSha": "389741b2d8a1535057e2c3b6d608fc6bf62d3e22",
+          "installedSha256": "f3d5823f5576f89a6ae571a27588b535a8a475db64ce4d05a13d871a9d5e4425"
+        },
+        {
+          "name": "ck-marketing-storage",
+          "path": ".agents/skills/ck-marketing-storage/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/storage/SKILL.md",
+          "blobSha": "8c78540bc8775a303db57a927013466b0fd0576e",
+          "installedSha256": "dacf295a070bc7b9e942820e7bd777d7047575a7ff190c6c950780d500795814"
+        },
+        {
+          "name": "ck-marketing-template-skill",
+          "path": ".agents/skills/ck-marketing-template-skill/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/template-skill/SKILL.md",
+          "blobSha": "c41866e313eac94ad424b1457d7549dbf6b060aa",
+          "installedSha256": "be7476e58d8a41f6970706b0937d2202bbb84113234cc883f5942a58fd074459"
+        },
+        {
+          "name": "ck-marketing-test",
+          "path": ".agents/skills/ck-marketing-test/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/test/SKILL.md",
+          "blobSha": "31876f7ccb793d45f7c2213cac959afa45f5ff0e",
+          "installedSha256": "5409f68778bf4a7ab2738d53de8ac69878e421b573ac1db1349d3bf8ffb23c5a"
+        },
+        {
+          "name": "ck-marketing-threejs",
+          "path": ".agents/skills/ck-marketing-threejs/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/threejs/SKILL.md",
+          "blobSha": "6c39c7f9a7e29010bffe6f66adabb1c9e9db623f",
+          "installedSha256": "b88e1cc28d13afbd5cfb77ae8b494bbd27f12976c952bf9d762bdbd2b79f8fd2"
+        },
+        {
+          "name": "ck-marketing-ui-styling",
+          "path": ".agents/skills/ck-marketing-ui-styling/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ui-styling/SKILL.md",
+          "blobSha": "ecd804733e9a708a363b3d05909162bfd411efb0",
+          "installedSha256": "eca56da971ebffeb04607282045c1a29e27c98fe791a83d2fca2991fb18ada81"
+        },
+        {
+          "name": "ck-marketing-ui-ux-pro-max",
+          "path": ".agents/skills/ck-marketing-ui-ux-pro-max/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/ui-ux-pro-max/SKILL.md",
+          "blobSha": "269f90b2a1b55553d3f181c5db1f4e237fd9d4c7",
+          "installedSha256": "3051b2a6f5c700c1c3516feffefa657391ce633d37f1108b2107a171d84c9dfe"
+        },
+        {
+          "name": "ck-marketing-use-mcp",
+          "path": ".agents/skills/ck-marketing-use-mcp/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/use-mcp/SKILL.md",
+          "blobSha": "32fb5c48a15c26d546ac755d1217055adc7ffb53",
+          "installedSha256": "387bfedf555cf0041a58f205f6d3c43aebe107595d46398b016c1809749cc7de"
+        },
+        {
+          "name": "ck-marketing-video",
+          "path": ".agents/skills/ck-marketing-video/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/video/SKILL.md",
+          "blobSha": "ee42fbaadfffc1e9bdffbac98e44c1a8dd56ac13",
+          "installedSha256": "3897d044396b0250bfdc1a7d85c99c6ec94c6265f18a795c01849f7f4dfe5a75"
+        },
+        {
+          "name": "ck-marketing-watzup",
+          "path": ".agents/skills/ck-marketing-watzup/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/watzup/SKILL.md",
+          "blobSha": "afd40884f5f794b516d80941ce6d3155dd8d6c12",
+          "installedSha256": "34d3018b3b522cc6020a92ebc2403d12efec68d4e8de0e2f29bda25a2b9f892b"
+        },
+        {
+          "name": "ck-marketing-web-design-guidelines",
+          "path": ".agents/skills/ck-marketing-web-design-guidelines/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/web-design-guidelines/SKILL.md",
+          "blobSha": "ebf204917dd47be7c642788c39569edb46277b6b",
+          "installedSha256": "fa4bb375500a60121f0c907c06be57ae90f6fba3e1206d1badcc0e8a511d702d"
+        },
+        {
+          "name": "ck-marketing-web-frameworks",
+          "path": ".agents/skills/ck-marketing-web-frameworks/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/web-frameworks/SKILL.md",
+          "blobSha": "4d64181e6fc4b94f89f83fdeacd893f0424b770c",
+          "installedSha256": "9e3d5e7a3d05e468bbde4bde1af19847b2c0a9956303e9eeac0b5bb68031b0b1"
+        },
+        {
+          "name": "ck-marketing-worktree",
+          "path": ".agents/skills/ck-marketing-worktree/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/worktree/SKILL.md",
+          "blobSha": "a01225c76b534142f60109dfdc7de8aeaebfa1de",
+          "installedSha256": "ae12d583b039197d14ce7a3bfb3e180b614e398b7546dd38594f035fa2672012"
+        },
+        {
+          "name": "ck-marketing-write",
+          "path": ".agents/skills/ck-marketing-write/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/write/SKILL.md",
+          "blobSha": "dd6373581e2379dcc397fdff80020251027411c2",
+          "installedSha256": "be049f947bdd2906fb24c030a893c811417a5d638ecd083ed3b308b7046d5c2e"
+        },
+        {
+          "name": "ck-marketing-youtube-thumbnail-design",
+          "path": ".agents/skills/ck-marketing-youtube-thumbnail-design/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/youtube-thumbnail-design/SKILL.md",
+          "blobSha": "530d5c50cc1a5780c5c19395bbf52e8ed8edc1ee",
+          "installedSha256": "9b72035f0fabace6a726cfbda180e6451097610f08449b32e5bbf265e696d9d0"
+        },
+        {
+          "name": "ck-marketing-youtube",
+          "path": ".agents/skills/ck-marketing-youtube/SKILL.md",
+          "original": ".local/claudekit/marketing/claude/skills/youtube/SKILL.md",
+          "blobSha": "25bacbcfe81db0f5c8e1390ad5886f6f7b6d1b7d",
+          "installedSha256": "b192f60c85112aee5bfe50a2394c09663edc93196ad8d042a57214141eb32f58"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+ALTER TABLE `products` ADD `available_sizes_json` text DEFAULT '["M","L"]' NOT NULL;

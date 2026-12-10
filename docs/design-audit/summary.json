@@ -1,0 +1,20 @@
+[
+  {
+    "report": "docs/design-audit/impeccable.json",
+    "exitCode": 2,
+    "error": null,
+    "verification": "static source only; no browser/render execution"
+  },
+  {
+    "report": "docs/design-audit/hallmark-storefront.json",
+    "exitCode": 1,
+    "error": null,
+    "verification": "static source only; no browser/render execution"
+  },
+  {
+    "report": "docs/design-audit/hallmark-admin.json",
+    "exitCode": 1,
+    "error": null,
+    "verification": "static source only; no browser/render execution"
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "checkedAt": "2026-12-08T12:18:34.871Z",
+  "site": "https://arofine-homepage-ab-review.kh-ng-gian-l-8919.chatgpt.site",
+  "method": "Anonymous GET requests, no credentials or mutations",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "mime": "text/html; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 17983,
+      "elapsedMs": 979,
+      "securityHeaders": {
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'; object-src 'none'",
+        "nosniff": "nosniff",
+        "referrer": "same-origin"
+      }
+    },
+    {
+      "path": "/api/menu",
+      "status": 200,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 10854,
+      "elapsedMs": 1366,
+      "products": 34,
+      "photoCount": 33,
+      "demoMode": true,
+      "acceptingOrders": true,
+      "messengerConfigured": true
+    },
+    {
+      "path": "/api/content",
+      "status": 200,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 3509,
+      "elapsedMs": 932
+    },
+    {
+      "path": "/api/session",
+      "status": 200,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 34,
+      "elapsedMs": 713,
+      "session": {
+        "signedIn": false,
+        "isAdmin": false
+      }
+    },
+    {
+      "path": "/mobile.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cache": "no-cache",
+      "bytes": 9352,
+      "elapsedMs": 710
+    },
+    {
+      "path": "/refinements.css",
+      "status": 200,
+      "mime": "text/css; charset=utf-8",
+      "cache": "no-cache",
+      "bytes": 44687,
+      "elapsedMs": 990
+    },
+    {
+      "path": "/admin",
+      "status": 401,
+      "mime": "text/html; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 727,
+      "elapsedMs": 987
+    },
+    {
+      "path": "/admin.js",
+      "status": 401,
+      "mime": "text/html; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 727,
+      "elapsedMs": 751
+    },
+    {
+      "path": "/?preview=1",
+      "status": 401,
+      "mime": "text/html; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 727,
+      "elapsedMs": 987
+    },
+    {
+      "path": "/api/admin/content",
+      "status": 401,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 109,
+      "elapsedMs": 985
+    },
+    {
+      "path": "/api/admin/products",
+      "status": 401,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 109,
+      "elapsedMs": 982
+    },
+    {
+      "path": "/api/admin/settings",
+      "status": 401,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 109,
+      "elapsedMs": 749
+    },
+    {
+      "path": "/api/admin/orders",
+      "status": 401,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 109,
+      "elapsedMs": 746
+    },
+    {
+      "path": "/api/admin/media",
+      "status": 401,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 109,
+      "elapsedMs": 982
+    },
+    {
+      "path": "/api/orders",
+      "status": 401,
+      "mime": "application/json; charset=utf-8",
+      "cache": "no-store",
+      "bytes": 65,
+      "elapsedMs": 707
+    },
+    {
+      "path": "/.env",
+      "status": 404,
+      "mime": "text/plain;charset=UTF-8",
+      "cache": null,
+      "bytes": 25,
+      "elapsedMs": 703
+    },
+    {
+      "path": "/.agents/skills/ck-engineer-cook/SKILL.md",
+      "status": 404,
+      "mime": "text/plain;charset=UTF-8",
+      "cache": null,
+      "bytes": 25,
+      "elapsedMs": 746
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+
+== src/index.html  (362 words)  0 FAIL, 1 WARN
+  WARN copy-eyebrows        6 eyebrow or kicker labels
+       fix: one or two a page; a heading that names the thing needs no label over it
+  INFO copy-two-fragment    two-fragment headings "X. Y.": 1 of 1
+       - Không cần một dịp lớn. Chỉ cần một ly bạn thích.
+  INFO copy-rhythm          30 sentences, mean 8.6 words, spread 5.4, 30% of 4 words or fewer

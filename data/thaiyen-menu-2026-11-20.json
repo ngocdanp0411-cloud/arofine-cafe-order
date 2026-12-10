@@ -1,0 +1,620 @@
+{
+  "id": "thaiyen-2026-11-20",
+  "sourceUrl": "https://thaiyencafe.com/pages/menu",
+  "sourceImage": "https://cdn.hstatic.net/files/1000383842/file/menu_ly_7396e2115e26442e9722f9d8cdf4719e.jpg",
+  "effectiveDate": "2026-11-20",
+  "checkedAt": "2026-12-07",
+  "currency": "VND",
+  "notes": [
+    "Menu ly; không bao gồm hạt, dụng cụ hoặc hàng đóng gói.",
+    "Theo yêu cầu bổ sung của chủ quán: lấy ảnh món từ THAIYEN, giữ nguyên ảnh gốc; không sao chép mô tả quảng cáo hoặc thay nhận diện AROFINE.",
+    "Giá M/L nhân 1.000 từ ảnh nguồn; size không có không được chào bán.",
+    "Chưa thêm lựa chọn hạt và gọi thêm, vì cần chốt cách bán AROFINE."
+  ],
+  "products": [
+    {
+      "id": "thaiyen-sapa",
+      "name": "Sapa",
+      "category": "coffee",
+      "description": "Espresso, kem tươi, sữa đặc.",
+      "priceM": 55000,
+      "priceL": 99000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/sapa_nho_c18d9eb3ce6449acbae80ad43059dc46_grande.png",
+      "extras": [],
+      "sortOrder": 10
+    },
+    {
+      "id": "thaiyen-sapa-chanh-vang",
+      "name": "Sapa Chanh Vàng",
+      "category": "coffee",
+      "description": "Espresso, kem tươi, sữa đặc, chanh vàng.",
+      "priceM": 55000,
+      "priceL": 99000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/sapa_chanh_vang_2048px_4e53497b2f904f7ab14af91a4504bc43_grande.png",
+      "extras": [],
+      "sortOrder": 11
+    },
+    {
+      "id": "thaiyen-little-saigon",
+      "name": "Little Saigon",
+      "category": "coffee",
+      "description": "Espresso và sữa đặc.",
+      "priceM": 65000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/littel_sg_9ccfa44de8fe4d05bacabd501581a549_grande.png",
+      "extras": [],
+      "sortOrder": 12
+    },
+    {
+      "id": "thaiyen-solar",
+      "name": "Solar",
+      "category": "coffee",
+      "description": "Espresso, kem tươi, sữa đặc.",
+      "priceM": 65000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/solar_0437c75b1ea2440c919496abfe05d57a_grande.png",
+      "extras": [],
+      "sortOrder": 13
+    },
+    {
+      "id": "thaiyen-solar-latte",
+      "name": "Solar Latte",
+      "category": "coffee",
+      "description": "Espresso, kem tươi, sữa đặc, sữa tươi.",
+      "priceM": 75000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/solar_latte_f8d6f5631c784d3e9514419d117de6f1_grande.png",
+      "extras": [],
+      "sortOrder": 14
+    },
+    {
+      "id": "thaiyen-van-van",
+      "name": "Vạn Vân",
+      "category": "coffee",
+      "description": "Espresso, sữa đặc, sữa tươi.",
+      "priceM": 65000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/van_van_da_6e53f412748e479bb7386aac851b3d17_grande.png",
+      "extras": [],
+      "sortOrder": 15
+    },
+    {
+      "id": "thaiyen-katina",
+      "name": "Katina",
+      "category": "coffee",
+      "description": "Espresso, sữa chua Hy Lạp, sữa đặc, sữa tươi.",
+      "priceM": 65000,
+      "priceL": 65000,
+      "availableSizes": [
+        "M"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/katina_1261cdf0bc6345dca986b838aac4b1d6_grande.png",
+      "extras": [],
+      "sortOrder": 16
+    },
+    {
+      "id": "thaiyen-cafe-den",
+      "name": "Cafe Đen",
+      "category": "coffee",
+      "description": "Cà phê đen.",
+      "priceM": 50000,
+      "priceL": 65000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/den_nong_2506e47046fc48ae973446552c5a14ad_grande.png",
+      "extras": [],
+      "sortOrder": 17
+    },
+    {
+      "id": "thaiyen-cafe-nau",
+      "name": "Cafe Nâu",
+      "category": "coffee",
+      "description": "Cà phê với sữa đặc.",
+      "priceM": 50000,
+      "priceL": 65000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/nau_da_4c22926ac06e4592a3b66f4626a21d5e_grande.png",
+      "extras": [],
+      "sortOrder": 18
+    },
+    {
+      "id": "thaiyen-cafe-kem-trung",
+      "name": "Cafe Kem Trứng",
+      "category": "coffee",
+      "description": "Cà phê trứng.",
+      "priceM": 60000,
+      "priceL": 60000,
+      "availableSizes": [
+        "M"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "",
+      "extras": [],
+      "sortOrder": 19
+    },
+    {
+      "id": "thaiyen-cafe-dua",
+      "name": "Cafe Dừa",
+      "category": "coffee",
+      "description": "Cà phê dừa.",
+      "priceM": 75000,
+      "priceL": 75000,
+      "availableSizes": [
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/cafe_dua_5e7f01cdff35426780e37b2506c9a963_grande.png",
+      "extras": [],
+      "sortOrder": 20
+    },
+    {
+      "id": "thaiyen-bac-siu-da",
+      "name": "Bạc Sỉu Đá",
+      "category": "coffee",
+      "description": "Bạc sỉu dùng lạnh.",
+      "priceM": 60000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/bac_siu_da_dc1a263c80ec44089d1f1043bc287ce0_grande.png",
+      "extras": [],
+      "sortOrder": 21
+    },
+    {
+      "id": "thaiyen-bac-siu-nong",
+      "name": "Bạc Sỉu Nóng",
+      "category": "coffee",
+      "description": "Bạc sỉu dùng nóng.",
+      "priceM": 70000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/bac_siu_nong_2f8f9db805e44942a20e8a6e78650d76_master.png",
+      "extras": [],
+      "sortOrder": 22
+    },
+    {
+      "id": "thaiyen-cafe-muoi",
+      "name": "Cafe Muối",
+      "category": "coffee",
+      "description": "Cà phê muối.",
+      "priceM": 65000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/cafe_mu_i_dine_in_16c70ff087484425a53a8d32ec5009f1_grande.png",
+      "extras": [],
+      "sortOrder": 23
+    },
+    {
+      "id": "thaiyen-espresso",
+      "name": "Espresso",
+      "category": "coffee",
+      "description": "Espresso.",
+      "priceM": 50000,
+      "priceL": 55000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/espresso_-photoroom_d164ee7d744c4af49c110d889fd39fad_grande.png",
+      "extras": [],
+      "sortOrder": 24
+    },
+    {
+      "id": "thaiyen-americano",
+      "name": "Americano",
+      "category": "coffee",
+      "description": "Americano.",
+      "priceM": 60000,
+      "priceL": 75000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/ame_da_c5ca9356e3bc4d45b3edb3b6ae1b4710_grande.png",
+      "extras": [],
+      "sortOrder": 25
+    },
+    {
+      "id": "thaiyen-cappuccino",
+      "name": "Cappuccino",
+      "category": "coffee",
+      "description": "Cappuccino.",
+      "priceM": 65000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/capu_nong_fb9108157b594e309fd267c7673fed34_grande.png",
+      "extras": [],
+      "sortOrder": 26
+    },
+    {
+      "id": "thaiyen-cafe-latte",
+      "name": "Cafe Latte",
+      "category": "coffee",
+      "description": "Cafe latte.",
+      "priceM": 65000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/latte_da_b4ac7266b6c249888c8a920bab5b40fd_grande.png",
+      "extras": [],
+      "sortOrder": 27
+    },
+    {
+      "id": "thaiyen-caramel-latte",
+      "name": "Caramel Latte",
+      "category": "coffee",
+      "description": "Caramel latte.",
+      "priceM": 75000,
+      "priceL": 75000,
+      "availableSizes": [
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/caramel_latte_966839945bc740869580b13b59734ddc_grande.png",
+      "extras": [],
+      "sortOrder": 28
+    },
+    {
+      "id": "thaiyen-v60",
+      "name": "V60",
+      "category": "coffee",
+      "description": "Cà phê pha bằng V60.",
+      "priceM": 80000,
+      "priceL": 80000,
+      "availableSizes": [
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/v60_da_153affa08afb4a58844433ae00c0a51b_grande.png",
+      "extras": [],
+      "sortOrder": 29
+    },
+    {
+      "id": "thaiyen-cold-brew",
+      "name": "Cold Brew",
+      "category": "coffee",
+      "description": "Cà phê ủ lạnh.",
+      "priceM": 60000,
+      "priceL": 75000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/cold_brew_772479dc52e34836a22711832e0e7824_grande.png",
+      "extras": [],
+      "sortOrder": 30
+    },
+    {
+      "id": "thaiyen-cold-brew-mo",
+      "name": "Cold Brew Mơ",
+      "category": "coffee",
+      "description": "Cà phê ủ lạnh và mơ.",
+      "priceM": 65000,
+      "priceL": 99000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/cold_brew_mo_ae816bcdec694374946ed0e73240c016_grande.png",
+      "extras": [],
+      "sortOrder": 31
+    },
+    {
+      "id": "thaiyen-cold-brew-chanh-vang",
+      "name": "Cold Brew Chanh Vàng",
+      "category": "coffee",
+      "description": "Cà phê ủ lạnh và chanh vàng.",
+      "priceM": 65000,
+      "priceL": 99000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/coldbrew-chanh-vang_d547adb3207f495bbbf698a5a1b1aaec_grande.png",
+      "extras": [],
+      "sortOrder": 32
+    },
+    {
+      "id": "thaiyen-cold-brew-hibiscus-buoi-hong",
+      "name": "Cold Brew Hibiscus Bưởi Hồng",
+      "category": "coffee",
+      "description": "Cà phê ủ lạnh, hibiscus và bưởi hồng.",
+      "priceM": 65000,
+      "priceL": 99000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/coldew_buoi_hong_03740097c03a40fc82e4595e505d2e7a_grande.png",
+      "extras": [],
+      "sortOrder": 33
+    },
+    {
+      "id": "thaiyen-tra-mo",
+      "name": "Trà Mơ",
+      "category": "tea",
+      "description": "Trà mơ.",
+      "priceM": 55000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/tr__m__e4aecc41b07c4fc99b6e298dd853e328_grande.png",
+      "extras": [],
+      "sortOrder": 34
+    },
+    {
+      "id": "thaiyen-tra-chanh-vang",
+      "name": "Trà Chanh Vàng",
+      "category": "tea",
+      "description": "Trà chanh vàng.",
+      "priceM": 55000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/tra_chanh_vang_c8d83f3fd4fc4660853bdc1ca1897c38_grande.png",
+      "extras": [],
+      "sortOrder": 35
+    },
+    {
+      "id": "thaiyen-tra-hibiscus-buoi-hong",
+      "name": "Trà Hibiscus Bưởi Hồng",
+      "category": "tea",
+      "description": "Trà hibiscus và bưởi hồng.",
+      "priceM": 55000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/tra_buoi_hong_98b0dea5167f43d2a25b317b05325f39_grande.png",
+      "extras": [],
+      "sortOrder": 36
+    },
+    {
+      "id": "thaiyen-matcha-latte",
+      "name": "Matcha Latte",
+      "category": "matcha",
+      "description": "Matcha latte.",
+      "priceM": 60000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/matcha_latte_b2537348178c402c91572f54b525fb76_grande.png",
+      "extras": [],
+      "sortOrder": 37
+    },
+    {
+      "id": "thaiyen-coco-matcha",
+      "name": "Coco Matcha",
+      "category": "matcha",
+      "description": "Matcha dừa.",
+      "priceM": 75000,
+      "priceL": 75000,
+      "availableSizes": [
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/cocomatcha_19624857dc094ba8a21a69f4cf0063ae_grande.png",
+      "extras": [],
+      "sortOrder": 38
+    },
+    {
+      "id": "thaiyen-chanh-vang-huong-thao",
+      "name": "Chanh Vàng Hương Thảo",
+      "category": "tea",
+      "description": "Chanh vàng và hương thảo.",
+      "priceM": 55000,
+      "priceL": 85000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/chanh_vang_huong_thao_a444c785e4bc4b0d921bfe6d9ab706ca_grande.png",
+      "extras": [],
+      "sortOrder": 39
+    },
+    {
+      "id": "thaiyen-socola",
+      "name": "Socola",
+      "category": "other",
+      "description": "Socola.",
+      "priceM": 60000,
+      "priceL": 95000,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/socola_da_e925ed1a4583411991445d64b42ea2bc_grande.png",
+      "extras": [],
+      "sortOrder": 40
+    },
+    {
+      "id": "thaiyen-dua-tuoi",
+      "name": "Dừa Tươi",
+      "category": "other",
+      "description": "Nước dừa tươi.",
+      "priceM": 55000,
+      "priceL": 55000,
+      "availableSizes": [
+        "M"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/dua_tuoui_d19cc741353a4e2fb5ef2e754704690f_grande.png",
+      "extras": [],
+      "sortOrder": 41
+    },
+    {
+      "id": "thaiyen-sua-chua",
+      "name": "Sữa Chua",
+      "category": "other",
+      "description": "Sữa chua.",
+      "priceM": 50000,
+      "priceL": 50000,
+      "availableSizes": [
+        "M"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/sua_chua_65cffe9b72644c928ad668395ed4724f_grande.png",
+      "extras": [],
+      "sortOrder": 42
+    },
+    {
+      "id": "thaiyen-sua-tuoi-sua-hat",
+      "name": "Sữa Tươi/Sữa Hạt",
+      "category": "other",
+      "description": "Sữa tươi hoặc sữa hạt.",
+      "priceM": 50000,
+      "priceL": 50000,
+      "availableSizes": [
+        "M"
+      ],
+      "active": true,
+      "isDemo": true,
+      "imageCrop": "none",
+      "imageUrl": "https://cdn.hstatic.net/products/1000383842/sua_tuoi_da_c9ab4c6c4f12422a8c7506c67d781276_grande.png",
+      "extras": [],
+      "sortOrder": 43
+    }
+  ],
+  "sourceImageSha256": "42a443019f3280fbf898479d66675a3eed6cc34ba2c52287e6827477104874da"
+}

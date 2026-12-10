@@ -1,0 +1,66 @@
+{
+  "repository": "ngocdanp0411-cloud/arofine-cafe-order",
+  "branch": "main",
+  "githubMigrationPr": "https://github.com/ngocdanp0411-cloud/arofine-cafe-order/pull/1",
+  "gitLinkedProject": "arofine-production",
+  "gitLinkedProjectId": "prj_BeZQUsodSJT5QuDvN6PrUV0ey5Jq",
+  "productionUrl": "https://arofine-production.vercel.app/",
+  "automaticDeployVerified": true,
+  "automaticDeployCommit": "84716514c7e8e15ec749fac3a6ec509b7486cf99",
+  "automaticDeployment": "dpl_EFKGTrQ2pbqeYvZXUkCw54MUsrtW",
+  "automaticDeployState": "READY",
+  "githubCommitStatus": "success",
+  "legacyUrl": "https://arofine-cafe-order.vercel.app/",
+  "legacyRedirectStatus": 308,
+  "runtimeLogsErrorsObserved": 0,
+  "databaseReseeded": false,
+  "httpChecks": [
+    {
+      "url": "https://arofine-cafe-order.vercel.app/",
+      "status": 308,
+      "location": "https://arofine-production.vercel.app/"
+    },
+    {
+      "url": "https://arofine-cafe-order.vercel.app/admin/login",
+      "status": 308,
+      "location": "https://arofine-production.vercel.app/admin/login"
+    },
+    {
+      "url": "https://arofine-cafe-order.vercel.app/?source=legacy",
+      "status": 308,
+      "location": "https://arofine-production.vercel.app/?source=legacy"
+    },
+    {
+      "url": "https://arofine-production.vercel.app/",
+      "status": 200
+    },
+    {
+      "url": "https://arofine-production.vercel.app/api/health",
+      "status": 200
+    },
+    {
+      "url": "https://arofine-production.vercel.app/api/menu",
+      "status": 200,
+      "products": 34
+    },
+    {
+      "url": "https://arofine-production.vercel.app/admin",
+      "status": 303
+    },
+    {
+      "url": "https://arofine-production.vercel.app/admin.js",
+      "status": 403
+    },
+    {
+      "url": "https://arofine-production.vercel.app/api/admin/content",
+      "status": 403
+    },
+    {
+      "url": "https://arofine-production.vercel.app/api/checkout/preview",
+      "status": 200
+    },
+    {
+      "productImageLoads": true
+    }
+  ]
+}

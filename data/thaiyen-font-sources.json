@@ -1,0 +1,49 @@
+{
+  "sourceCss": "https://theme.hstatic.net/1000383842/1001179249/14/custom-styles.scss.css?v=2817",
+  "checkedAt": "2026-12-07",
+  "family": "SF Pro Display",
+  "entries": [
+    {
+      "weight": "500",
+      "url": "https://theme.hstatic.net/1000383842/1001179249/14/SFProDisplay-Medium.woff2?v=2816",
+      "localFile": "assets/SFProDisplay-Medium.woff2",
+      "bytes": 990580,
+      "sha256": "bf845c2da641fd80dc12f9e26e57ca4383f58624dda70249138667865f1f9742"
+    },
+    {
+      "weight": "300",
+      "url": "https://theme.hstatic.net/1000383842/1001179249/14/SFProDisplay-Light.woff2?v=2816",
+      "localFile": "assets/SFProDisplay-Light.woff2",
+      "bytes": 962832,
+      "sha256": "73e3075a111abb5d4295d347b815a772e3b5c3ba2c3865e8bd819b7f5889bc34"
+    },
+    {
+      "weight": "600",
+      "url": "https://theme.hstatic.net/1000383842/1001179249/14/SFProDisplay-Semibold.woff2?v=2816",
+      "localFile": "assets/SFProDisplay-Semibold.woff2",
+      "bytes": 996296,
+      "sha256": "9722bb0c308e255c72093ab2acc66cf75d008eef26b391f66e8beb201f538d6f"
+    },
+    {
+      "weight": "bold",
+      "url": "https://theme.hstatic.net/1000383842/1001179249/14/SFProDisplay-Bold.woff2?v=2816",
+      "localFile": "assets/SFProDisplay-Bold.woff2",
+      "bytes": 990288,
+      "sha256": "4e60bc1725eca05e7515b60c5f51e57a495194a28ea4a926d475202de1386685"
+    },
+    {
+      "weight": "normal",
+      "url": "https://theme.hstatic.net/1000383842/1001179249/14/SFProDisplay-Regular.woff2?v=2816",
+      "localFile": "assets/SFProDisplay-Regular.woff2",
+      "bytes": 941592,
+      "sha256": "1b43e33338924f9fed6b1db10ec1451c20cc18b2ac2d6921bb33d532d6dd12e1"
+    }
+  ],
+  "sourceRules": [
+    "body",
+    "h1, h2, h3, h4, h5, h6",
+    "button, input, optgroup, select, textarea",
+    ".font-primary",
+    ".font-secondary"
+  ]
+}

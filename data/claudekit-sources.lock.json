@@ -1,0 +1,1235 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-08",
+  "integrationMode": "Owner-confirmed licensed project-local installation of all canonical upstream skills, with full source resources and namespaced SKILL entries. Upstream hooks, CLI runtime and external integrations are not auto-enabled.",
+  "sources": [
+    {
+      "kind": "engineer",
+      "repository": "claudekit/claudekit-engineer",
+      "url": "https://github.com/claudekit/claudekit-engineer",
+      "ref": "ed8a1fa7a9dbc7135311fdd334c762dbe63e2c91",
+      "readmeBlobSha": "4fcc37f3414c9e2172ed6264cae809b7c6801973",
+      "license": {
+        "path": "LICENSE",
+        "blobSha": "185c2202b1027f6b653d37667d6e67cb0788be64",
+        "type": "Proprietary at repository root; some individual SKILL frontmatter declares MIT; no blanket permission inferred"
+      },
+      "reviewedCoreFiles": [
+        {
+          "path": "claude/skills/ck-plan/SKILL.md",
+          "blobSha": "c08f96cbce16d1b4f97004e56fcd1e766ce48370",
+          "url": "https://github.com/claudekit/claudekit-engineer/blob/ed8a1fa7a9dbc7135311fdd334c762dbe63e2c91/claude/skills/ck-plan/SKILL.md"
+        },
+        {
+          "path": "claude/skills/cook/SKILL.md",
+          "blobSha": "d40119c1f52a8966b1cd33c0836b57a0b25f1548",
+          "url": "https://github.com/claudekit/claudekit-engineer/blob/ed8a1fa7a9dbc7135311fdd334c762dbe63e2c91/claude/skills/cook/SKILL.md"
+        },
+        {
+          "path": "claude/skills/ck-code-review/SKILL.md",
+          "blobSha": "0cf52691b6845e852f3dfdb5bb085872896b33d4",
+          "url": "https://github.com/claudekit/claudekit-engineer/blob/ed8a1fa7a9dbc7135311fdd334c762dbe63e2c91/claude/skills/ck-code-review/SKILL.md"
+        },
+        {
+          "path": "claude/skills/ck-security/SKILL.md",
+          "blobSha": "ba211d9945ecb82113ad9b27494a4c40db6be4ca",
+          "url": "https://github.com/claudekit/claudekit-engineer/blob/ed8a1fa7a9dbc7135311fdd334c762dbe63e2c91/claude/skills/ck-security/SKILL.md"
+        }
+      ],
+      "indexedSkills": [
+        {
+          "path": "claude/skills/agent-browser/SKILL.md",
+          "blobSha": "e2149351297e31874834ccddb0bf1603f20588dc",
+          "bytes": 5022,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/agentize/SKILL.md",
+          "blobSha": "36c6677d46556a30128a8dd61ef0b0e468409739",
+          "bytes": 13995,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ai-artist/SKILL.md",
+          "blobSha": "c9a23b8572a495d6eb2369bfdf491ec5863498d3",
+          "bytes": 4465,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ai-multimodal/SKILL.md",
+          "blobSha": "e6c9f57b813997bb565f9f05349454d3336348aa",
+          "bytes": 9268,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ask/SKILL.md",
+          "blobSha": "333327de42cbff89d72ae8f41842b938349cf7b6",
+          "bytes": 3571,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/backend-development/SKILL.md",
+          "blobSha": "0ebf2f938075c440d6e0d49b3da3554752b802a3",
+          "bytes": 4302,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/better-auth/SKILL.md",
+          "blobSha": "f57440b30f959bf7dcf0b99f40c40c6360485fa5",
+          "bytes": 8078,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/bootstrap/SKILL.md",
+          "blobSha": "af77ba24453592ef6c88f91ba811a1e18e760e94",
+          "bytes": 4234,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/brainstorm/SKILL.md",
+          "blobSha": "934e5c15baa4888219789041adbe11d26130804d",
+          "bytes": 17207,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/chrome-profile/SKILL.md",
+          "blobSha": "1ce60f842e3aba7e00e5b68470ee15bd7ee3164a",
+          "bytes": 11478,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-autoresearch/SKILL.md",
+          "blobSha": "335b0ef0432e96c3c3d5697347051c0ef6df5c89",
+          "bytes": 6330,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-code-review/SKILL.md",
+          "blobSha": "0cf52691b6845e852f3dfdb5bb085872896b33d4",
+          "bytes": 9451,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/ck-debug/SKILL.md",
+          "blobSha": "40e1ada6a13ced635214751f5e27776eb911c30e",
+          "bytes": 6538,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-graphify/SKILL.md",
+          "blobSha": "60e4df37be3f1f72972336dea9c89344524c83ec",
+          "bytes": 5127,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-loop/SKILL.md",
+          "blobSha": "0988ea18d01b3d41b4fc63755ef069a7f7ec4e33",
+          "bytes": 8015,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-plan/SKILL.md",
+          "blobSha": "c08f96cbce16d1b4f97004e56fcd1e766ce48370",
+          "bytes": 25862,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/ck-predict/SKILL.md",
+          "blobSha": "29e1ba7674d402bdde5a8e3eb296c7619e1892a0",
+          "bytes": 6582,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-scenario/SKILL.md",
+          "blobSha": "667af4006fe5ad67ce429b48c2929815963d8479",
+          "bytes": 9152,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ck-security/SKILL.md",
+          "blobSha": "ba211d9945ecb82113ad9b27494a4c40db6be4ca",
+          "bytes": 7982,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/coding-level/SKILL.md",
+          "blobSha": "45cb42ec8869d7c6d8238d79abacf287b441a8db",
+          "bytes": 1767,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/context-engineering/SKILL.md",
+          "blobSha": "7ccf09d27df32e60c985bb946c0a29180c49b146",
+          "bytes": 4778,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/cook/SKILL.md",
+          "blobSha": "d40119c1f52a8966b1cd33c0836b57a0b25f1548",
+          "bytes": 12019,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/copywriting/SKILL.md",
+          "blobSha": "f8fab9eeec9e56944c5dd4cd4be30f2019d7edfa",
+          "bytes": 4088,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/cti-expert/SKILL.md",
+          "blobSha": "653ad26aa75dbc7f5692b4e89dac054f9aed3856",
+          "bytes": 49801,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/databases/SKILL.md",
+          "blobSha": "d10b948868262e524f4dceafce945f2a2f9551be",
+          "bytes": 3877,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/deploy/SKILL.md",
+          "blobSha": "489b5890e1fecc717242555173c563b118e3011c",
+          "bytes": 6175,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/design/SKILL.md",
+          "blobSha": "0db0a0caeadeda3387d4584cf3de442e523de9bf",
+          "bytes": 11763,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/devops/SKILL.md",
+          "blobSha": "a77b26655ec3a619db903a3b54c33d9098d80413",
+          "bytes": 3500,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/docs-seeker/SKILL.md",
+          "blobSha": "2904ad45a8fd84fe7445d50909d0eb9ac9a843e7",
+          "bytes": 3440,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/docs/SKILL.md",
+          "blobSha": "1ec60a8777503825cf511aa6a000d363d667f665",
+          "bytes": 2686,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/docx/SKILL.md",
+          "blobSha": "7ad5ffeaf6c82fb073d8075d2d12d95a64be03d3",
+          "bytes": 10155,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/pdf/SKILL.md",
+          "blobSha": "159a53f9f0184f3ecc03033112ee145d1158a11a",
+          "bytes": 7192,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/pptx/SKILL.md",
+          "blobSha": "e18642a2a0af4c606d15027015ce0ad3e8f1c024",
+          "bytes": 25654,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/xlsx/SKILL.md",
+          "blobSha": "e2a4efcbf106f43edb361d4d8663dc3958fc90d1",
+          "bytes": 10564,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/excalidraw/SKILL.md",
+          "blobSha": "45b53936407b8557a89d4bb636c99722629b1b08",
+          "bytes": 7671,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/find-skills/SKILL.md",
+          "blobSha": "964c6cc31130c118f68b9048cf4ef1802acdb389",
+          "bytes": 5121,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/fix/SKILL.md",
+          "blobSha": "a15fab9b5f3ef7fadfc4fc24d8743c840de379a0",
+          "bytes": 15060,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/frontend-design/SKILL.md",
+          "blobSha": "8a102b2f4910c46b693d7098ded8dc6feba03cb4",
+          "bytes": 14065,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/frontend-development/SKILL.md",
+          "blobSha": "99f75a28c7c10da2654f10416e9d2103fa927f6a",
+          "bytes": 11370,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ghpm/SKILL.md",
+          "blobSha": "171448bea2ece39231cd430eade51977efb99d03",
+          "bytes": 5849,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/git/SKILL.md",
+          "blobSha": "7d6def5b2ae9baad3513216b8623a5183df51b51",
+          "bytes": 4408,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/gkg/SKILL.md",
+          "blobSha": "d2fe829dc4874430915bf14b652f2ccffe30a452",
+          "bytes": 2672,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/google-adk-python/SKILL.md",
+          "blobSha": "651da5d6b21ed4fec3a1cd3494c02c88c964362b",
+          "bytes": 5101,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/html-video/SKILL.md",
+          "blobSha": "d6f02bb1ae2a0ff7d8c3cf2c59ea082f8de7e711",
+          "bytes": 7220,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/journal/SKILL.md",
+          "blobSha": "2233cb55be8c6be6c4a020de5834f743df849c44",
+          "bytes": 1007,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/llms/SKILL.md",
+          "blobSha": "497b3e0a91bd35b2add2dac23b5ba433d513a948",
+          "bytes": 3598,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/markdown-novel-viewer/SKILL.md",
+          "blobSha": "4eab8f508b43cec6a1828425d164f204c60af506",
+          "bytes": 9624,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/mcp-builder/SKILL.md",
+          "blobSha": "615610e562b4db188df2ecc1c7a9de464a409927",
+          "bytes": 13684,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/media-processing/SKILL.md",
+          "blobSha": "458425071a7b54c104391bfaba72d90bb01f352d",
+          "bytes": 3061,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/mermaidjs-v11/SKILL.md",
+          "blobSha": "0be4ec60ce7f06e331d93b003f098e400d9e5027",
+          "bytes": 3357,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/mintlify/SKILL.md",
+          "blobSha": "ede8bd002d4efabe1f85286006b72284437e55f0",
+          "bytes": 3974,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/mobile-development/SKILL.md",
+          "blobSha": "909e01fb51b0af4cd659a4683d02dba7db157608",
+          "bytes": 9783,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/payment-integration/SKILL.md",
+          "blobSha": "58ddef7104d663238cfedb6bfa82d3b85076e292",
+          "bytes": 4445,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/plans-kanban/SKILL.md",
+          "blobSha": "4d0690edc8ace926e5e2c6d6e4fd16730fd1ef75",
+          "bytes": 4756,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/preview/SKILL.md",
+          "blobSha": "26aee0361c1effed3e96dd59fe6951fc64033483",
+          "bytes": 8845,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/problem-solving/SKILL.md",
+          "blobSha": "5c114ef02e46e1adec56b579d31807e849984a9d",
+          "bytes": 4395,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/project-management/SKILL.md",
+          "blobSha": "b6ac6c9196c84a991a95ad574015db2aa68c2b1b",
+          "bytes": 5307,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/project-organization/SKILL.md",
+          "blobSha": "cab7e8973540a09187def1e4181ebe4e4ce20f49",
+          "bytes": 9564,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/react-best-practices/SKILL.md",
+          "blobSha": "9682a7e6b0b1b52972d0d7db85c6d8daa235696b",
+          "bytes": 5330,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/remotion/SKILL.md",
+          "blobSha": "950ca3dcd28e4d49cf4a0416857c7cb6d382b57e",
+          "bytes": 3835,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/repomix/SKILL.md",
+          "blobSha": "6872baf5637436b153787b08c05e62b1d62bbde8",
+          "bytes": 7005,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/research/SKILL.md",
+          "blobSha": "7f7844c302ed470e5c9d04265d24265f7015b30b",
+          "bytes": 7994,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/retro/SKILL.md",
+          "blobSha": "59ba8ea5622268d19c2076ceda0a7e9340e146a6",
+          "bytes": 5669,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/review-pr/SKILL.md",
+          "blobSha": "87a5d0e85bd80b585aafd959ddac584e064eea3a",
+          "bytes": 20557,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/scout/SKILL.md",
+          "blobSha": "8be74231891ef1d6f723c1f982ffe6f53fdaa866",
+          "bytes": 3952,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/security-scan/SKILL.md",
+          "blobSha": "712df6a9e8d0e58d2aa9882270bfc8e978ab4e28",
+          "bytes": 4462,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/sequential-thinking/SKILL.md",
+          "blobSha": "28ae636700691d996668dbfca08dc0254296bf3d",
+          "bytes": 3319,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/shader/SKILL.md",
+          "blobSha": "47888f776a7c0616fe4b6dcd85d72b219a037320",
+          "bytes": 4021,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ship/SKILL.md",
+          "blobSha": "4a66ea75c16e6f699e2f551cf466d2387761742b",
+          "bytes": 5954,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/shopify/SKILL.md",
+          "blobSha": "a3b26b336c5df46595e3ec817bca4ff76351ab1a",
+          "bytes": 5849,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/show-off/SKILL.md",
+          "blobSha": "6ec94dc3671b587fb140562227d0ef9dbb7e184c",
+          "bytes": 11742,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/skill-creator/SKILL.md",
+          "blobSha": "222696cbb7a61171af8b41bdb61a9ead817559bb",
+          "bytes": 6360,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/stitch/SKILL.md",
+          "blobSha": "85d28084d8ff5c7d0a489eb49a446f96f4179ee7",
+          "bytes": 6245,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/tanstack/SKILL.md",
+          "blobSha": "09d1b4557fda4d7730a45b99437dd131234b4c8e",
+          "bytes": 4959,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/team/SKILL.md",
+          "blobSha": "aec5e317dfb724da955793d3a7b1a966316f8611",
+          "bytes": 16390,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/tech-graph/SKILL.md",
+          "blobSha": "f955366d521c509b15f35884567ac2bdb688e967",
+          "bytes": 23404,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/test/SKILL.md",
+          "blobSha": "96a9c215cd85a82f1a8cef223be2c4d8b3cdf977",
+          "bytes": 5424,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/threejs/SKILL.md",
+          "blobSha": "e76be7b885ba4047876cfcfb57df8344a834b9e4",
+          "bytes": 4873,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ui-styling/SKILL.md",
+          "blobSha": "9883a8e00f19e692f7943fba53be13b9b7104453",
+          "bytes": 9886,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ui-ux-pro-max/SKILL.md",
+          "blobSha": "1cf3f8f6b85e441cfcc374fb5371e51f7221b101",
+          "bytes": 44382,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/use-mcp/SKILL.md",
+          "blobSha": "dbd4770f306b1deb5b951e8ca27ddf0fbe668649",
+          "bytes": 6341,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/vibe/SKILL.md",
+          "blobSha": "25d5e707dffb94d14f9ce00890bef2ab46e8264b",
+          "bytes": 10432,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/watzup/SKILL.md",
+          "blobSha": "55a4de808db8a6b8acfe44f86c2720f3a744dfd0",
+          "bytes": 3625,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/web-design-guidelines/SKILL.md",
+          "blobSha": "4d9ad2861632200ecd8c35d27fb8587902f44df7",
+          "bytes": 1390,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/web-frameworks/SKILL.md",
+          "blobSha": "5617c336bab4b5fb39f05851255a437939e67d54",
+          "bytes": 9467,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/web-testing/SKILL.md",
+          "blobSha": "204427073aa2a83f0260195455a9d02b89a89afc",
+          "bytes": 3488,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/worktree/SKILL.md",
+          "blobSha": "cf3bab40e836ae10f4ee4f5733c77713205729e4",
+          "bytes": 5306,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/xia/SKILL.md",
+          "blobSha": "b770b6c095e4e05cbd9498e781ee33808b54858a",
+          "bytes": 7163,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "kind": "marketing",
+      "repository": "claudekit/claudekit-marketing",
+      "url": "https://github.com/claudekit/claudekit-marketing",
+      "ref": "11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c",
+      "readmeBlobSha": "664ea6954eec45fdecb1db6598d1d8c5b0afa3fa",
+      "license": {
+        "path": "LICENSE",
+        "blobSha": "185c2202b1027f6b653d37667d6e67cb0788be64",
+        "type": "Proprietary at repository root; some individual SKILL frontmatter declares MIT; no blanket permission inferred"
+      },
+      "reviewedCoreFiles": [
+        {
+          "path": "claude/skills/brand/SKILL.md",
+          "blobSha": "035a1960a4e8a87d1cdc10fd1d1d63d4855e5409",
+          "url": "https://github.com/claudekit/claudekit-marketing/blob/11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c/claude/skills/brand/SKILL.md"
+        },
+        {
+          "path": "claude/skills/marketing-planning/SKILL.md",
+          "blobSha": "c1b7d641e37526db978ce6d5dc573180f89cf60d",
+          "url": "https://github.com/claudekit/claudekit-marketing/blob/11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c/claude/skills/marketing-planning/SKILL.md"
+        },
+        {
+          "path": "claude/skills/marketing-research/SKILL.md",
+          "blobSha": "c511c4d96f7ab927d9b37d4db4dc65c4db836211",
+          "url": "https://github.com/claudekit/claudekit-marketing/blob/11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c/claude/skills/marketing-research/SKILL.md"
+        },
+        {
+          "path": "claude/skills/copywriting/SKILL.md",
+          "blobSha": "d57376d0d7a8f742024f38226c5a281e0187dc0b",
+          "url": "https://github.com/claudekit/claudekit-marketing/blob/11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c/claude/skills/copywriting/SKILL.md"
+        },
+        {
+          "path": "claude/skills/analytics/SKILL.md",
+          "blobSha": "3f0b36c2fcb91a17338991795763c264b18d472e",
+          "url": "https://github.com/claudekit/claudekit-marketing/blob/11c5eb055e7b0e6061bbaccfd0a468a8dac73c0c/claude/skills/analytics/SKILL.md"
+        }
+      ],
+      "indexedSkills": [
+        {
+          "path": "claude/skills/ab-test-setup/SKILL.md",
+          "blobSha": "18b0317f11293b64ed822d983f18f67231274456",
+          "bytes": 11260,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ads-management/SKILL.md",
+          "blobSha": "bd5ba4b851018205b18910846d6400f31b086de5",
+          "bytes": 5957,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/affiliate-marketing/SKILL.md",
+          "blobSha": "cddea3eee807f0123c6d359ae5432e9b526ec191",
+          "bytes": 4012,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ai-artist/SKILL.md",
+          "blobSha": "affa42bd5db0bcdc365511a553d7efe0e848b7b6",
+          "bytes": 3669,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ai-multimodal/SKILL.md",
+          "blobSha": "3d65bd121c392b50f90b7b8f64ee4ed9ce9b0b55",
+          "bytes": 7222,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/analytics/SKILL.md",
+          "blobSha": "3f0b36c2fcb91a17338991795763c264b18d472e",
+          "bytes": 3301,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/analyze/SKILL.md",
+          "blobSha": "c0db2482559bf395b9f63333b00d598124fa5eb1",
+          "bytes": 1911,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ask/SKILL.md",
+          "blobSha": "5834171e08e072cf1f8757f7003974eff4c4dd1f",
+          "bytes": 3355,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/assets-organizing/SKILL.md",
+          "blobSha": "ac153ab152edb2ec732668286c306fe5f64ff381",
+          "bytes": 7003,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/backend-development/SKILL.md",
+          "blobSha": "6cb57ee8abdc71f098db24d43a594e2666050677",
+          "bytes": 4608,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/banner-design/SKILL.md",
+          "blobSha": "18fdac634970c086eee9c9eb1dc933402b39d963",
+          "bytes": 8146,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/better-auth/SKILL.md",
+          "blobSha": "eb08e96617915c8d337555a977473f00873406cf",
+          "bytes": 7464,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/brainstorm/SKILL.md",
+          "blobSha": "a7beff3b12b0f5e6d91a7c4fa2ddb51047b56635",
+          "bytes": 5438,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/brand/SKILL.md",
+          "blobSha": "035a1960a4e8a87d1cdc10fd1d1d63d4855e5409",
+          "bytes": 2943,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/campaign/SKILL.md",
+          "blobSha": "887689beedf17c0637dbe92a8ec63e645eab162e",
+          "bytes": 2480,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/chrome-devtools/SKILL.md",
+          "blobSha": "177f745044a3885e3f8ba6a79daadf5d0b9565e9",
+          "bytes": 15497,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/cip-design/SKILL.md",
+          "blobSha": "8144519fc3fcfa934d556d48ddc0746fc91fed35",
+          "bytes": 6652,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ckm-storage/SKILL.md",
+          "blobSha": "254bb0ff45a57090c9caefa77ba7301e45eea7cc",
+          "bytes": 604,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/claude-code/SKILL.md",
+          "blobSha": "9ea7aba26b9654f673cedc778078c8bec92926fa",
+          "bytes": 3615,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/code-review/SKILL.md",
+          "blobSha": "2e33e3bb1e26e9e0c7039c4f42d092ac8a7c53d6",
+          "bytes": 5651,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/competitor/SKILL.md",
+          "blobSha": "018909a75d8b4f8d959a481d96d6077e66cd998d",
+          "bytes": 2822,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/content-hub/SKILL.md",
+          "blobSha": "ad1901195a0759a045b357759cc9936b72824ebe",
+          "bytes": 2062,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/content-marketing/SKILL.md",
+          "blobSha": "70b1eced50f0b9f550a52b3694b96d0e071715a2",
+          "bytes": 2295,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/context-engineering/SKILL.md",
+          "blobSha": "9384e986de3657d465d51261a586ce527d91867d",
+          "bytes": 4599,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/cook/SKILL.md",
+          "blobSha": "f78eb151f992cc3a7e1e1a1be9c03786ff17c39c",
+          "bytes": 4509,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/copywriting/SKILL.md",
+          "blobSha": "d57376d0d7a8f742024f38226c5a281e0187dc0b",
+          "bytes": 3344,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/creativity/SKILL.md",
+          "blobSha": "d0e2330514270c36d9a2edf86c87d0b2d22f3b8a",
+          "bytes": 7018,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/dashboard/SKILL.md",
+          "blobSha": "ed962e2bee706e589f6660088936b6bdc920a828",
+          "bytes": 2590,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/databases/SKILL.md",
+          "blobSha": "96873731a852dfc08116821a139825f98ce0ff12",
+          "bytes": 7761,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/debugging/SKILL.md",
+          "blobSha": "98973973af5447e242ffe1fb3d22430a0d90ee3e",
+          "bytes": 3432,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/design-system/SKILL.md",
+          "blobSha": "cfbcba0c8d36e5dd8a20ad00c6e9df53ec4a1341",
+          "bytes": 6879,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/design/SKILL.md",
+          "blobSha": "f51363ff5cac3b97443ffa36003cd44e60ef3502",
+          "bytes": 14907,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/devops/SKILL.md",
+          "blobSha": "953bce97000a4d558d1f1f1b1c2453ea97e85d2a",
+          "bytes": 8319,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/docs-seeker/SKILL.md",
+          "blobSha": "a124a618d787c80944bc95b20336391c3d836c64",
+          "bytes": 3475,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/docs/SKILL.md",
+          "blobSha": "b260ebb00848c6748dd70af35b7def36ba3e3f02",
+          "bytes": 842,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/docx/SKILL.md",
+          "blobSha": "a9b22cc4910e219dc1d687b75380572359149673",
+          "bytes": 10203,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/pdf/SKILL.md",
+          "blobSha": "935f5039942f54e511b3c921309cf4bd7fc6c89c",
+          "bytes": 7121,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/pptx/SKILL.md",
+          "blobSha": "324c95f9747e97289459f73681967fc7edd3ea97",
+          "bytes": 25604,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/document-skills/xlsx/SKILL.md",
+          "blobSha": "52cce32da2e230576fe6214997678c32d97daa2c",
+          "bytes": 10685,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/elevenlabs/SKILL.md",
+          "blobSha": "fa1ffb8f8ef29aa57e1774c32af7e36b8b3cf571",
+          "bytes": 3096,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/email/SKILL.md",
+          "blobSha": "1ec936dad083bde11a6b6cf85f7ad13c93e26937",
+          "bytes": 1767,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/fix/SKILL.md",
+          "blobSha": "f506dac2c86a0a323e073e63ccd1f142d07fead8",
+          "bytes": 3133,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/form-cro/SKILL.md",
+          "blobSha": "4e39c230e76e2cb1268476ece70a091daf05d057",
+          "bytes": 10577,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/free-tool-strategy/SKILL.md",
+          "blobSha": "c629ae737586b37055d3b70b5f2006c7e4bf513c",
+          "bytes": 11388,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/frontend-design/SKILL.md",
+          "blobSha": "1a895a1422aa010598fa3637cc7f2f2311342c0d",
+          "bytes": 3965,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/frontend-development/SKILL.md",
+          "blobSha": "a799ddc3751c2b3b449e69e3ba5ede9c97069b89",
+          "bytes": 11417,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/funnel/SKILL.md",
+          "blobSha": "62f14855aa41702f143c3513e5f13991f4a3ea70",
+          "bytes": 2126,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/gamification-marketing/SKILL.md",
+          "blobSha": "8787c6961931de2fe83d341e3c2dec3a2a52341d",
+          "bytes": 4200,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/git/SKILL.md",
+          "blobSha": "49c073b7aba43ecc5f20c730ee678317eedfd8a1",
+          "bytes": 3057,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/google-adk-python/SKILL.md",
+          "blobSha": "15b10f3d52800cce6d689573b9022d99857bf403",
+          "bytes": 7014,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/hub/SKILL.md",
+          "blobSha": "f15353ade0d037ea1538ed5f3aa7dd1c982768e1",
+          "bytes": 1266,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/init/SKILL.md",
+          "blobSha": "035ed87ed584b828a6110c6b446d05e67b010587",
+          "bytes": 6880,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/journal/SKILL.md",
+          "blobSha": "c424f9eab93612fc427c2ac738c194789ecf523d",
+          "bytes": 900,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/kanban/SKILL.md",
+          "blobSha": "8d6be18dbb850a09edc6308dd0714ce5cfe0f53b",
+          "bytes": 1683,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/kit-builder/SKILL.md",
+          "blobSha": "8a6fa49521e5bda1e80b6ed6337dd9b0dc821eb6",
+          "bytes": 2508,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/launch-strategy/SKILL.md",
+          "blobSha": "0f489abd6cee51c32bda2d4cd0f489f52ebf47e8",
+          "bytes": 12312,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/logo-design/SKILL.md",
+          "blobSha": "2a3f04ead2df87566e111b4fe77fd8df139b14b2",
+          "bytes": 5882,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/markdown-novel-viewer/SKILL.md",
+          "blobSha": "a536c0d564cd885cca055e69cf360c604197d349",
+          "bytes": 7252,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/marketing-dashboard/SKILL.md",
+          "blobSha": "26f3809f3ef343a8e4ef64c446f1e0cce6203f9f",
+          "bytes": 1794,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/marketing-ideas/SKILL.md",
+          "blobSha": "c07bd28bd624cc6f270a9d511ecee4eb177b0a6a",
+          "bytes": 24549,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/marketing-planning/SKILL.md",
+          "blobSha": "c1b7d641e37526db978ce6d5dc573180f89cf60d",
+          "bytes": 4237,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/marketing-psychology/SKILL.md",
+          "blobSha": "a14dce591a9f37a3a3e099cfac93bfb10b774c44",
+          "bytes": 21424,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/marketing-research/SKILL.md",
+          "blobSha": "c511c4d96f7ab927d9b37d4db4dc65c4db836211",
+          "bytes": 6821,
+          "reviewed": true
+        },
+        {
+          "path": "claude/skills/mcp-builder/SKILL.md",
+          "blobSha": "a7cc70e23e77c942fb13171d05fa32886ae2adb7",
+          "bytes": 13651,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/mcp-management/SKILL.md",
+          "blobSha": "49d05d5eb98d4fc34bec5c465ad006be0818eb86",
+          "bytes": 8230,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/media-processing/SKILL.md",
+          "blobSha": "8bbdee61ad2456c10809401cacbc477ff618c5a9",
+          "bytes": 3360,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/mermaidjs-v11/SKILL.md",
+          "blobSha": "68f64abc8a32346352c71f7aa705fd9adc374f33",
+          "bytes": 3235,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/onboarding-cro/SKILL.md",
+          "blobSha": "b51df1730681fd0aa53ca9fc975e3a8e4d454cfe",
+          "bytes": 11385,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/paid-ads/SKILL.md",
+          "blobSha": "7c0740596e65a4be38a35d8404a892033e3a8ded",
+          "bytes": 15097,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/payment-integration/SKILL.md",
+          "blobSha": "b2e02e19541b16eafe9e620650fe5f8c4c5d7a19",
+          "bytes": 7375,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/persona/SKILL.md",
+          "blobSha": "8f6176a9b8f7e29901b817e40096f211280d6d20",
+          "bytes": 1525,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/plan/SKILL.md",
+          "blobSha": "6cb68d96d4ec6460363817f15b25094c49215da5",
+          "bytes": 2638,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/plans-kanban/SKILL.md",
+          "blobSha": "2d1dbfb659933ca9d59b496e1d34a2f4b2772043",
+          "bytes": 4194,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/play/SKILL.md",
+          "blobSha": "ee74014f35e39a782f91acc1b697882706934de4",
+          "bytes": 4601,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/preview/SKILL.md",
+          "blobSha": "f66082b4e6343f4d9fc8a0046208222593027dc8",
+          "bytes": 2999,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/pricing-strategy/SKILL.md",
+          "blobSha": "e324abd92c68b1d830a1dc16c4823a7234e58452",
+          "bytes": 22327,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/problem-solving/SKILL.md",
+          "blobSha": "0e7f6f49c4fa849a0b41ea5ae5bd985a5b04ee07",
+          "bytes": 4425,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/referral-program-building/SKILL.md",
+          "blobSha": "f46651fbe599f3e34ba6346c59274e94f3163636",
+          "bytes": 3252,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/remotion/SKILL.md",
+          "blobSha": "e514185ca129e3bba0f632306999409d59e73987",
+          "bytes": 3431,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/repomix/SKILL.md",
+          "blobSha": "0dc8789a137a789c520df790f72aa75dd71dc297",
+          "bytes": 6815,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/scout/SKILL.md",
+          "blobSha": "c15b4aa46b301613fd8d5c0f7be2567dd9b76e77",
+          "bytes": 2776,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/seo/SKILL.md",
+          "blobSha": "aa70219be7aeb4782f08a42c87296794e54b0f14",
+          "bytes": 4191,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/sequential-thinking/SKILL.md",
+          "blobSha": "0fc105c556ff4a3dc1de46051727881f0e2d5eaa",
+          "bytes": 3295,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/shader/SKILL.md",
+          "blobSha": "b59f97feb0e1fc2ffdeacc05211a08a43107bdc8",
+          "bytes": 3866,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/shopify/SKILL.md",
+          "blobSha": "36940f91ef0ea918e0ca9eb15e3bf23c70cb4181",
+          "bytes": 7876,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/skill-creator/SKILL.md",
+          "blobSha": "59a557695f48c395c8217ce1393decdaaae2125a",
+          "bytes": 4655,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/slides/SKILL.md",
+          "blobSha": "ef4500a086836a4bbaac01781a5989c5af532b05",
+          "bytes": 1166,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/social/SKILL.md",
+          "blobSha": "389741b2d8a1535057e2c3b6d608fc6bf62d3e22",
+          "bytes": 2452,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/storage/SKILL.md",
+          "blobSha": "8c78540bc8775a303db57a927013466b0fd0576e",
+          "bytes": 2393,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/template-skill/SKILL.md",
+          "blobSha": "c41866e313eac94ad424b1457d7549dbf6b060aa",
+          "bytes": 192,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/test/SKILL.md",
+          "blobSha": "31876f7ccb793d45f7c2213cac959afa45f5ff0e",
+          "bytes": 1134,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/threejs/SKILL.md",
+          "blobSha": "6c39c7f9a7e29010bffe6f66adabb1c9e9db623f",
+          "bytes": 4922,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ui-styling/SKILL.md",
+          "blobSha": "ecd804733e9a708a363b3d05909162bfd411efb0",
+          "bytes": 10048,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/ui-ux-pro-max/SKILL.md",
+          "blobSha": "269f90b2a1b55553d3f181c5db1f4e237fd9d4c7",
+          "bytes": 44828,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/use-mcp/SKILL.md",
+          "blobSha": "32fb5c48a15c26d546ac755d1217055adc7ffb53",
+          "bytes": 1540,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/video/SKILL.md",
+          "blobSha": "ee42fbaadfffc1e9bdffbac98e44c1a8dd56ac13",
+          "bytes": 2531,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/watzup/SKILL.md",
+          "blobSha": "afd40884f5f794b516d80941ce6d3155dd8d6c12",
+          "bytes": 384,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/web-design-guidelines/SKILL.md",
+          "blobSha": "ebf204917dd47be7c642788c39569edb46277b6b",
+          "bytes": 1235,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/web-frameworks/SKILL.md",
+          "blobSha": "4d64181e6fc4b94f89f83fdeacd893f0424b770c",
+          "bytes": 9454,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/worktree/SKILL.md",
+          "blobSha": "a01225c76b534142f60109dfdc7de8aeaebfa1de",
+          "bytes": 4158,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/write/SKILL.md",
+          "blobSha": "dd6373581e2379dcc397fdff80020251027411c2",
+          "bytes": 1316,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/youtube-thumbnail-design/SKILL.md",
+          "blobSha": "530d5c50cc1a5780c5c19395bbf52e8ed8edc1ee",
+          "bytes": 6528,
+          "reviewed": false
+        },
+        {
+          "path": "claude/skills/youtube/SKILL.md",
+          "blobSha": "25bacbcfe81db0f5c8e1390ad5886f6f7b6d1b7d",
+          "bytes": 1526,
+          "reviewed": false
+        }
+      ]
+    }
+  ],
+  "licenseAuthorization": {
+    "confirmedBy": "project owner in conversation",
+    "confirmedAt": "2026-12-08",
+    "statement": "Owner confirmed a purchased license and private repository access."
+  }
+}

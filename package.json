@@ -1,0 +1,29 @@
+{
+  "name": "arofine-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "build": "node scripts/build-vercel.mjs",
+    "preview": "node scripts/dev-server.mjs",
+    "check": "node --check src/app.js && node --check src/admin.js && node --check server/index.mjs && node --check scripts/dev-server.mjs && node --check server/vercel.mjs && node --check server/auth.mjs && node --check server/postgres.mjs && node --check src/auth.js && node --check server/database-gateway.mjs && node --check server/gateway-client.mjs && node --check server/database-wire.mjs && node --check scripts/seed-postgres.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "db:generate": "drizzle-kit generate",
+    "design:audit": "node scripts/design-audit.mjs",
+    "db:seed": "node scripts/seed-postgres.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "drizzle-kit": "^0.31.0",
+    "esbuild": "0.28.2"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.4",
+    "parse5": "^8.0.0",
+    "postgres": "4.3.0"
+  }
+}

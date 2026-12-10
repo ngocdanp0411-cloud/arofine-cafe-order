@@ -1,0 +1,26 @@
+{
+  "installed_at": "2026-12-06",
+  "skills": [
+    {
+      "name": "design-taste-frontend",
+      "repository": "https://github.com/Leonxlnx/taste-skill",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "skill_path": ".agents/skills/design-taste-frontend",
+      "installation": "project-local manual copy; no host hooks enabled"
+    },
+    {
+      "name": "impeccable",
+      "repository": "https://github.com/pbakaus/impeccable",
+      "commit": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5",
+      "skill_path": ".agents/skills/impeccable",
+      "installation": "project-local manual copy; no host hooks enabled"
+    },
+    {
+      "name": "hallmark",
+      "repository": "https://github.com/Nutlope/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "skill_path": ".agents/skills/hallmark",
+      "installation": "project-local manual copy; no host hooks enabled"
+    }
+  ]
+}

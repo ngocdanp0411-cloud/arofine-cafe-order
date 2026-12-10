@@ -1,0 +1,68 @@
+{
+  "kind": "Composite of three real Pexels photographs",
+  "checkedAt": "2026-12-07",
+  "license": "https://www.pexels.com/license/",
+  "generativeAiUsed": false,
+  "entries": [
+    {
+      "id": "13689962",
+      "role": "coffee",
+      "photographer": "Daniel Torobekov",
+      "profile": "https://www.pexels.com/@alohaphotostudio/",
+      "page": "https://www.pexels.com/photo/close-up-photo-of-a-glass-with-brown-liquid-13689962/",
+      "originalUrl": "https://images.pexels.com/photos/13689962/pexels-photo-13689962.jpeg",
+      "downloadUrl": "https://images.pexels.com/photos/13689962/pexels-photo-13689962.jpeg?auto=compress&cs=tinysrgb&w=1800&q=95",
+      "localFile": "artwork/pexels/coffee-13689962.jpg",
+      "license": "https://www.pexels.com/license/",
+      "published": "2022-09-19T20:00:45.689Z",
+      "photographed": "2022-08-01T16:13:02.000Z",
+      "camera": "ILCE-7RM2",
+      "sha256": "3c1b4cd2e0d6f4e3cca40ee2c7897f4f935ccd1a818087cf16fb1446517c4056",
+      "bytes": 737044
+    },
+    {
+      "id": "13689975",
+      "role": "matcha",
+      "photographer": "Daniel Torobekov",
+      "profile": "https://www.pexels.com/@alohaphotostudio/",
+      "page": "https://www.pexels.com/photo/green-milkshake-on-a-wooden-table-13689975/",
+      "originalUrl": "https://images.pexels.com/photos/13689975/pexels-photo-13689975.jpeg",
+      "downloadUrl": "https://images.pexels.com/photos/13689975/pexels-photo-13689975.jpeg?auto=compress&cs=tinysrgb&w=1800&q=95",
+      "localFile": "artwork/pexels/matcha-13689975.jpg",
+      "license": "https://www.pexels.com/license/",
+      "published": "2022-09-19T20:00:45.689Z",
+      "photographed": "2022-08-01T16:25:32.000Z",
+      "camera": "ILCE-7RM2",
+      "sha256": "9b058ec8f3fa7db3525ac08c995b5a9fc029a53a419a832db96039dd12553ab5",
+      "bytes": 686419
+    },
+    {
+      "id": "4731076",
+      "role": "tea",
+      "photographer": "iconest",
+      "profile": "https://www.pexels.com/@iconest-2066501/",
+      "page": "https://www.pexels.com/photo/close-up-shot-of-a-glass-of-iced-tea-4731076/",
+      "originalUrl": "https://images.pexels.com/photos/4731076/pexels-photo-4731076.jpeg",
+      "downloadUrl": "https://images.pexels.com/photos/4731076/pexels-photo-4731076.jpeg?auto=compress&cs=tinysrgb&w=1800&q=95",
+      "localFile": "artwork/pexels/tea-4731076.jpg",
+      "license": "https://www.pexels.com/license/",
+      "published": "2020-09-27T07:00:51.731Z",
+      "photographed": "2017-11-12T13:52:08.000Z",
+      "camera": "Canon EOS 1200D",
+      "sha256": "957a939c3f92d415d9fdb6861e362f9ca06fffc18b407f6bd6a2626263a94e08",
+      "bytes": 214369
+    }
+  ],
+  "width": 1536,
+  "height": 1024,
+  "output": "assets/arofine-hero-pexels.webp",
+  "outputSha256": "c59a4fea2225d04d21d525b05e2f79a1e2beff087001222ef89f6f54ae901e17",
+  "processing": {
+    "layout": "three adjacent photo panels",
+    "gutterPx": 8,
+    "resampling": "Lanczos",
+    "saturationMultiplier": 0.97,
+    "webpQuality": 89,
+    "generativeFill": false
+  }
+}

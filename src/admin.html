@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AROFINE — Quản trị</title>
+    <link rel="preload" href="/assets/SFProDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/refinements.css" />
+    <meta name="robots" content="noindex, nofollow" />
+    <script type="module" src="/admin.js"></script>
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand-identity" href="/" aria-label="AROFINE trang chủ"
+          ><img
+            class="brand-wordmark"
+            src="/assets/arofine-wordmark.webp"
+            width="2172"
+            height="724"
+            alt="AROFINE" /></a
+        ><strong>Quản trị cửa hàng</strong
+        ><a href="/" class="text-link">Xem website</a>
+        <button id="owner-logout" class="text-link" type="button">Đăng xuất</button>
+      </div>
+    </header>
+    <main class="shell admin-main">
+      <div id="admin-access">Đang kiểm tra tài khoản...</div>
+      <section id="admin-workspace" hidden>
+        <nav class="admin-tabs" aria-label="Quản trị">
+          <button class="active" data-tab="orders">Đơn hàng</button
+          ><button data-tab="products">Menu</button
+          ><button data-tab="content">Nội dung website</button
+          ><button data-tab="media">Thư viện ảnh</button
+          ><button data-tab="settings">Thiết lập</button>
+        </nav>
+        <div
+          class="admin-status"
+          id="admin-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+        <section id="admin-orders">
+          <div class="admin-toolbar">
+            <h1>Đơn hàng</h1>
+            <label
+              >Trạng thái<select id="order-filter">
+                <option value="">Tất cả</option>
+                <option value="draft">Bản soạn Messenger</option>
+                <option value="pending">Chờ xác nhận</option>
+                <option value="confirmed">Đã xác nhận</option>
+                <option value="preparing">Đang pha chế</option>
+                <option value="ready">Sẵn sàng nhận / giao</option>
+                <option value="completed">Hoàn tất</option>
+                <option value="cancelled">Đã hủy</option>
+              </select></label
+            ><button id="refresh-orders" class="button outline">Tải lại</button>
+          </div>
+          <div id="admin-order-list"></div>
+          <button id="load-more" class="button outline" hidden>
+            Xem thêm đơn
+          </button>
+        </section>
+        <section id="admin-products" hidden>
+          <div class="admin-toolbar">
+            <h1>Menu</h1>
+            <button id="new-product" class="button primary">Thêm món</button
+            ><button id="seed-menu" class="button outline">
+              Nạp menu minh họa
+            </button><button id="import-thaiyen" class="button outline">Nạp menu tham khảo Thái Yên</button>
+          </div>
+          <div class="admin-columns">
+            <div id="admin-product-list"></div>
+            <form id="product-editor" class="admin-card" hidden>
+              <h2 id="editor-title">Món mới</h2>
+              <input name="id" type="hidden" /><input
+                name="version"
+                type="hidden"
+              /><label
+                >Tên món<input name="name" required maxlength="120" /></label
+              ><label
+                >Nhóm<select name="category">
+                  <option value="coffee">Cà phê</option>
+                  <option value="matcha">Matcha</option>
+                  <option value="tea">Trà trái cây</option><option value="other">Đồ uống khác</option>
+                </select></label
+              ><label
+                >Mô tả<textarea name="description" maxlength="500"></textarea>
+              </label>
+              <label>Size được bán<select name="sizeMode"><option value="M,L">M và L</option><option value="M">Chỉ M</option><option value="L">Chỉ L</option></select></label>
+              <div class="field-pair">
+                <label
+                  >Giá M (VND)<input
+                    name="priceM"
+                    type="number"
+                    required
+                    min="1000"
+                    max="10000000"
+                    step="1000" /></label
+                ><label
+                  >Giá L (VND)<input
+                    name="priceL"
+                    type="number"
+                    required
+                    min="1000"
+                    max="10000000"
+                    step="1000"
+                /></label>
+              </div>
+              <label
+                >Thứ tự hiển thị<input
+                  name="sortOrder"
+                  type="number"
+                  min="0"
+                  max="10000"
+                  required
+                  value="0" /></label
+              ><label
+                >Ảnh crop minh họa<select name="imageCrop">
+                  <option value="coffee">Cà phê</option>
+                  <option value="matcha">Matcha</option>
+                  <option value="tea">Trà cam</option>
+                </select></label
+              ><label
+                >Ảnh món (URL HTTPS hoặc ảnh đã tải lên)<input
+                  name="imageUrl"
+                  type="text"
+                  maxlength="1000"
+                  placeholder="https://..." /></label
+              ><label class="upload-label"
+                >Tải ảnh món từ máy<input
+                  id="product-image-file"
+                  type="file"
+                  accept="image/png,image/jpeg,image/webp" /></label
+              ><img
+                id="product-image-preview"
+                class="editor-image-preview"
+                alt="Xem trước ảnh món"
+                hidden
+              /><label class="checkbox-label"
+                ><input name="active" type="checkbox" checked /> Đang bán / hiển
+                thị</label
+              ><label class="checkbox-label"
+                ><input name="isDemo" type="checkbox" checked /> Món minh
+                họa</label
+              >
+              <p class="dialog-note">
+                Chỉ bỏ nhãn minh họa sau khi đã kiểm tra tên, giá và ảnh thật.
+              </p>
+              <fieldset class="extras-editor">
+                <legend>Độ đậm & topping</legend>
+                <p class="dialog-note">
+                  Khách có thể chọn nhiều tùy chọn. Giá cộng thêm cho mỗi ly.
+                </p>
+                <div id="extra-editor-list"></div>
+                <button id="add-extra" type="button" class="text-link">
+                  <svg
+                    class="ui-icon"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                  Thêm tùy chọn
+                </button>
+              </fieldset>
+              <button type="submit" class="button primary">Lưu món</button>
+              <button
+                type="button"
+                id="archive-product"
+                class="text-link"
+                hidden
+              >
+                Ẩn món khỏi website
+              </button>
+            </form>
+          </div>
+        </section>
+        <section id="admin-content" hidden>
+          <div class="admin-toolbar">
+            <div>
+              <h1>Nội dung website</h1>
+              <p class="dialog-note">
+                Sửa chữ, ảnh và khu vực hiển thị. Bản nháp chỉ admin xem; khách
+                thấy bản đã xuất bản.
+              </p>
+            </div>
+          </div>
+          <form id="content-form">
+            <div class="cms-toolbar">
+              <span id="content-state" role="status"></span
+              ><button type="submit" class="button outline" id="save-content">
+                Lưu bản nháp</button
+              ><a
+                href="/?preview=1"
+                id="preview-content"
+                target="_blank"
+                rel="noopener"
+                class="button outline"
+                >Xem bản đã lưu</a
+              ><button
+                type="button"
+                id="publish-content"
+                class="button primary"
+              >
+                Xuất bản lên website
+              </button>
+            </div>
+            <div id="content-groups"></div>
+          </form>
+          <button type="button" id="reload-content" class="text-link">
+            Tải lại nội dung đã lưu
+          </button>
+          <button type="button" id="restore-published" class="text-link">
+            Lấy lại nội dung đang hiển thị
+          </button>
+        </section>
+        <section id="admin-media" hidden>
+          <div class="admin-toolbar">
+            <div>
+              <h1>Thư viện ảnh</h1>
+              <p class="dialog-note">
+                PNG, JPEG, WebP tối đa 4 MB. Ảnh được lưu trên kho riêng của dự
+                án; dùng được cho món và nội dung website.
+              </p>
+            </div>
+            <label class="button primary upload-button"
+              >Tải ảnh lên<input
+                id="library-image-file"
+                type="file"
+                accept="image/png,image/jpeg,image/webp" /></label
+            ><button id="refresh-media" class="button outline">Tải lại</button>
+          </div>
+          <div id="media-list" class="media-grid"></div>
+        </section>
+        <section id="admin-settings" hidden>
+          <h1>Thiết lập cửa hàng</h1>
+          <form id="settings-form" class="admin-card">
+            <label class="checkbox-label"
+              ><input name="demo_mode" type="checkbox" /> Chế độ thử nghiệm
+              (không bán/giao hàng thật)</label
+            ><label class="checkbox-label"
+              ><input name="accepting_orders" type="checkbox" /> Nhận đơn</label
+            ><label class="checkbox-label"
+              ><input name="pickup_enabled" type="checkbox" /> Cho nhận tại
+              quán</label
+            ><label class="checkbox-label"
+              ><input name="delivery_enabled" type="checkbox" /> Cho giao
+              hàng</label
+            ><label
+              >Phí giao cố định (VND)<input
+                name="delivery_fee_vnd"
+                type="number"
+                required
+                min="0"
+                max="10000000"
+                step="1000" /></label
+            ><label
+              >Địa chỉ quán / điểm nhận<input
+                name="pickup_address"
+                maxlength="300" /></label
+            ><label
+              >Số liên hệ quán<input name="shop_phone" maxlength="100" /></label
+            ><label
+              >Giờ mở cửa<input name="shop_hours" maxlength="100"
+            /></label>
+            <h2>Nhận đơn qua Messenger</h2>
+            <label
+              >Link Messenger của quán<input
+                name="messenger_url"
+                type="url"
+                maxlength="300"
+                placeholder="https://m.me/tenpage"
+            /></label>
+            <p class="dialog-note">
+              Khách sao chép đơn và tự gửi trong Messenger. Bản soạn được lưu
+              trước khi mở chat, chưa có nghĩa khách đã gửi hay quán đã nhận.
+            </p>
+            <h2>Chuyển khoản</h2>
+            <p class="dialog-note">
+              Để trống cả ba nếu chưa dùng chuyển khoản. Website không tự kiểm
+              tra tiền vào tài khoản.
+            </p>
+            <label>Ngân hàng<input name="bank_name" maxlength="100" /></label>
+            <label
+              >Số tài khoản<input
+                name="bank_account"
+                maxlength="40"
+                inputmode="text"
+            /></label>
+            <label
+              >Tên chủ tài khoản<input name="bank_holder" maxlength="100"
+            /></label>
+            <p class="dialog-note">
+              Muốn bán thật: cần thông tin quán và ít nhất một món đang bán đã
+              bỏ nhãn minh họa. Trang bán hàng mở công khai; quản trị chỉ dành cho chủ quán.
+            </p>
+            <button type="submit" class="button primary">Lưu thiết lập</button>
+          </form>
+          <form id="owner-password-form" class="admin-card">
+            <h2>Đổi mật khẩu chủ quán</h2>
+            <label>Mật khẩu hiện tại<input name="password" type="password" autocomplete="current-password" required maxlength="256" /></label>
+            <label>Mật khẩu mới<input name="newPassword" type="password" autocomplete="new-password" required minlength="12" maxlength="256" /></label>
+            <button class="button outline" type="submit">Đổi mật khẩu</button>
+            <p id="owner-password-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

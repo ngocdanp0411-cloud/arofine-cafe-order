@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-08T12:20:18.354Z",
+  "method": "Read-only live asset/source comparison and parsed HTML structure; not browser layout QA",
+  "assets": [
+    {
+      "path": "/app.js",
+      "status": 200,
+      "matchesCurrentSource": true
+    },
+    {
+      "path": "/styles.css",
+      "status": 200,
+      "matchesCurrentSource": true
+    },
+    {
+      "path": "/refinements.css",
+      "status": 200,
+      "matchesCurrentSource": true
+    },
+    {
+      "path": "/mobile.css",
+      "status": 200,
+      "matchesCurrentSource": true
+    }
+  ],
+  "duplicateIds": [],
+  "brokenAnchors": [],
+  "htmlLang": "vi",
+  "viewport": "width=device-width,initial-scale=1,viewport-fit=cover"
+}

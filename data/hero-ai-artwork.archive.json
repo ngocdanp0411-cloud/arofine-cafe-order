@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "kind": "AI-generated concept hero",
+  "source": "artwork/arofine-hero-glassware-source.png",
+  "web": "assets/arofine-hero-glassware.webp",
+  "width": 1536,
+  "height": 1024,
+  "references": [
+    "assets/drinks-campaign.webp",
+    "data/reference-images/thaiyen/cafe-latte.png",
+    "data/reference-images/thaiyen/matcha-latte.png",
+    "data/reference-images/thaiyen/tra-chanh-vang.png"
+  ],
+  "sourceSha256": "467d6928ede59b1760741bc5d2647b2dda942c68304e00e141e2d25583133da4",
+  "webSha256": "cbf039c9425047089471fc3ac7e413481bc9930ae8c0b1647a93d6c8e65d031d"
+}

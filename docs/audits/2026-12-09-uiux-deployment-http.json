@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-09T08:02:24.983Z",
+  "verification": "Anonymous HTTP, data preservation and source hash parity; browser interactions checked separately",
+  "version": 23,
+  "source": "cf5d968a17e90db03e251e7cb7a150606cc747a9",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "cache": "no-store"
+    },
+    {
+      "path": "/api/menu",
+      "status": 200,
+      "cache": "no-store"
+    },
+    {
+      "path": "/api/content",
+      "status": 200,
+      "cache": "no-store"
+    },
+    {
+      "path": "/api/session",
+      "status": 200,
+      "cache": "no-store"
+    },
+    {
+      "path": "/app.js",
+      "status": 200,
+      "cache": "no-cache"
+    },
+    {
+      "path": "/mobile.css",
+      "status": 200,
+      "cache": "no-cache"
+    },
+    {
+      "path": "/refinements.css",
+      "status": 200,
+      "cache": "no-cache"
+    },
+    {
+      "path": "/styles.css",
+      "status": 200,
+      "cache": "no-cache"
+    },
+    {
+      "path": "/admin",
+      "status": 401,
+      "cache": "no-store"
+    },
+    {
+      "path": "/admin.js",
+      "status": 401,
+      "cache": "no-store"
+    },
+    {
+      "path": "/api/admin/products",
+      "status": 401,
+      "cache": "no-store"
+    },
+    {
+      "path": "/?preview=1",
+      "status": 401,
+      "cache": "no-store"
+    }
+  ],
+  "cmsAndMenuUnchanged": true,
+  "runtimeAssetParity": true,
+  "anonymousSession": {
+    "signedIn": false,
+    "isAdmin": false
+  }
+}

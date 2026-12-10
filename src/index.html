@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="vi" data-surface="storefront" data-type="place"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#153B74">
+    <meta name="description" content="AROFINE — Cà phê và trà đặc sản, lấy phương pháp ủ lạnh (cold brew) làm thế mạnh. Chọn món và đặt hàng qua Messenger.">
+    <title>AROFINE — ColdBrew Cà Phê và Trà Đặc sản</title>
+    <link rel="preload" href="/assets/SFProDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin="">
+    <link rel="icon" href="assets/arofine-mascot.webp" type="image/webp">
+    <link rel="preload" href="assets/arofine-wordmark.webp" as="image">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/refinements.css">
+    <link rel="stylesheet" href="/mobile.css">
+    <script type="module" src="app.js"></script>
+  <meta name="page-type" content="place"><meta name="site-kind" content="other"><meta name="page-kind" content="place"></head>
+  <body>
+    <a class="skip" href="#main">Đi đến nội dung</a>
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand-identity" href="#" aria-label="AROFINE trang chủ"><img class="brand-wordmark" src="assets/arofine-wordmark.webp" width="2172" height="724" alt="AROFINE" fetchpriority="high" data-image="brand_logo"><span class="brand-tagline" data-copy="brand_tagline">ColdBrew Cà Phê và Trà Đặc sản</span></a>
+        <nav aria-label="Điều hướng">
+          <a href="#menu" data-copy="nav_menu">Menu</a><a href="#moments" data-copy="nav_moments" data-visible="moments_visible">Một chút AROFINE</a><a href="#story" data-copy="nav_story" data-visible="story_visible">Về chúng mình</a>
+        </nav>
+        <button class="bag-button" id="bag-open" aria-label="Mở giỏ hàng">
+          <svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 8h16l1 16H3L4 8Z"></path>
+            <path d="M8 10V6a4 4 0 0 1 8 0v4"></path></svg><span id="bag-count">0</span>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <div id="store-notice" class="store-notice shell" role="status" hidden=""></div>
+      <section class="campaign-hero" aria-labelledby="campaign-title" data-enter="">
+ <div class="campaign-layout shell">
+  <div class="campaign-copy">
+   <h1 id="campaign-title"><span data-copy="hero_title_1">ĐẬM VỊ.</span><span class="campaign-title-line"><span data-copy="hero_title_2">ĐÚNG</span> <span class="outline-type" data-copy="hero_title_accent">GU.</span></span></h1>
+   <div class="campaign-actions"><p data-copy="hero_description">
+                Ngày có thể vội.<br>Ly bạn thích thì cứ từ từ.
+              </p><a class="button primary" href="#menu"><span data-copy="hero_cta">TÌM LY CỦA BẠN</span>
+                <span class="button-plus" aria-hidden="true"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+                    <path d="M12 5v14M5 12h14"></path></svg></span></a></div>
+   <div class="campaign-note"><p class="eyebrow" data-copy="hero_eyebrow">
+            YOUR DAILY DOSE OF GOOD.
+          </p></div>
+  </div>
+  <div class="campaign-visual">
+   <div class="campaign-photo-frame"><img class="campaign-photo" src="/assets/arofine-hero-lam-dong.webp" width="1536" height="1024" alt="Quả cà phê chín trên cành giữa vườn xanh tại Lâm Đồng, Việt Nam — ảnh 1500m Coffee / Pexels" fetchpriority="high" data-image="hero_image"></div>
+   <div class="campaign-imprint"><div class="campaign-statement"><span data-copy="hero_sticker_1">TAKE</span> <b data-copy="hero_sticker_2">A BREAK.</b><span><small data-copy="hero_sticker_3">MAKE IT AROFINE.</small></span></div><div class="campaign-photo-note"><span class="photo-caption" data-copy="hero_caption">LÂM ĐỒNG, VIỆT NAM.</span></div></div>
+  </div>
+  <div class="campaign-details"><div class="campaign-edition"><span class="hero-edition" data-copy="hero_edition">ColdBrew Cà Phê và Trà Đặc sản</span><div><span data-copy="hero_note_1">GOOD SIPS.</span> <span data-copy="hero_note_2">FINE MOMENTS.</span></div></div><span data-copy="hero_footer">MỘT LY HỢP GU. MỘT NHỊP RIÊNG.</span><a href="#menu" class="explore-link"><span data-copy="hero_explore">KHÁM PHÁ AROFINE</span>
+            <span aria-hidden="true"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+                <path d="M12 5v14M5 12h14"></path></svg></span></a></div>
+ </div>
+</section>
+      <div class="brand-ribbon" aria-hidden="true" data-visible="ribbon_visible">
+        <div>
+          <span data-copy="ribbon_1">GOOD COFFEE.</span><i aria-hidden="true"></i><span data-copy="ribbon_2">GOOD MATCHA.</span><i aria-hidden="true"></i><span data-copy="ribbon_3">GOOD MOOD.</span><i aria-hidden="true"></i><span data-copy="ribbon_4">AROFINE.</span><i aria-hidden="true"></i></div>
+      </div>
+      <section class="menu-section shell" id="menu">
+        <div class="section-heading">
+          <div>
+
+            <h2>
+              <span data-copy="menu_title">Gu nào cũng có một</span>
+              <em data-copy="menu_title_accent">ly riêng.</em>
+            </h2><p class="eyebrow" data-copy="menu_eyebrow">THE DAILY LINE-UP</p>
+          </div>
+          <p data-copy="menu_description">
+            Đậm vị cà phê. Mịn vị matcha.<br>Hay một ngụm trà tươi mát.
+          </p>
+        </div>
+        <div class="menu-tools">
+          <form id="menu-search-form" class="menu-search" role="search" aria-label="Tìm đồ uống">
+            <label for="menu-search">Tìm món bạn thích</label>
+            <div class="menu-search-row">
+              <input id="menu-search" type="search" placeholder="Tên món, cà phê, matcha…" maxlength="80" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-controls="products" disabled>
+              <button id="menu-search-clear" class="text-link" type="button" hidden>Xóa tìm kiếm</button>
+            </div>
+          </form>
+        <div class="menu-tabs" role="group" aria-label="Lọc nhóm đồ uống">
+          <button class="active" data-category="all" aria-pressed="true" data-copy="category_all">
+            Tất cả</button><button data-category="coffee" aria-pressed="false" data-copy="category_coffee">
+            Cà phê</button><button data-category="matcha" aria-pressed="false" data-copy="category_matcha">
+            Matcha</button><button data-category="tea" aria-pressed="false" data-copy="category_tea">
+            Trà trái cây
+          </button>
+        <button data-category="other" aria-pressed="false">Đồ uống khác</button></div>
+        </div>
+        <p id="menu-result-count" class="menu-result-count" role="status" aria-live="polite" aria-atomic="true">Đang tải menu…</p>
+        <div class="product-grid" id="products"></div>
+        <p class="menu-caption" data-copy="menu_caption">
+          Chọn một ly. Khám phá hương vị của bạn.
+        </p>
+      </section>
+      <section class="moments-section" id="moments" data-visible="moments_visible">
+        <div class="moments-photo">
+          <img src="assets/cafe-pause.webp" width="1536" height="1024" loading="lazy" alt="Ảnh concept AI: hai người bạn và những ly cà phê trên bàn xanh" data-image="moments_image"><span class="image-credit" data-copy="moments_caption">A LITTLE TIME FOR YOURSELF.</span>
+        </div>
+        <div class="moments-copy">
+
+          <h2>
+            <span data-copy="moments_title">Đừng để ngày chỉ toàn</span><br><em data-copy="moments_title_accent">vội vàng.</em>
+          </h2><p class="eyebrow" data-copy="moments_eyebrow">
+            THE ART OF TAKING A BREAK.
+          </p>
+          <p data-copy="moments_description">
+            Một ly cà phê giữa hai cuộc hẹn.<br>Một ngụm matcha để chậm
+            lại.<br>Một khoảng nghỉ chỉ dành cho bạn.
+          </p>
+          <a class="button cream" href="#menu"><span data-copy="moments_cta">CHỌN MỘT CHÚT VUI</span>
+            <span class="button-plus" aria-hidden="true"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+                <path d="M12 5v14M5 12h14"></path></svg></span></a><span class="moments-signature" data-copy="moments_signature">sip. pause. repeat.</span>
+        </div>
+      </section>
+      <section class="story-section shell" id="story" data-visible="story_visible">
+        <figure class="story-mascot">
+          <img src="assets/arofine-mascot.webp" width="1254" height="1254" alt="Mascot AROFINE tóc xoắn cầm ly, cùng dấu ba tia" loading="lazy" data-image="story_image">
+        </figure>
+        <div class="story-intro">
+
+          <h2>
+            <span data-copy="story_title">Không cần một dịp lớn. Chỉ cần một ly</span><br><em data-copy="story_title_accent">bạn thích.</em>
+          </h2><p class="eyebrow" data-copy="story_eyebrow">HELLO, WE’RE AROFINE.</p>
+        </div>
+        <div class="story-copy">
+          <p data-copy="story_body_1">
+            Buổi sáng bắt đầu với vị đậm. Giữa chiều đổi sang một chút dịu mịn.
+            Rồi hẹn nhau, ngồi thêm, nói nốt một câu chuyện.
+          </p>
+          <p data-copy="story_body_2">AROFINE lấy phương pháp ủ lạnh (cold brew) làm thế mạnh trong cách làm cà phê và trà đặc sản. Một cách pha chậm, để bạn thưởng thức theo nhịp của mình.</p>
+          <a class="text-link" href="#menu" data-copy="story_cta">TÌM GU CỦA BẠN</a>
+        </div>
+        <div class="story-bottom">
+          <span data-copy="story_note_1">COFFEE WITH CHARACTER.</span><span data-copy="story_note_2">MATCHA WITH A MOMENT.</span><span data-copy="story_note_3">TEA WITH A TWIST.</span>
+        </div>
+      </section>
+      <section class="closing" data-visible="closing_visible">
+        <div class="shell closing-inner">
+          <p data-copy="closing_eyebrow">THE DAY IS YOURS.</p>
+          <h2>
+            <span data-copy="closing_title">MAKE IT</span><img class="closing-logo-image" data-image="brand_logo" src="/assets/arofine-wordmark.webp" width="2172" height="724" alt="AROFINE" loading="lazy">
+          </h2>
+          <div class="closing-bottom">
+            <p data-copy="closing_description">
+              Một ly bạn thích.<br>Một ngày của bạn.
+            </p>
+            <a class="button cream" href="#menu"><span data-copy="closing_cta">XEM MENU</span>
+              <span class="button-plus" aria-hidden="true"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+                  <path d="M12 5v14M5 12h14"></path></svg></span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer shell">
+      <div class="footer-top">
+        <a class="brand-identity" href="#" aria-label="AROFINE trang chủ"><img class="brand-wordmark" src="assets/arofine-wordmark.webp" width="2172" height="724" alt="AROFINE" loading="lazy" data-image="brand_logo"><span class="brand-tagline" data-copy="brand_tagline">ColdBrew Cà Phê và Trà Đặc sản</span></a>
+        <p data-copy="footer_signature">Good sips. Fine moments.</p>
+        <div class="footer-actions">
+          <button id="my-orders" class="text-link">Đơn của tôi</button><a href="#main">Về đầu trang</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-copy="footer_copyright">AROFINE · Homepage concept</span><span data-copy="footer_note">GOOD SIPS. FINE MOMENTS.</span>
+      </div>
+    </footer>
+
+    <button id="sticky-bag" class="sticky-bag" hidden="" aria-label="Xem giỏ hàng">
+      <span class="sticky-bag-count" id="sticky-count">0</span><span>Giỏ hàng<small id="sticky-items"></small></span><strong id="sticky-total"></strong><span aria-hidden="true"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M12 5v14M5 12h14"></path></svg></span>
+    </button>
+    <dialog id="product-dialog" class="modal product-modal" aria-labelledby="product-title">
+      <button class="dialog-close" aria-label="Đóng chi tiết món">
+        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <div id="product-detail"></div>
+    </dialog>
+    <dialog id="bag-dialog" class="modal bag-modal cart-drawer" aria-labelledby="bag-title">
+      <button class="dialog-close" aria-label="Đóng giỏ hàng">
+        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <header class="drawer-heading">
+        <p class="eyebrow">YOUR FINE PICKS.</p>
+        <h2 id="bag-title">Giỏ hàng của bạn</h2>
+      </header>
+      <div id="bag-items"></div>
+      <div class="cart-footer">
+        <div class="bag-total">
+          <span>Tiền món</span><b id="bag-total">0đ</b>
+        </div>
+        <p class="dialog-note">
+          Phí giao hàng được xem ở bước tiếp theo và quán xác nhận qua
+          Messenger.
+        </p>
+        <button class="button primary" id="checkout-open">
+          Tiếp tục đặt hàng
+        </button>
+        <div class="cart-links">
+          <button id="bag-continue" class="text-link" type="button">
+            Chọn thêm món</button><button id="clear-bag" class="text-link" type="button">
+            Xóa giỏ hàng
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="checkout-dialog" class="modal checkout-modal" aria-labelledby="checkout-title">
+      <button class="dialog-close" aria-label="Đóng thông tin đặt hàng">
+        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <p class="eyebrow" id="checkout-step">THÔNG TIN NHẬN HÀNG</p>
+      <h2 id="checkout-title" tabindex="-1">Một chút nữa là xong.</h2>
+      <form id="checkout-form">
+        <p class="dialog-note" id="checkout-explanation"></p>
+        <div class="field-pair">
+          <label>Tên của bạn <span aria-hidden="true">*</span><input name="customerName" required="" maxlength="80" autocomplete="name"></label><label>Số điện thoại <span aria-hidden="true">*</span><input name="phone" type="tel" required="" maxlength="20" autocomplete="tel" placeholder="09xxxxxxxx"></label>
+        </div>
+        <label>Cách nhận hàng<select name="fulfillment" id="fulfillment">
+            <option value="pickup">Nhận tại quán</option>
+            <option value="delivery">Giao hàng</option>
+          </select></label>
+        <label id="address-label" hidden="">Địa chỉ giao hàng <span aria-hidden="true">*</span><textarea name="address" maxlength="300" autocomplete="street-address" placeholder="Số nhà, đường, phường/xã, tỉnh/thành phố"></textarea>
+        </label>
+        <p id="shipping-note" class="dialog-note"></p>
+        <label>Giờ nhận mong muốn<input name="requestedTime" maxlength="100" placeholder="Sớm nhất có thể, hoặc khoảng 15:00 hôm nay"></label>
+        <fieldset class="checkout-payment">
+          <legend>Hình thức thanh toán dự kiến</legend>
+          <label class="choice-chip"><input type="radio" name="paymentMethod" value="cod" checked="">
+            Tiền mặt khi nhận</label><label class="choice-chip" id="bank-choice"><input type="radio" name="paymentMethod" value="bank_transfer">
+            Chuyển khoản</label>
+        </fieldset>
+        <p id="bank-info" class="bank-info dialog-note" hidden=""></p>
+        <label>Ghi chú <span class="optional">(tùy chọn)</span><textarea name="note" maxlength="500" placeholder="Yêu cầu riêng cho quán..."></textarea>
+        </label>
+        <div class="checkout-estimate">
+          <span>Tổng dự kiến</span><strong id="checkout-total"></strong>
+        </div>
+        <button class="button primary" id="submit-order" type="submit">
+          Xem lại nội dung đơn
+        </button>
+        <p class="form-error" id="checkout-error" role="alert"></p>
+        <button id="checkout-back" class="text-link" type="button">
+          Quay lại giỏ hàng
+        </button>
+      </form>
+      <section id="handoff-panel" hidden="">
+        <p class="handoff-note" id="handoff-note"></p>
+        <label for="order-message">Nội dung gửi cho quán</label><textarea id="order-message" readonly="" spellcheck="false" aria-describedby="handoff-instructions"></textarea>
+        <p class="dialog-note" id="handoff-instructions">
+          Sao chép nội dung, mở Messenger, dán vào ô chat và bấm Gửi. Quán sẽ
+          xác nhận món, phí giao và thời gian nhận qua chat.
+        </p>
+        <button id="copy-and-chat" class="button primary" type="button">
+          Sao chép đơn &amp; mở Messenger
+        </button>
+        <div class="handoff-actions">
+          <button id="copy-only" class="text-link" type="button">
+            Chỉ sao chép nội dung</button><a id="messenger-open" class="text-link" target="_blank" rel="noopener noreferrer" hidden="">Mở Messenger</a><button id="edit-checkout" class="text-link" type="button">
+            Sửa thông tin
+          </button>
+        </div>
+        <p class="form-error" id="handoff-error" role="alert"></p>
+        <p id="copy-status" class="dialog-note" role="status" aria-live="polite"></p>
+      </section>
+    </dialog>
+    <dialog id="orders-dialog" class="modal orders-modal" aria-label="Đơn của tôi">
+      <button class="dialog-close" aria-label="Đóng đơn hàng">
+        <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+      <div id="orders-content"></div>
+    </dialog>
+    <div id="notification" role="status" aria-live="polite"></div>
+
+
+
+
+</body></html>

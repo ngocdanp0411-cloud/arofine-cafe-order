@@ -1,0 +1,139 @@
+{
+  "kind": "Single real photograph of ripening coffee cherries in Lâm Đồng, Vietnam",
+  "checkedAt": "2026-12-07",
+  "generativeAiUsed": false,
+  "photographer": "1500m Coffee",
+  "profile": "https://www.pexels.com/@1500mcoffee/",
+  "page": "https://www.pexels.com/photo/lam-d-ng-coffee-plant-with-ripening-berries-30658837/",
+  "originalUrl": "https://images.pexels.com/photos/30658837/pexels-photo-30658837/free-photo-of-lam-d-ng-coffee-plant-with-ripening-berries.jpeg",
+  "downloadUrl": "https://images.pexels.com/photos/30658837/pexels-photo-30658837/free-photo-of-lam-d-ng-coffee-plant-with-ripening-berries.jpeg?w=2000&auto=compress&q=95",
+  "license": "https://www.pexels.com/license/",
+  "locationSource": "Pexels photo title and description identify Lâm Đồng, Việt Nam; not an AROFINE farm or a sourcing claim.",
+  "camera": "ILCE-7RM2",
+  "sourceMetadata": {
+    "@context": "https://schema.org",
+    "@type": "ImageObject",
+    "license": "https://www.pexels.com/license/",
+    "acquireLicensePage": "https://www.pexels.com/photo/lam-d-ng-coffee-plant-with-ripening-berries-30658837/",
+    "name": "Lâm Đồng Coffee Plant with Ripening Berries · Free Stock Photo",
+    "uploadDate": "2025-02-10T07:17:36.000Z",
+    "contentUrl": "https://images.pexels.com/photos/30658837/pexels-photo-30658837/free-photo-of-lam-d-ng-coffee-plant-with-ripening-berries.jpeg",
+    "encodingFormat": "image/jpeg",
+    "description": "Close-up of coffee plant with red and green berries in Lâm Đồng, Vietnam.",
+    "caption": "Close-up of coffee plant with red and green berries in Lâm Đồng, Vietnam.",
+    "representativeOfPage": true,
+    "keywords": "Coffee Cherries, Coffee Plant, Coffee Tree, Coffee Plantation, Coffee Farm, Coffee Beans, Berries, Cherries, Green Coffee Beans, Plantation, Fruit Tree, Colombia, Coffee Bean, Harvest, Cherry",
+    "interactionStatistic": [
+      {
+        "@type": "InteractionCounter",
+        "interactionType": {
+          "@type": "ViewAction"
+        },
+        "userInteractionCount": 30681
+      },
+      {
+        "@type": "InteractionCounter",
+        "interactionType": {
+          "@type": "DownloadAction"
+        },
+        "userInteractionCount": 402
+      }
+    ],
+    "width": {
+      "@type": "QuantitativeValue",
+      "value": 5168,
+      "unitText": "px"
+    },
+    "height": {
+      "@type": "QuantitativeValue",
+      "value": 3448,
+      "unitText": "px"
+    },
+    "datePublished": "2025-02-11T12:00:27.658Z",
+    "isAccessibleForFree": true,
+    "creator": {
+      "@type": "Person",
+      "name": "1500m Coffee",
+      "url": "https://www.pexels.com/@1500mcoffee/",
+      "interactionStatistic": [
+        {
+          "@type": "InteractionCounter",
+          "interactionType": {
+            "@type": "ViewAction"
+          },
+          "userInteractionCount": 2219276
+        },
+        {
+          "@type": "InteractionCounter",
+          "interactionType": {
+            "@type": "DownloadAction"
+          },
+          "userInteractionCount": 16457
+        }
+      ]
+    },
+    "thumbnail": {
+      "@type": "ImageObject",
+      "url": "https://images.pexels.com/photos/30658837/pexels-photo-30658837/free-photo-of-lam-d-ng-coffee-plant-with-ripening-berries.jpeg?cs=tinysrgb&h=130",
+      "encodingFormat": "image/jpeg"
+    },
+    "isFamilyFriendly": true,
+    "creditText": "Photo by 1500m Coffee",
+    "copyrightNotice": "1500m Coffee",
+    "exifData": [
+      {
+        "@type": "PropertyValue",
+        "name": "Camera",
+        "value": "ILCE-7RM2"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Make",
+        "value": "SONY"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Focal length",
+        "value": "35.0"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Aperture",
+        "value": "3.5"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Exposure time",
+        "value": "0.016666666666666666"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "ISO",
+        "value": 50
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "Photographed",
+        "value": "2015-01-16T22:28:43.000Z"
+      }
+    ],
+    "contentLocation": {
+      "@type": "Place",
+      "name": "Lâm Đồng, Việt Nam"
+    }
+  },
+  "localFile": "artwork/pexels/lam-dong-coffee-30658837.jpg",
+  "sourceSha256": "8e4994daf4393c032f3e881add3f2c08103ba0918ba20c2044a7551e68737651",
+  "width": 1536,
+  "height": 1024,
+  "output": "assets/arofine-hero-lam-dong.webp",
+  "outputSha256": "e8a04a9ef062e3c95d342068526f933d22cdcb46cc421e24d4487fcfa9e4f5a2",
+  "processing": {
+    "singleExposure": true,
+    "crop": "center, aspect 3:2",
+    "resampling": "Lanczos",
+    "colorChanges": false,
+    "webpQuality": 90,
+    "generativeFill": false
+  }
+}

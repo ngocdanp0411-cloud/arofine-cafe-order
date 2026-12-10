@@ -1,0 +1,376 @@
+{
+  "checkedAt": "2026-12-07",
+  "source": "https://thaiyencafe.com/collections/all",
+  "entries": [
+    {
+      "productId": "thaiyen-sapa",
+      "name": "Sapa",
+      "sourceTitle": "SAPA",
+      "sourcePage": "https://thaiyencafe.com/products/sapa-4",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/sapa_nho_c18d9eb3ce6449acbae80ad43059dc46_grande.png",
+      "localFile": "data/reference-images/thaiyen/sapa.png",
+      "bytes": 87289,
+      "mime": "image/png",
+      "sha256": "db3670e296a379c43847a8132403d261a279796bccc1c6913096b1b95d26cfef"
+    },
+    {
+      "productId": "thaiyen-sapa-chanh-vang",
+      "name": "Sapa Chanh Vàng",
+      "sourceTitle": "SAPA CHANH VÀNG",
+      "sourcePage": "https://thaiyencafe.com/products/sapa-chanh-vang",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/sapa_chanh_vang_2048px_4e53497b2f904f7ab14af91a4504bc43_grande.png",
+      "localFile": "data/reference-images/thaiyen/sapa-chanh-vang.png",
+      "bytes": 112481,
+      "mime": "image/png",
+      "sha256": "9af00f6519ce7e5c874f846a11bdf1a300e235f3e3ac1847ad6285da62224e0a"
+    },
+    {
+      "productId": "thaiyen-little-saigon",
+      "name": "Little Saigon",
+      "sourceTitle": "LITTLE SAIGON",
+      "sourcePage": "https://thaiyencafe.com/products/little-saigon",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/littel_sg_9ccfa44de8fe4d05bacabd501581a549_grande.png",
+      "localFile": "data/reference-images/thaiyen/little-saigon.png",
+      "bytes": 124349,
+      "mime": "image/png",
+      "sha256": "3902015eb5a248d2004b3ac662214b248224c499711041b910adc11a52ef3abc"
+    },
+    {
+      "productId": "thaiyen-solar",
+      "name": "Solar",
+      "sourceTitle": "SOLAR",
+      "sourcePage": "https://thaiyencafe.com/products/solar-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/solar_0437c75b1ea2440c919496abfe05d57a_grande.png",
+      "localFile": "data/reference-images/thaiyen/solar.png",
+      "bytes": 127405,
+      "mime": "image/png",
+      "sha256": "baac0d0b4fae1c947bfb5b04264250fddef38aed39d7f520c0f8e4491c8f063f"
+    },
+    {
+      "productId": "thaiyen-solar-latte",
+      "name": "Solar Latte",
+      "sourceTitle": "SOLAR LATTE",
+      "sourcePage": "https://thaiyencafe.com/products/solar-latte",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/solar_latte_f8d6f5631c784d3e9514419d117de6f1_grande.png",
+      "localFile": "data/reference-images/thaiyen/solar-latte.png",
+      "bytes": 128675,
+      "mime": "image/png",
+      "sha256": "a3700b3fbf779967848562129bf1e11268afa1a98a54550c2e60af54452d6ed7"
+    },
+    {
+      "productId": "thaiyen-van-van",
+      "name": "Vạn Vân",
+      "sourceTitle": "VẠN VÂN",
+      "sourcePage": "https://thaiyencafe.com/products/van-van",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/van_van_da_6e53f412748e479bb7386aac851b3d17_grande.png",
+      "localFile": "data/reference-images/thaiyen/van-van.png",
+      "bytes": 95098,
+      "mime": "image/png",
+      "sha256": "c39b36470503a66cdabca3f7375b3c2f02c99bacb8b5cdb426f4e1085551129c"
+    },
+    {
+      "productId": "thaiyen-katina",
+      "name": "Katina",
+      "sourceTitle": "Katina",
+      "sourcePage": "https://thaiyencafe.com/products/katina-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/katina_1261cdf0bc6345dca986b838aac4b1d6_grande.png",
+      "localFile": "data/reference-images/thaiyen/katina.png",
+      "bytes": 91530,
+      "mime": "image/png",
+      "sha256": "18e4c304675f79ab94178b0ed739507eadab58e40361986aadf4e417dca7c145"
+    },
+    {
+      "productId": "thaiyen-cafe-den",
+      "name": "Cafe Đen",
+      "sourceTitle": "Cafe Đen",
+      "sourcePage": "https://thaiyencafe.com/products/cafe-den-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/den_nong_2506e47046fc48ae973446552c5a14ad_grande.png",
+      "localFile": "data/reference-images/thaiyen/cafe-den.png",
+      "bytes": 87048,
+      "mime": "image/png",
+      "sha256": "586d576274251a43f7bbfb706243206992185ea7bc081e85f4134dc081845b98"
+    },
+    {
+      "productId": "thaiyen-cafe-nau",
+      "name": "Cafe Nâu",
+      "sourceTitle": "Cafe Nâu",
+      "sourcePage": "https://thaiyencafe.com/products/cafe-nau-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/nau_da_4c22926ac06e4592a3b66f4626a21d5e_grande.png",
+      "localFile": "data/reference-images/thaiyen/cafe-nau.png",
+      "bytes": 101128,
+      "mime": "image/png",
+      "sha256": "e1e5cbaa2f2136d6e4d2e85b9e96f6874de426e59bbf4f9017ce6c2b702cee1c"
+    },
+    {
+      "productId": "thaiyen-cafe-dua",
+      "name": "Cafe Dừa",
+      "sourceTitle": "Cafe Dừa",
+      "sourcePage": "https://thaiyencafe.com/products/cafe-dua",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/cafe_dua_5e7f01cdff35426780e37b2506c9a963_grande.png",
+      "localFile": "data/reference-images/thaiyen/cafe-dua.png",
+      "bytes": 122543,
+      "mime": "image/png",
+      "sha256": "53aafa89cea0f892862ecc5f73b22309489fef0a2e0eb127e1783831c1dab3f6"
+    },
+    {
+      "productId": "thaiyen-bac-siu-da",
+      "name": "Bạc Sỉu Đá",
+      "sourceTitle": "Bạc sỉu",
+      "sourcePage": "https://thaiyencafe.com/products/bac-siu-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/bac_siu_da_dc1a263c80ec44089d1f1043bc287ce0_grande.png",
+      "localFile": "data/reference-images/thaiyen/bac-siu-da.png",
+      "bytes": 93700,
+      "mime": "image/png",
+      "sha256": "d0f275a28b1f2531f95fae204066b5ff6283d49c674cdfeef6b0a83bb5e5e7c1"
+    },
+    {
+      "productId": "thaiyen-bac-siu-nong",
+      "name": "Bạc Sỉu Nóng",
+      "sourceTitle": "Bạc sỉu",
+      "sourcePage": "https://thaiyencafe.com/products/bac-siu-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/bac_siu_nong_2f8f9db805e44942a20e8a6e78650d76_master.png",
+      "localFile": "data/reference-images/thaiyen/bac-siu-nong.png",
+      "bytes": 888441,
+      "mime": "image/png",
+      "sha256": "715da100b0b73941bd4d10cf1dcd7eaa600775c81901d239d0890ee8e9c5486b"
+    },
+    {
+      "productId": "thaiyen-cafe-muoi",
+      "name": "Cafe Muối",
+      "sourceTitle": "CAFE MUỐI",
+      "sourcePage": "https://thaiyencafe.com/products/cafe-muoi",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/cafe_mu_i_dine_in_16c70ff087484425a53a8d32ec5009f1_grande.png",
+      "localFile": "data/reference-images/thaiyen/cafe-muoi.png",
+      "bytes": 101873,
+      "mime": "image/png",
+      "sha256": "9bc32b84377b16ea86c0e00299fbe51c087ab14d6aea5beed6f205536c9427f6"
+    },
+    {
+      "productId": "thaiyen-espresso",
+      "name": "Espresso",
+      "sourceTitle": "Espresso",
+      "sourcePage": "https://thaiyencafe.com/products/ly-espresso",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/espresso_-photoroom_d164ee7d744c4af49c110d889fd39fad_grande.png",
+      "localFile": "data/reference-images/thaiyen/espresso.png",
+      "bytes": 99647,
+      "mime": "image/png",
+      "sha256": "f0512b884264f11b64e032f96143087e2a605e02a3ed12d2061144060b4a82c3"
+    },
+    {
+      "productId": "thaiyen-americano",
+      "name": "Americano",
+      "sourceTitle": "Americano",
+      "sourcePage": "https://thaiyencafe.com/products/americano",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/ame_da_c5ca9356e3bc4d45b3edb3b6ae1b4710_grande.png",
+      "localFile": "data/reference-images/thaiyen/americano.png",
+      "bytes": 142190,
+      "mime": "image/png",
+      "sha256": "226bf1c65c0573c06e081303adc81f2556971573e0b89996ffec57aa040b80be"
+    },
+    {
+      "productId": "thaiyen-cappuccino",
+      "name": "Cappuccino",
+      "sourceTitle": "Cappuccino",
+      "sourcePage": "https://thaiyencafe.com/products/cappuccino-1",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/capu_nong_fb9108157b594e309fd267c7673fed34_grande.png",
+      "localFile": "data/reference-images/thaiyen/cappuccino.png",
+      "bytes": 105122,
+      "mime": "image/png",
+      "sha256": "2125269ecdf9c4f12793253e5c37c402682a3d55ba92f2b8aae89a37f0c8886c"
+    },
+    {
+      "productId": "thaiyen-cafe-latte",
+      "name": "Cafe Latte",
+      "sourceTitle": "CAFE LATTE",
+      "sourcePage": "https://thaiyencafe.com/products/latte",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/latte_da_b4ac7266b6c249888c8a920bab5b40fd_grande.png",
+      "localFile": "data/reference-images/thaiyen/cafe-latte.png",
+      "bytes": 142913,
+      "mime": "image/png",
+      "sha256": "ddd6c5ea9eaa4663c42cf939dfaac3283163f32ef8fbf0471bef5a0dfd9d2307"
+    },
+    {
+      "productId": "thaiyen-caramel-latte",
+      "name": "Caramel Latte",
+      "sourceTitle": "Caramel Latte",
+      "sourcePage": "https://thaiyencafe.com/products/caramel-latte",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/caramel_latte_966839945bc740869580b13b59734ddc_grande.png",
+      "localFile": "data/reference-images/thaiyen/caramel-latte.png",
+      "bytes": 144954,
+      "mime": "image/png",
+      "sha256": "6a5f56a85d044b7bcca2b6f6f986913cb2c154b37efc25614f8a5b233fb65387"
+    },
+    {
+      "productId": "thaiyen-v60",
+      "name": "V60",
+      "sourceTitle": "V60",
+      "sourcePage": "https://thaiyencafe.com/products/latte-2",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/v60_da_153affa08afb4a58844433ae00c0a51b_grande.png",
+      "localFile": "data/reference-images/thaiyen/v60.png",
+      "bytes": 178714,
+      "mime": "image/png",
+      "sha256": "cfd84c01edbd70912859591afbc644047d1e42e1ff16b04289582a550b46256c"
+    },
+    {
+      "productId": "thaiyen-cold-brew",
+      "name": "Cold Brew",
+      "sourceTitle": "Cold Brew",
+      "sourcePage": "https://thaiyencafe.com/products/coldbrew",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/cold_brew_772479dc52e34836a22711832e0e7824_grande.png",
+      "localFile": "data/reference-images/thaiyen/cold-brew.png",
+      "bytes": 133469,
+      "mime": "image/png",
+      "sha256": "061be24deefa456f15e256b808bbe6337be96d2d39249d65473ba216ec3ec719"
+    },
+    {
+      "productId": "thaiyen-cold-brew-mo",
+      "name": "Cold Brew Mơ",
+      "sourceTitle": "Cold Brew Mơ",
+      "sourcePage": "https://thaiyencafe.com/products/cold-brew-mo",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/cold_brew_mo_ae816bcdec694374946ed0e73240c016_grande.png",
+      "localFile": "data/reference-images/thaiyen/cold-brew-mo.png",
+      "bytes": 140190,
+      "mime": "image/png",
+      "sha256": "e22b0d6b911de26da2ad386de1ca3ecede62e3b67287925e52c7ceac7a85b0d7"
+    },
+    {
+      "productId": "thaiyen-cold-brew-chanh-vang",
+      "name": "Cold Brew Chanh Vàng",
+      "sourceTitle": "Cold Brew Chanh Vàng",
+      "sourcePage": "https://thaiyencafe.com/products/cold-brew-chanh-vang",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/coldbrew-chanh-vang_d547adb3207f495bbbf698a5a1b1aaec_grande.png",
+      "localFile": "data/reference-images/thaiyen/cold-brew-chanh-vang.png",
+      "bytes": 129763,
+      "mime": "image/png",
+      "sha256": "3f781b57f159fed0f2d55bfbadbcc9179fde06ff148d202a3bd7606f88e4e8de"
+    },
+    {
+      "productId": "thaiyen-cold-brew-hibiscus-buoi-hong",
+      "name": "Cold Brew Hibiscus Bưởi Hồng",
+      "sourceTitle": "Cold brew hibiscus bưởi hồng",
+      "sourcePage": "https://thaiyencafe.com/products/cold-brew-hibiscus-buoi-hong",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/coldew_buoi_hong_03740097c03a40fc82e4595e505d2e7a_grande.png",
+      "localFile": "data/reference-images/thaiyen/cold-brew-hibiscus-buoi-hong.png",
+      "bytes": 152384,
+      "mime": "image/png",
+      "sha256": "72eb611ce5590116749b980719bd16f7fe80b59b907f37515f7c9371b9740418"
+    },
+    {
+      "productId": "thaiyen-tra-mo",
+      "name": "Trà Mơ",
+      "sourceTitle": "TRÀ MƠ",
+      "sourcePage": "https://thaiyencafe.com/products/tra-mo",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/tr__m__e4aecc41b07c4fc99b6e298dd853e328_grande.png",
+      "localFile": "data/reference-images/thaiyen/tra-mo.png",
+      "bytes": 57436,
+      "mime": "image/png",
+      "sha256": "1092e1a0ff0f4fc61d392787fc9ef7a179e643dfe5ddb3f596525149a7c385df"
+    },
+    {
+      "productId": "thaiyen-tra-chanh-vang",
+      "name": "Trà Chanh Vàng",
+      "sourceTitle": "Trà Chanh Vàng",
+      "sourcePage": "https://thaiyencafe.com/products/tra-chanh-vang",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/tra_chanh_vang_c8d83f3fd4fc4660853bdc1ca1897c38_grande.png",
+      "localFile": "data/reference-images/thaiyen/tra-chanh-vang.png",
+      "bytes": 143209,
+      "mime": "image/png",
+      "sha256": "b4d63961f4e8d5dfcfc84981d8eb1fc0d78a761dca3c71227287c5b7eca8390d"
+    },
+    {
+      "productId": "thaiyen-tra-hibiscus-buoi-hong",
+      "name": "Trà Hibiscus Bưởi Hồng",
+      "sourceTitle": "Trà hibiscus bưởi hồng",
+      "sourcePage": "https://thaiyencafe.com/products/tra-hibiscus-buoi-hong",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/tra_buoi_hong_98b0dea5167f43d2a25b317b05325f39_grande.png",
+      "localFile": "data/reference-images/thaiyen/tra-hibiscus-buoi-hong.png",
+      "bytes": 138730,
+      "mime": "image/png",
+      "sha256": "7357cbfaa446f4ac11fc0ef8748605e1e9864fd4f3e554bf5cf620b8b1105c56"
+    },
+    {
+      "productId": "thaiyen-matcha-latte",
+      "name": "Matcha Latte",
+      "sourceTitle": "Matcha Latte",
+      "sourcePage": "https://thaiyencafe.com/products/matcha-latte-24",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/matcha_latte_b2537348178c402c91572f54b525fb76_grande.png",
+      "localFile": "data/reference-images/thaiyen/matcha-latte.png",
+      "bytes": 132826,
+      "mime": "image/png",
+      "sha256": "0a215053d8701a9d17f40da9f5d002bbed697a6d901d61ac6ddf9f3c724dde5e"
+    },
+    {
+      "productId": "thaiyen-coco-matcha",
+      "name": "Coco Matcha",
+      "sourceTitle": "Coco Matcha",
+      "sourcePage": "https://thaiyencafe.com/products/banh-my-xuc-xich",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/cocomatcha_19624857dc094ba8a21a69f4cf0063ae_grande.png",
+      "localFile": "data/reference-images/thaiyen/coco-matcha.png",
+      "bytes": 148905,
+      "mime": "image/png",
+      "sha256": "0d783f26f960511169f1ceac0a49b81f5797b91b37d3401f2c3f26527da41b3e"
+    },
+    {
+      "productId": "thaiyen-chanh-vang-huong-thao",
+      "name": "Chanh Vàng Hương Thảo",
+      "sourceTitle": "Chanh Vàng Hương Thảo",
+      "sourcePage": "https://thaiyencafe.com/products/chanh-vang-huong-thao-2",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/chanh_vang_huong_thao_a444c785e4bc4b0d921bfe6d9ab706ca_grande.png",
+      "localFile": "data/reference-images/thaiyen/chanh-vang-huong-thao.png",
+      "bytes": 120436,
+      "mime": "image/png",
+      "sha256": "fdb30a5a9572039f9fcd68766903ffb60ae73cca889f8c02db14fd3b63be5bfd"
+    },
+    {
+      "productId": "thaiyen-socola",
+      "name": "Socola",
+      "sourceTitle": "Socola",
+      "sourcePage": "https://thaiyencafe.com/products/socola",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/socola_da_e925ed1a4583411991445d64b42ea2bc_grande.png",
+      "localFile": "data/reference-images/thaiyen/socola.png",
+      "bytes": 139068,
+      "mime": "image/png",
+      "sha256": "16c86fbeac0c483ec24b828f5733ca3a296090e0d48bd85668757cc0c5379806"
+    },
+    {
+      "productId": "thaiyen-dua-tuoi",
+      "name": "Dừa Tươi",
+      "sourceTitle": "Nước Dừa tươi",
+      "sourcePage": "https://thaiyencafe.com/products/dua-tuoi",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/dua_tuoui_d19cc741353a4e2fb5ef2e754704690f_grande.png",
+      "localFile": "data/reference-images/thaiyen/dua-tuoi.png",
+      "bytes": 127293,
+      "mime": "image/png",
+      "sha256": "d595107de72c8d31d17b659f9c46a1b69b66d2394cd465a341ed582156c504a4"
+    },
+    {
+      "productId": "thaiyen-sua-chua",
+      "name": "Sữa Chua",
+      "sourceTitle": "Sữa Chua Hy Lạp",
+      "sourcePage": "https://thaiyencafe.com/products/sua-chua-hy-lap",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/sua_chua_65cffe9b72644c928ad668395ed4724f_grande.png",
+      "localFile": "data/reference-images/thaiyen/sua-chua.png",
+      "bytes": 95004,
+      "mime": "image/png",
+      "sha256": "047d90a17665b2385a133b68b1b94caae54a59f586178b9ac3d28c289709b589"
+    },
+    {
+      "productId": "thaiyen-sua-tuoi-sua-hat",
+      "name": "Sữa Tươi/Sữa Hạt",
+      "sourceTitle": "Ly sữa hạt",
+      "sourcePage": "https://thaiyencafe.com/products/ly-sua-hat",
+      "sourceImage": "https://cdn.hstatic.net/products/1000383842/sua_tuoi_da_c9ab4c6c4f12422a8c7506c67d781276_grande.png",
+      "localFile": "data/reference-images/thaiyen/sua-tuoi-sua-hat.png",
+      "bytes": 116990,
+      "mime": "image/png",
+      "sha256": "db484eec8eea37e36487d404ed28aeeed9f15d491ef9f61bf2e098ceed9e22e5"
+    }
+  ],
+  "missing": [
+    {
+      "productId": "thaiyen-cafe-kem-trung",
+      "name": "Cafe Kem Trứng",
+      "reason": "Có tên/giá trên menu ly nhưng chưa tìm được ảnh sản phẩm chính thức tương ứng; tìm kiếm trứng không trả món, hai URL cafe-kem-trung/cafe-trung trả 404."
+    }
+  ]
+}

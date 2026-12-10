@@ -15,3 +15,7 @@ node_modules/
 .local/
 
 public/
+
+# Keep the reviewed redirect fallback source; root public/ remains generated.
+!deploy/legacy-redirect/public/
+!deploy/legacy-redirect/public/index.html

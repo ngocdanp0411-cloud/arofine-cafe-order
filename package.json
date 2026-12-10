@@ -22,7 +22,7 @@
     "esbuild": "0.28.2"
   },
   "dependencies": {
-    "drizzle-orm": "^0.44.0",
+    "drizzle-orm": "0.45.4",
     "parse5": "^8.0.0",
     "postgres": "4.3.0"
   }
